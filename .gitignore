@@ -1,0 +1,23 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+
+# Environments
+.env
+.venv
+.envrc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Data
+data/raw/*
+data/external/*
+!data/.gitkeep
+
+# BI files can be large; commit intentionally
+dashboard/*.pbix
+
+# OS files
+.DS_Store
+Thumbs.db
