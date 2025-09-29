@@ -1,0 +1,5809 @@
+city,skill,job_count
+Aachen,python,0
+Aguascalientes,python,0
+Albion,python,0
+Alexandria,python,0
+Alicante,python,0
+Allen Park,python,0
+Allentown,python,0
+Almaty,python,0
+Ambato,python,0
+Amiens,python,0
+Amsterdam,python,1
+Anderlecht,python,0
+Anderson,python,1
+Angoulme,python,0
+Ankara,python,0
+Anna,python,0
+Ansbach,python,0
+Antofagasta,python,0
+Antwerp,python,3
+Arizona,python,0
+Arkansas,python,0
+Armenia,python,0
+Arras,python,0
+Aschaffenburg,python,0
+Asia,python,0
+Athens,python,0
+Atlanta,python,0
+Auburn,python,0
+Auburn Hills,python,0
+Auckland,python,0
+Augsburg,python,0
+August,python,0
+Austin,python,0
+Australia,python,3
+Austria,python,0
+Aveiro,python,12
+Avignon,python,0
+B_li,python,0
+Baltimore,python,0
+Bamberg,python,6
+Bandung,python,0
+Bangalore,python,73
+Bangkok,python,0
+Barcelona,python,5
+Bayreuth,python,0
+Beijing,python,0
+Bekasi,python,0
+Belgium,python,0
+Belgrade,python,0
+Belo Horizonte,python,0
+Bengaluru,python,0
+Bentonville,python,0
+Berlin,python,3
+Bern,python,0
+Bethlehem,python,0
+Bh_vnagar,python,0
+Bielefeld,python,0
+Bitterfeld,python,0
+Bochum,python,0
+Bogot,python,2
+Bologna,python,0
+Bonn,python,0
+Bordeaux,python,0
+Boston,python,0
+Bourges,python,0
+Braga,python,0
+Brandenburg,python,0
+Braselton,python,0
+Braslia,python,0
+Bratislava,python,0
+Braunschweig,python,0
+Brazil,python,4
+Brits,python,0
+Brno,python,0
+Bron,python,0
+Brussels,python,0
+Bucharest,python,9
+Budapest,python,10
+Buford,python,0
+Bulgaria,python,0
+Burlington,python,0
+Burnsville,python,0
+Bursa,python,8
+Busan,python,0
+C_l_ra_i,python,0
+Caen,python,0
+Calais,python,0
+Calama,python,0
+Cali,python,0
+California,python,1
+Campinas,python,20
+Campo Grande,python,0
+Canada,python,0
+Cartago,python,0
+Castelo Branco,python,0
+Celaya,python,0
+Cergy,python,0
+Chad,python,0
+Chandler,python,0
+Changchun,python,0
+Changsha,python,0
+Changzhou,python,0
+Charleston,python,4
+Charlotte,python,1
+Chengdu,python,0
+Chennai,python,46
+Chicago,python,1
+Chihuahua,python,1
+Chile,python,0
+China,python,0
+Chongqing,python,0
+Chtillon,python,0
+Clermont,python,0
+Coimbatore,python,5
+Colombia,python,0
+Colorado,python,0
+Connecticut,python,2
+Conshohocken,python,0
+Corpus Christi,python,0
+Costa Rica,python,0
+Courcouronnes,python,0
+Craiova,python,0
+Crteil,python,0
+Cz_stochowa,python,7
+Czech,python,0
+Czech Republic,python,0
+Czechia,python,2
+Dallas,python,0
+Dayton,python,0
+Debrecen,python,0
+Decatur,python,0
+Delaware,python,1
+Denmark,python,7
+Denver,python,3
+Detroit,python,0
+Dieppe,python,0
+Dornbirn,python,0
+Dortmund,python,0
+Dresden,python,0
+Dsseldorf,python,0
+Dubai,python,0
+Dublin,python,2
+Duncan,python,0
+Edmonton,python,0
+Eger,python,0
+Egypt,python,0
+Eindhoven,python,0
+Eisenach,python,0
+El Paso,python,0
+Europe,python,1
+Fairport,python,4
+Farmington Hills,python,3
+Faro,python,0
+Fenton,python,0
+Finland,python,0
+Florence,python,0
+Flores,python,0
+Florida,python,0
+Flowery Branch,python,0
+Fort Lauderdale,python,0
+Fountain Inn,python,0
+France,python,0
+Frankfurt,python,0
+Fridley,python,0
+Friedrichshafen,python,3
+Gainesville,python,0
+Gaithersburg,python,0
+Garrett,python,0
+Gelsenkirchen,python,0
+Gennevilliers,python,0
+Georgia,python,0
+Germany,python,17
+Ghana,python,0
+Gieen,python,0
+Gliwice,python,0
+Gmez Palacio,python,0
+Gothenburg,python,0
+Grand Rapids,python,0
+Graz,python,0
+Greece,python,0
+Greenville,python,0
+Greer,python,0
+Grove City,python,0
+Guadalajara,python,0
+Guadalupe,python,0
+Guangzhou,python,5
+Hagen,python,0
+Hamamatsu,python,0
+Hanau,python,1
+Hangzhou,python,0
+Hannover,python,5
+Hanoi,python,0
+Hartland,python,0
+Hawaii,python,0
+Hebron,python,0
+Heilbronn,python,0
+High Point,python,0
+Ho Chi Minh City,python,0
+Hoffman Estates,python,0
+Hong Kong,python,0
+Houston,python,0
+Hungary,python,0
+Hyder_b_d,python,13
+Idaho,python,0
+Illinois,python,0
+Immenstadt,python,0
+Incheon,python,0
+Independence,python,0
+India,python,13
+Indiana,python,9
+Indonesia,python,0
+Indore,python,0
+Ingolstadt,python,0
+Innsbruck,python,0
+Ireland,python,4
+Istanbul,python,0
+Italy,python,0
+Jablonec nad Nisou,python,0
+Jacksonville,python,0
+Jaipur,python,0
+Jakarta,python,0
+Jamaica,python,0
+Jamshedpur,python,0
+Japan,python,7
+Jersey City,python,0
+Jiaxing,python,0
+Jinan,python,0
+Johannesburg,python,0
+Jurez,python,0
+Kalamazoo,python,0
+Kaunas,python,0
+Kecskemt,python,0
+Klagenfurt,python,0
+Koblenz,python,0
+Kocaeli,python,0
+Kranj,python,0
+Kuala Lumpur,python,0
+LA,python,0
+Lafayette,python,1
+Lancaster,python,0
+Langenhagen,python,0
+Laredo,python,0
+Le Havre,python,0
+Leipzig,python,0
+Leverkusen,python,0
+Lille,python,0
+Lincoln,python,1
+Lincolnshire,python,0
+Lincolnton,python,1
+Linz,python,1
+Lisbon,python,0
+Livonia,python,0
+London,python,4
+Londonderry,python,0
+Lorient,python,0
+Los Angeles,python,0
+Louisiana,python,1
+Lucknow,python,0
+Lyon,python,0
+Madrid,python,1
+Mafra,python,0
+Magdeburg,python,0
+Maine,python,2
+Malaysia,python,4
+Manila,python,0
+Manisa,python,1
+Mankato,python,0
+Marshall,python,0
+Marysville,python,0
+Massachusetts,python,1
+Mechanicsville,python,0
+Mechelen,python,0
+Melun,python,0
+Memphis,python,0
+Mesa,python,0
+Metz,python,0
+Mexico,python,9
+Mexico City,python,0
+Miami,python,0
+Michigan,python,1
+Milan,python,0
+Minneapolis,python,0
+Minnesota,python,2
+Miramar,python,0
+Mississippi,python,3
+Montana,python,0
+Monterrey,python,6
+Montreuil,python,0
+Mooresville,python,1
+Morocco,python,0
+Morrisville,python,0
+Mount Prospect,python,2
+Mrignac,python,0
+Mulhouse,python,0
+Mumbai,python,0
+Munich,python,0
+Munster,python,0
+Mut,python,0
+Nancy,python,0
+Nantes,python,0
+Nasushiobara,python,0
+Nebraska,python,1
+Nederland,python,0
+Netherlands,python,0
+Neuwied,python,0
+Nevada,python,0
+New Hampshire,python,0
+New Jersey,python,0
+New York,python,0
+New Zealand,python,0
+Niagara,python,1
+Nigeria,python,0
+Nmes,python,0
+North Carolina,python,0
+North Charleston,python,0
+Northern America,python,1
+Northville,python,0
+Norway,python,0
+Nottingham,python,0
+Novi Sad,python,2
+Oak Brook,python,0
+Oeiras,python,0
+Ohio,python,0
+Oregon,python,0
+Orlando,python,0
+Orlans,python,0
+Osnabrck,python,0
+Owatonna,python,0
+Pamplona,python,0
+Pan_evo,python,0
+Panama,python,0
+Pancevo,python,0
+Paris,python,0
+Passau,python,1
+Pennsylvania,python,0
+Peru,python,0
+Petaling Jaya,python,0
+Pforzheim,python,0
+Philadelphia,python,0
+Phoenix,python,0
+Pierre,python,0
+Pittsburgh,python,3
+Pleasanton,python,0
+Plymouth,python,12
+Plze_,python,1
+Poitiers,python,0
+Poland,python,5
+Ponte de Lima,python,0
+Port Huron,python,0
+Portland,python,0
+Porto,python,0
+Portugal,python,4
+Prague,python,0
+Pruszkw,python,0
+Pune,python,4
+Puteaux,python,0
+Qingdao,python,0
+Quertaro,python,0
+R_jkot,python,0
+Raleigh,python,0
+Ramos Arizpe,python,0
+Ravensburg,python,0
+Rayong,python,0
+Reutlingen,python,0
+Reynosa,python,0
+Rio Bravo,python,0
+Rizhao,python,0
+Rolla,python,0
+Romania,python,6
+Roseville,python,0
+Saarbrcken,python,1
+Sacramento,python,0
+Saint Joseph,python,0
+Saint Paul,python,0
+Saitama,python,0
+Sakarya,python,0
+Salamanca,python,0
+Salt Lake City,python,0
+Salzburg,python,0
+San,python,0
+San Antonio,python,0
+San Diego,python,0
+San Francisco,python,1
+San Luis Potos,python,0
+Santa Barbara,python,0
+Santa Fe,python,1
+Santa Fe Springs,python,0
+Santa Rosa Jauregui,python,0
+Schweinfurt,python,0
+Seattle,python,0
+Seoul,python,0
+Serbia,python,11
+Setbal,python,0
+Shah Alam,python,0
+Shanghai,python,2
+Shelby,python,0
+Shenyang,python,0
+Shibuya,python,0
+Sibiu,python,0
+Singapore,python,0
+Slovakia,python,0
+Slovenia,python,3
+So Bernardo do Campo,python,0
+So Paulo,python,0
+Socorro,python,0
+Sofia,python,0
+Solihull,python,0
+Sorocaba,python,0
+South Africa,python,0
+South Carolina,python,2
+South Dakota,python,0
+Southampton,python,0
+Spain,python,0
+Sri Lanka,python,0
+Stamford,python,0
+Strasbourg,python,0
+Stuttgart,python,1
+Sumar,python,0
+Summerville,python,0
+Sunnyvale,python,9
+Suzhou,python,0
+Switzerland,python,0
+Sydney,python,1
+Taishan,python,0
+Taiwan,python,0
+Tampa,python,0
+Tennessee,python,0
+Texas,python,1
+Thailand,python,1
+Tianjin,python,0
+Timi_oara,python,4
+Tlaquepaque,python,0
+Tochigi,python,1
+Tokyo,python,0
+Toluca,python,0
+Toulouse,python,0
+Toyota,python,0
+Trnava,python,1
+Trujillo,python,0
+Tsuchiura,python,0
+Tulsa,python,0
+Turin,python,0
+Turkey,python,0
+Tuscaloosa,python,0
+Ukraine,python,0
+United Kingdom,python,3
+United States,python,1
+Unity,python,0
+Utrecht,python,0
+Vermont,python,0
+Vernier,python,0
+Vernon,python,0
+Vernon Hills,python,0
+Vienna,python,0
+Vietnam,python,9
+Vigo,python,0
+Vila Real,python,0
+Villa Park,python,0
+Vilnius,python,0
+Virginia,python,2
+Viseu,python,0
+Walnut Ridge,python,0
+Warsaw,python,1
+Wartburg,python,0
+Washington,python,0
+Watertown,python,1
+Weihai,python,0
+Welcome,python,0
+Wetzlar,python,0
+Wilde,python,0
+Wilmington,python,0
+Windsor,python,0
+Wisconsin,python,0
+Wroc_aw,python,3
+Wuhan,python,0
+Wuxi,python,0
+Yokohama,python,2
+Zamora,python,0
+Zaria,python,0
+Zrich,python,0
+Zwolle,python,0
+_esk Bud_jovice,python,2
+_zmir,python,0
+,python,24
+Aachen,sql,1
+Aguascalientes,sql,0
+Albion,sql,0
+Alexandria,sql,0
+Alicante,sql,0
+Allen Park,sql,0
+Allentown,sql,0
+Almaty,sql,0
+Ambato,sql,0
+Amiens,sql,0
+Amsterdam,sql,1
+Anderlecht,sql,0
+Anderson,sql,1
+Angoulme,sql,0
+Ankara,sql,0
+Anna,sql,0
+Ansbach,sql,0
+Antofagasta,sql,0
+Antwerp,sql,0
+Arizona,sql,4
+Arkansas,sql,0
+Armenia,sql,0
+Arras,sql,0
+Aschaffenburg,sql,0
+Asia,sql,0
+Athens,sql,0
+Atlanta,sql,6
+Auburn,sql,0
+Auburn Hills,sql,0
+Auckland,sql,0
+Augsburg,sql,0
+August,sql,0
+Austin,sql,0
+Australia,sql,0
+Austria,sql,0
+Aveiro,sql,4
+Avignon,sql,0
+B_li,sql,0
+Baltimore,sql,0
+Bamberg,sql,5
+Bandung,sql,0
+Bangalore,sql,76
+Bangkok,sql,0
+Barcelona,sql,0
+Bayreuth,sql,0
+Beijing,sql,0
+Bekasi,sql,0
+Belgium,sql,0
+Belgrade,sql,0
+Belo Horizonte,sql,0
+Bengaluru,sql,0
+Bentonville,sql,0
+Berlin,sql,8
+Bern,sql,0
+Bethlehem,sql,0
+Bh_vnagar,sql,0
+Bielefeld,sql,0
+Bitterfeld,sql,0
+Bochum,sql,0
+Bogot,sql,1
+Bologna,sql,0
+Bonn,sql,0
+Bordeaux,sql,0
+Boston,sql,0
+Bourges,sql,0
+Braga,sql,2
+Brandenburg,sql,0
+Braselton,sql,0
+Braslia,sql,0
+Bratislava,sql,0
+Braunschweig,sql,0
+Brazil,sql,4
+Brits,sql,0
+Brno,sql,0
+Bron,sql,0
+Brussels,sql,0
+Bucharest,sql,10
+Budapest,sql,16
+Buford,sql,0
+Bulgaria,sql,0
+Burlington,sql,0
+Burnsville,sql,0
+Bursa,sql,6
+Busan,sql,0
+C_l_ra_i,sql,0
+Caen,sql,0
+Calais,sql,0
+Calama,sql,0
+Cali,sql,0
+California,sql,0
+Campinas,sql,16
+Campo Grande,sql,0
+Canada,sql,0
+Cartago,sql,0
+Castelo Branco,sql,0
+Celaya,sql,2
+Cergy,sql,0
+Chad,sql,0
+Chandler,sql,0
+Changchun,sql,0
+Changsha,sql,0
+Changzhou,sql,0
+Charleston,sql,4
+Charlotte,sql,1
+Chengdu,sql,0
+Chennai,sql,10
+Chicago,sql,0
+Chihuahua,sql,1
+Chile,sql,0
+China,sql,0
+Chongqing,sql,0
+Chtillon,sql,0
+Clermont,sql,0
+Coimbatore,sql,2
+Colombia,sql,0
+Colorado,sql,0
+Connecticut,sql,0
+Conshohocken,sql,0
+Corpus Christi,sql,0
+Costa Rica,sql,0
+Courcouronnes,sql,0
+Craiova,sql,0
+Crteil,sql,0
+Cz_stochowa,sql,3
+Czech,sql,0
+Czech Republic,sql,0
+Czechia,sql,1
+Dallas,sql,0
+Dayton,sql,0
+Debrecen,sql,0
+Decatur,sql,0
+Delaware,sql,0
+Denmark,sql,1
+Denver,sql,2
+Detroit,sql,0
+Dieppe,sql,0
+Dornbirn,sql,0
+Dortmund,sql,0
+Dresden,sql,0
+Dsseldorf,sql,0
+Dubai,sql,0
+Dublin,sql,1
+Duncan,sql,0
+Edmonton,sql,0
+Eger,sql,1
+Egypt,sql,2
+Eindhoven,sql,0
+Eisenach,sql,0
+El Paso,sql,0
+Europe,sql,0
+Fairport,sql,2
+Farmington Hills,sql,1
+Faro,sql,0
+Fenton,sql,0
+Finland,sql,0
+Florence,sql,0
+Flores,sql,0
+Florida,sql,0
+Flowery Branch,sql,0
+Fort Lauderdale,sql,0
+Fountain Inn,sql,0
+France,sql,0
+Frankfurt,sql,0
+Fridley,sql,0
+Friedrichshafen,sql,0
+Gainesville,sql,0
+Gaithersburg,sql,0
+Garrett,sql,0
+Gelsenkirchen,sql,0
+Gennevilliers,sql,0
+Georgia,sql,1
+Germany,sql,6
+Ghana,sql,0
+Gieen,sql,0
+Gliwice,sql,0
+Gmez Palacio,sql,0
+Gothenburg,sql,0
+Grand Rapids,sql,0
+Graz,sql,0
+Greece,sql,0
+Greenville,sql,0
+Greer,sql,1
+Grove City,sql,0
+Guadalajara,sql,0
+Guadalupe,sql,0
+Guangzhou,sql,1
+Hagen,sql,0
+Hamamatsu,sql,0
+Hanau,sql,1
+Hangzhou,sql,0
+Hannover,sql,1
+Hanoi,sql,0
+Hartland,sql,0
+Hawaii,sql,0
+Hebron,sql,0
+Heilbronn,sql,1
+High Point,sql,0
+Ho Chi Minh City,sql,0
+Hoffman Estates,sql,0
+Hong Kong,sql,0
+Houston,sql,0
+Hungary,sql,2
+Hyder_b_d,sql,13
+Idaho,sql,0
+Illinois,sql,0
+Immenstadt,sql,0
+Incheon,sql,0
+Independence,sql,0
+India,sql,23
+Indiana,sql,16
+Indonesia,sql,0
+Indore,sql,0
+Ingolstadt,sql,0
+Innsbruck,sql,0
+Ireland,sql,1
+Istanbul,sql,0
+Italy,sql,1
+Jablonec nad Nisou,sql,0
+Jacksonville,sql,0
+Jaipur,sql,0
+Jakarta,sql,0
+Jamaica,sql,0
+Jamshedpur,sql,0
+Japan,sql,5
+Jersey City,sql,0
+Jiaxing,sql,1
+Jinan,sql,0
+Johannesburg,sql,0
+Jurez,sql,0
+Kalamazoo,sql,0
+Kaunas,sql,0
+Kecskemt,sql,0
+Klagenfurt,sql,0
+Koblenz,sql,0
+Kocaeli,sql,0
+Kranj,sql,0
+Kuala Lumpur,sql,0
+LA,sql,0
+Lafayette,sql,0
+Lancaster,sql,0
+Langenhagen,sql,0
+Laredo,sql,0
+Le Havre,sql,0
+Leipzig,sql,0
+Leverkusen,sql,0
+Lille,sql,0
+Lincoln,sql,0
+Lincolnshire,sql,1
+Lincolnton,sql,2
+Linz,sql,0
+Lisbon,sql,0
+Livonia,sql,0
+London,sql,2
+Londonderry,sql,0
+Lorient,sql,0
+Los Angeles,sql,0
+Louisiana,sql,4
+Lucknow,sql,0
+Lyon,sql,0
+Madrid,sql,2
+Mafra,sql,0
+Magdeburg,sql,0
+Maine,sql,3
+Malaysia,sql,2
+Manila,sql,0
+Manisa,sql,0
+Mankato,sql,0
+Marshall,sql,0
+Marysville,sql,0
+Massachusetts,sql,7
+Mechanicsville,sql,0
+Mechelen,sql,0
+Melun,sql,0
+Memphis,sql,0
+Mesa,sql,0
+Metz,sql,0
+Mexico,sql,6
+Mexico City,sql,0
+Miami,sql,0
+Michigan,sql,0
+Milan,sql,0
+Minneapolis,sql,0
+Minnesota,sql,0
+Miramar,sql,0
+Mississippi,sql,0
+Montana,sql,0
+Monterrey,sql,3
+Montreuil,sql,0
+Mooresville,sql,0
+Morocco,sql,0
+Morrisville,sql,0
+Mount Prospect,sql,2
+Mrignac,sql,0
+Mulhouse,sql,0
+Mumbai,sql,0
+Munich,sql,0
+Munster,sql,0
+Mut,sql,0
+Nancy,sql,0
+Nantes,sql,0
+Nasushiobara,sql,0
+Nebraska,sql,0
+Nederland,sql,0
+Netherlands,sql,0
+Neuwied,sql,0
+Nevada,sql,0
+New Hampshire,sql,0
+New Jersey,sql,0
+New York,sql,0
+New Zealand,sql,0
+Niagara,sql,0
+Nigeria,sql,0
+Nmes,sql,0
+North Carolina,sql,0
+North Charleston,sql,0
+Northern America,sql,0
+Northville,sql,0
+Norway,sql,0
+Nottingham,sql,0
+Novi Sad,sql,0
+Oak Brook,sql,0
+Oeiras,sql,0
+Ohio,sql,0
+Oregon,sql,0
+Orlando,sql,0
+Orlans,sql,0
+Osnabrck,sql,2
+Owatonna,sql,0
+Pamplona,sql,0
+Pan_evo,sql,0
+Panama,sql,0
+Pancevo,sql,0
+Paris,sql,0
+Passau,sql,0
+Pennsylvania,sql,0
+Peru,sql,0
+Petaling Jaya,sql,1
+Pforzheim,sql,0
+Philadelphia,sql,0
+Phoenix,sql,0
+Pierre,sql,0
+Pittsburgh,sql,0
+Pleasanton,sql,0
+Plymouth,sql,1
+Plze_,sql,0
+Poitiers,sql,0
+Poland,sql,2
+Ponte de Lima,sql,0
+Port Huron,sql,0
+Portland,sql,0
+Porto,sql,0
+Portugal,sql,6
+Prague,sql,0
+Pruszkw,sql,0
+Pune,sql,6
+Puteaux,sql,0
+Qingdao,sql,0
+Quertaro,sql,3
+R_jkot,sql,0
+Raleigh,sql,0
+Ramos Arizpe,sql,0
+Ravensburg,sql,0
+Rayong,sql,0
+Reutlingen,sql,0
+Reynosa,sql,0
+Rio Bravo,sql,0
+Rizhao,sql,0
+Rolla,sql,0
+Romania,sql,4
+Roseville,sql,1
+Saarbrcken,sql,0
+Sacramento,sql,0
+Saint Joseph,sql,0
+Saint Paul,sql,0
+Saitama,sql,0
+Sakarya,sql,0
+Salamanca,sql,0
+Salt Lake City,sql,0
+Salzburg,sql,0
+San,sql,0
+San Antonio,sql,0
+San Diego,sql,0
+San Francisco,sql,0
+San Luis Potos,sql,0
+Santa Barbara,sql,0
+Santa Fe,sql,1
+Santa Fe Springs,sql,0
+Santa Rosa Jauregui,sql,0
+Schweinfurt,sql,0
+Seattle,sql,0
+Seoul,sql,0
+Serbia,sql,14
+Setbal,sql,0
+Shah Alam,sql,0
+Shanghai,sql,1
+Shelby,sql,0
+Shenyang,sql,1
+Shibuya,sql,0
+Sibiu,sql,0
+Singapore,sql,0
+Slovakia,sql,0
+Slovenia,sql,0
+So Bernardo do Campo,sql,0
+So Paulo,sql,0
+Socorro,sql,1
+Sofia,sql,0
+Solihull,sql,0
+Sorocaba,sql,0
+South Africa,sql,0
+South Carolina,sql,2
+South Dakota,sql,0
+Southampton,sql,0
+Spain,sql,2
+Sri Lanka,sql,0
+Stamford,sql,0
+Strasbourg,sql,0
+Stuttgart,sql,0
+Sumar,sql,0
+Summerville,sql,0
+Sunnyvale,sql,1
+Suzhou,sql,0
+Switzerland,sql,0
+Sydney,sql,0
+Taishan,sql,0
+Taiwan,sql,0
+Tampa,sql,0
+Tennessee,sql,0
+Texas,sql,1
+Thailand,sql,1
+Tianjin,sql,0
+Timi_oara,sql,3
+Tlaquepaque,sql,0
+Tochigi,sql,0
+Tokyo,sql,0
+Toluca,sql,0
+Toulouse,sql,0
+Toyota,sql,0
+Trnava,sql,0
+Trujillo,sql,0
+Tsuchiura,sql,0
+Tulsa,sql,0
+Turin,sql,0
+Turkey,sql,0
+Tuscaloosa,sql,0
+Ukraine,sql,2
+United Kingdom,sql,1
+United States,sql,1
+Unity,sql,0
+Utrecht,sql,0
+Vermont,sql,0
+Vernier,sql,0
+Vernon,sql,0
+Vernon Hills,sql,0
+Vienna,sql,0
+Vietnam,sql,1
+Vigo,sql,0
+Vila Real,sql,0
+Villa Park,sql,0
+Vilnius,sql,0
+Virginia,sql,2
+Viseu,sql,0
+Walnut Ridge,sql,0
+Warsaw,sql,1
+Wartburg,sql,0
+Washington,sql,0
+Watertown,sql,0
+Weihai,sql,0
+Welcome,sql,0
+Wetzlar,sql,0
+Wilde,sql,0
+Wilmington,sql,0
+Windsor,sql,0
+Wisconsin,sql,0
+Wroc_aw,sql,0
+Wuhan,sql,0
+Wuxi,sql,0
+Yokohama,sql,1
+Zamora,sql,0
+Zaria,sql,0
+Zrich,sql,0
+Zwolle,sql,0
+_esk Bud_jovice,sql,4
+_zmir,sql,0
+,sql,11
+Aachen,r_lang,0
+Aguascalientes,r_lang,3
+Albion,r_lang,0
+Alexandria,r_lang,0
+Alicante,r_lang,0
+Allen Park,r_lang,0
+Allentown,r_lang,0
+Almaty,r_lang,0
+Ambato,r_lang,0
+Amiens,r_lang,0
+Amsterdam,r_lang,0
+Anderlecht,r_lang,3
+Anderson,r_lang,0
+Angoulme,r_lang,0
+Ankara,r_lang,0
+Anna,r_lang,0
+Ansbach,r_lang,0
+Antofagasta,r_lang,0
+Antwerp,r_lang,4
+Arizona,r_lang,0
+Arkansas,r_lang,0
+Armenia,r_lang,0
+Arras,r_lang,0
+Aschaffenburg,r_lang,1
+Asia,r_lang,0
+Athens,r_lang,0
+Atlanta,r_lang,0
+Auburn,r_lang,1
+Auburn Hills,r_lang,1
+Auckland,r_lang,0
+Augsburg,r_lang,0
+August,r_lang,0
+Austin,r_lang,0
+Australia,r_lang,1
+Austria,r_lang,4
+Aveiro,r_lang,6
+Avignon,r_lang,0
+B_li,r_lang,0
+Baltimore,r_lang,0
+Bamberg,r_lang,5
+Bandung,r_lang,0
+Bangalore,r_lang,51
+Bangkok,r_lang,0
+Barcelona,r_lang,6
+Bayreuth,r_lang,0
+Beijing,r_lang,1
+Bekasi,r_lang,0
+Belgium,r_lang,8
+Belgrade,r_lang,1
+Belo Horizonte,r_lang,0
+Bengaluru,r_lang,0
+Bentonville,r_lang,0
+Berlin,r_lang,5
+Bern,r_lang,1
+Bethlehem,r_lang,0
+Bh_vnagar,r_lang,0
+Bielefeld,r_lang,0
+Bitterfeld,r_lang,0
+Bochum,r_lang,0
+Bogot,r_lang,2
+Bologna,r_lang,0
+Bonn,r_lang,0
+Bordeaux,r_lang,0
+Boston,r_lang,0
+Bourges,r_lang,0
+Braga,r_lang,13
+Brandenburg,r_lang,0
+Braselton,r_lang,0
+Braslia,r_lang,0
+Bratislava,r_lang,1
+Braunschweig,r_lang,0
+Brazil,r_lang,1
+Brits,r_lang,0
+Brno,r_lang,1
+Bron,r_lang,0
+Brussels,r_lang,0
+Bucharest,r_lang,2
+Budapest,r_lang,7
+Buford,r_lang,3
+Bulgaria,r_lang,0
+Burlington,r_lang,0
+Burnsville,r_lang,2
+Bursa,r_lang,9
+Busan,r_lang,0
+C_l_ra_i,r_lang,1
+Caen,r_lang,0
+Calais,r_lang,0
+Calama,r_lang,0
+Cali,r_lang,0
+California,r_lang,4
+Campinas,r_lang,3
+Campo Grande,r_lang,0
+Canada,r_lang,0
+Cartago,r_lang,0
+Castelo Branco,r_lang,0
+Celaya,r_lang,2
+Cergy,r_lang,0
+Chad,r_lang,0
+Chandler,r_lang,4
+Changchun,r_lang,1
+Changsha,r_lang,0
+Changzhou,r_lang,0
+Charleston,r_lang,0
+Charlotte,r_lang,3
+Chengdu,r_lang,0
+Chennai,r_lang,140
+Chicago,r_lang,1
+Chihuahua,r_lang,44
+Chile,r_lang,0
+China,r_lang,11
+Chongqing,r_lang,1
+Chtillon,r_lang,0
+Clermont,r_lang,0
+Coimbatore,r_lang,6
+Colombia,r_lang,0
+Colorado,r_lang,0
+Connecticut,r_lang,0
+Conshohocken,r_lang,0
+Corpus Christi,r_lang,0
+Costa Rica,r_lang,0
+Courcouronnes,r_lang,0
+Craiova,r_lang,1
+Crteil,r_lang,0
+Cz_stochowa,r_lang,27
+Czech,r_lang,0
+Czech Republic,r_lang,1
+Czechia,r_lang,50
+Dallas,r_lang,0
+Dayton,r_lang,2
+Debrecen,r_lang,0
+Decatur,r_lang,0
+Delaware,r_lang,8
+Denmark,r_lang,3
+Denver,r_lang,0
+Detroit,r_lang,5
+Dieppe,r_lang,0
+Dornbirn,r_lang,0
+Dortmund,r_lang,0
+Dresden,r_lang,1
+Dsseldorf,r_lang,1
+Dubai,r_lang,0
+Dublin,r_lang,8
+Duncan,r_lang,0
+Edmonton,r_lang,0
+Eger,r_lang,3
+Egypt,r_lang,0
+Eindhoven,r_lang,0
+Eisenach,r_lang,0
+El Paso,r_lang,0
+Europe,r_lang,1
+Fairport,r_lang,1
+Farmington Hills,r_lang,1
+Faro,r_lang,0
+Fenton,r_lang,0
+Finland,r_lang,0
+Florence,r_lang,1
+Flores,r_lang,1
+Florida,r_lang,1
+Flowery Branch,r_lang,0
+Fort Lauderdale,r_lang,0
+Fountain Inn,r_lang,0
+France,r_lang,1
+Frankfurt,r_lang,0
+Fridley,r_lang,1
+Friedrichshafen,r_lang,11
+Gainesville,r_lang,3
+Gaithersburg,r_lang,1
+Garrett,r_lang,0
+Gelsenkirchen,r_lang,2
+Gennevilliers,r_lang,0
+Georgia,r_lang,0
+Germany,r_lang,17
+Ghana,r_lang,0
+Gieen,r_lang,0
+Gliwice,r_lang,0
+Gmez Palacio,r_lang,26
+Gothenburg,r_lang,1
+Grand Rapids,r_lang,0
+Graz,r_lang,0
+Greece,r_lang,0
+Greenville,r_lang,0
+Greer,r_lang,0
+Grove City,r_lang,0
+Guadalajara,r_lang,0
+Guadalupe,r_lang,0
+Guangzhou,r_lang,28
+Hagen,r_lang,0
+Hamamatsu,r_lang,0
+Hanau,r_lang,6
+Hangzhou,r_lang,3
+Hannover,r_lang,20
+Hanoi,r_lang,3
+Hartland,r_lang,1
+Hawaii,r_lang,0
+Hebron,r_lang,0
+Heilbronn,r_lang,0
+High Point,r_lang,0
+Ho Chi Minh City,r_lang,2
+Hoffman Estates,r_lang,0
+Hong Kong,r_lang,0
+Houston,r_lang,0
+Hungary,r_lang,0
+Hyder_b_d,r_lang,34
+Idaho,r_lang,0
+Illinois,r_lang,0
+Immenstadt,r_lang,0
+Incheon,r_lang,0
+Independence,r_lang,0
+India,r_lang,10
+Indiana,r_lang,10
+Indonesia,r_lang,0
+Indore,r_lang,1
+Ingolstadt,r_lang,0
+Innsbruck,r_lang,0
+Ireland,r_lang,0
+Istanbul,r_lang,0
+Italy,r_lang,3
+Jablonec nad Nisou,r_lang,3
+Jacksonville,r_lang,0
+Jaipur,r_lang,0
+Jakarta,r_lang,0
+Jamaica,r_lang,0
+Jamshedpur,r_lang,0
+Japan,r_lang,2
+Jersey City,r_lang,0
+Jiaxing,r_lang,22
+Jinan,r_lang,5
+Johannesburg,r_lang,0
+Jurez,r_lang,0
+Kalamazoo,r_lang,0
+Kaunas,r_lang,0
+Kecskemt,r_lang,0
+Klagenfurt,r_lang,0
+Koblenz,r_lang,4
+Kocaeli,r_lang,2
+Kranj,r_lang,0
+Kuala Lumpur,r_lang,0
+LA,r_lang,0
+Lafayette,r_lang,9
+Lancaster,r_lang,0
+Langenhagen,r_lang,0
+Laredo,r_lang,0
+Le Havre,r_lang,0
+Leipzig,r_lang,0
+Leverkusen,r_lang,0
+Lille,r_lang,0
+Lincoln,r_lang,0
+Lincolnshire,r_lang,1
+Lincolnton,r_lang,0
+Linz,r_lang,0
+Lisbon,r_lang,0
+Livonia,r_lang,2
+London,r_lang,0
+Londonderry,r_lang,0
+Lorient,r_lang,0
+Los Angeles,r_lang,0
+Louisiana,r_lang,4
+Lucknow,r_lang,0
+Lyon,r_lang,0
+Madrid,r_lang,2
+Mafra,r_lang,0
+Magdeburg,r_lang,0
+Maine,r_lang,3
+Malaysia,r_lang,7
+Manila,r_lang,0
+Manisa,r_lang,0
+Mankato,r_lang,0
+Marshall,r_lang,0
+Marysville,r_lang,3
+Massachusetts,r_lang,2
+Mechanicsville,r_lang,0
+Mechelen,r_lang,0
+Melun,r_lang,0
+Memphis,r_lang,0
+Mesa,r_lang,2
+Metz,r_lang,0
+Mexico,r_lang,60
+Mexico City,r_lang,0
+Miami,r_lang,0
+Michigan,r_lang,1
+Milan,r_lang,0
+Minneapolis,r_lang,0
+Minnesota,r_lang,2
+Miramar,r_lang,0
+Mississippi,r_lang,4
+Montana,r_lang,1
+Monterrey,r_lang,69
+Montreuil,r_lang,0
+Mooresville,r_lang,0
+Morocco,r_lang,16
+Morrisville,r_lang,0
+Mount Prospect,r_lang,0
+Mrignac,r_lang,0
+Mulhouse,r_lang,0
+Mumbai,r_lang,0
+Munich,r_lang,2
+Munster,r_lang,2
+Mut,r_lang,0
+Nancy,r_lang,0
+Nantes,r_lang,0
+Nasushiobara,r_lang,0
+Nebraska,r_lang,0
+Nederland,r_lang,5
+Netherlands,r_lang,2
+Neuwied,r_lang,0
+Nevada,r_lang,0
+New Hampshire,r_lang,0
+New Jersey,r_lang,0
+New York,r_lang,0
+New Zealand,r_lang,0
+Niagara,r_lang,0
+Nigeria,r_lang,0
+Nmes,r_lang,0
+North Carolina,r_lang,1
+North Charleston,r_lang,2
+Northern America,r_lang,0
+Northville,r_lang,5
+Norway,r_lang,0
+Nottingham,r_lang,0
+Novi Sad,r_lang,20
+Oak Brook,r_lang,0
+Oeiras,r_lang,0
+Ohio,r_lang,0
+Oregon,r_lang,0
+Orlando,r_lang,0
+Orlans,r_lang,0
+Osnabrck,r_lang,0
+Owatonna,r_lang,0
+Pamplona,r_lang,1
+Pan_evo,r_lang,6
+Panama,r_lang,0
+Pancevo,r_lang,0
+Paris,r_lang,0
+Passau,r_lang,17
+Pennsylvania,r_lang,0
+Peru,r_lang,0
+Petaling Jaya,r_lang,4
+Pforzheim,r_lang,0
+Philadelphia,r_lang,0
+Phoenix,r_lang,0
+Pierre,r_lang,0
+Pittsburgh,r_lang,0
+Pleasanton,r_lang,1
+Plymouth,r_lang,6
+Plze_,r_lang,6
+Poitiers,r_lang,0
+Poland,r_lang,27
+Ponte de Lima,r_lang,7
+Port Huron,r_lang,1
+Portland,r_lang,0
+Porto,r_lang,0
+Portugal,r_lang,86
+Prague,r_lang,0
+Pruszkw,r_lang,0
+Pune,r_lang,4
+Puteaux,r_lang,0
+Qingdao,r_lang,8
+Quertaro,r_lang,31
+R_jkot,r_lang,0
+Raleigh,r_lang,0
+Ramos Arizpe,r_lang,0
+Ravensburg,r_lang,0
+Rayong,r_lang,0
+Reutlingen,r_lang,0
+Reynosa,r_lang,12
+Rio Bravo,r_lang,0
+Rizhao,r_lang,0
+Rolla,r_lang,1
+Romania,r_lang,35
+Roseville,r_lang,0
+Saarbrcken,r_lang,1
+Sacramento,r_lang,0
+Saint Joseph,r_lang,0
+Saint Paul,r_lang,0
+Saitama,r_lang,0
+Sakarya,r_lang,0
+Salamanca,r_lang,0
+Salt Lake City,r_lang,0
+Salzburg,r_lang,4
+San,r_lang,0
+San Antonio,r_lang,0
+San Diego,r_lang,0
+San Francisco,r_lang,1
+San Luis Potos,r_lang,0
+Santa Barbara,r_lang,0
+Santa Fe,r_lang,2
+Santa Fe Springs,r_lang,1
+Santa Rosa Jauregui,r_lang,2
+Schweinfurt,r_lang,0
+Seattle,r_lang,0
+Seoul,r_lang,2
+Serbia,r_lang,3
+Setbal,r_lang,0
+Shah Alam,r_lang,0
+Shanghai,r_lang,38
+Shelby,r_lang,0
+Shenyang,r_lang,2
+Shibuya,r_lang,0
+Sibiu,r_lang,2
+Singapore,r_lang,2
+Slovakia,r_lang,5
+Slovenia,r_lang,0
+So Bernardo do Campo,r_lang,0
+So Paulo,r_lang,0
+Socorro,r_lang,0
+Sofia,r_lang,0
+Solihull,r_lang,4
+Sorocaba,r_lang,0
+South Africa,r_lang,0
+South Carolina,r_lang,7
+South Dakota,r_lang,1
+Southampton,r_lang,0
+Spain,r_lang,6
+Sri Lanka,r_lang,0
+Stamford,r_lang,0
+Strasbourg,r_lang,0
+Stuttgart,r_lang,0
+Sumar,r_lang,1
+Summerville,r_lang,0
+Sunnyvale,r_lang,4
+Suzhou,r_lang,1
+Switzerland,r_lang,0
+Sydney,r_lang,0
+Taishan,r_lang,0
+Taiwan,r_lang,0
+Tampa,r_lang,0
+Tennessee,r_lang,0
+Texas,r_lang,0
+Thailand,r_lang,1
+Tianjin,r_lang,0
+Timi_oara,r_lang,50
+Tlaquepaque,r_lang,0
+Tochigi,r_lang,0
+Tokyo,r_lang,0
+Toluca,r_lang,10
+Toulouse,r_lang,0
+Toyota,r_lang,0
+Trnava,r_lang,6
+Trujillo,r_lang,0
+Tsuchiura,r_lang,0
+Tulsa,r_lang,0
+Turin,r_lang,1
+Turkey,r_lang,0
+Tuscaloosa,r_lang,0
+Ukraine,r_lang,0
+United Kingdom,r_lang,0
+United States,r_lang,0
+Unity,r_lang,1
+Utrecht,r_lang,1
+Vermont,r_lang,0
+Vernier,r_lang,0
+Vernon,r_lang,0
+Vernon Hills,r_lang,0
+Vienna,r_lang,0
+Vietnam,r_lang,3
+Vigo,r_lang,0
+Vila Real,r_lang,0
+Villa Park,r_lang,0
+Vilnius,r_lang,0
+Virginia,r_lang,0
+Viseu,r_lang,0
+Walnut Ridge,r_lang,0
+Warsaw,r_lang,7
+Wartburg,r_lang,1
+Washington,r_lang,9
+Watertown,r_lang,0
+Weihai,r_lang,0
+Welcome,r_lang,0
+Wetzlar,r_lang,0
+Wilde,r_lang,0
+Wilmington,r_lang,0
+Windsor,r_lang,0
+Wisconsin,r_lang,0
+Wroc_aw,r_lang,13
+Wuhan,r_lang,13
+Wuxi,r_lang,0
+Yokohama,r_lang,4
+Zamora,r_lang,0
+Zaria,r_lang,0
+Zrich,r_lang,0
+Zwolle,r_lang,1
+_esk Bud_jovice,r_lang,29
+_zmir,r_lang,13
+,r_lang,29
+Aachen,excel,0
+Aguascalientes,excel,4
+Albion,excel,5
+Alexandria,excel,0
+Alicante,excel,1
+Allen Park,excel,1
+Allentown,excel,0
+Almaty,excel,1
+Ambato,excel,0
+Amiens,excel,0
+Amsterdam,excel,3
+Anderlecht,excel,1
+Anderson,excel,3
+Angoulme,excel,0
+Ankara,excel,0
+Anna,excel,0
+Ansbach,excel,4
+Antofagasta,excel,1
+Antwerp,excel,2
+Arizona,excel,1
+Arkansas,excel,11
+Armenia,excel,0
+Arras,excel,0
+Aschaffenburg,excel,1
+Asia,excel,0
+Athens,excel,0
+Atlanta,excel,33
+Auburn,excel,0
+Auburn Hills,excel,1
+Auckland,excel,1
+Augsburg,excel,0
+August,excel,0
+Austin,excel,0
+Australia,excel,15
+Austria,excel,7
+Aveiro,excel,20
+Avignon,excel,0
+B_li,excel,0
+Baltimore,excel,1
+Bamberg,excel,11
+Bandung,excel,0
+Bangalore,excel,30
+Bangkok,excel,0
+Barcelona,excel,18
+Bayreuth,excel,0
+Beijing,excel,2
+Bekasi,excel,1
+Belgium,excel,3
+Belgrade,excel,0
+Belo Horizonte,excel,1
+Bengaluru,excel,0
+Bentonville,excel,3
+Berlin,excel,2
+Bern,excel,0
+Bethlehem,excel,0
+Bh_vnagar,excel,0
+Bielefeld,excel,1
+Bitterfeld,excel,1
+Bochum,excel,1
+Bogot,excel,11
+Bologna,excel,0
+Bonn,excel,1
+Bordeaux,excel,0
+Boston,excel,4
+Bourges,excel,0
+Braga,excel,1
+Brandenburg,excel,1
+Braselton,excel,0
+Braslia,excel,0
+Bratislava,excel,1
+Braunschweig,excel,5
+Brazil,excel,32
+Brits,excel,0
+Brno,excel,0
+Bron,excel,0
+Brussels,excel,0
+Bucharest,excel,2
+Budapest,excel,14
+Buford,excel,1
+Bulgaria,excel,1
+Burlington,excel,0
+Burnsville,excel,9
+Bursa,excel,22
+Busan,excel,0
+C_l_ra_i,excel,0
+Caen,excel,0
+Calais,excel,0
+Calama,excel,0
+Cali,excel,0
+California,excel,12
+Campinas,excel,50
+Campo Grande,excel,0
+Canada,excel,1
+Cartago,excel,2
+Castelo Branco,excel,0
+Celaya,excel,8
+Cergy,excel,0
+Chad,excel,0
+Chandler,excel,4
+Changchun,excel,1
+Changsha,excel,0
+Changzhou,excel,1
+Charleston,excel,25
+Charlotte,excel,4
+Chengdu,excel,1
+Chennai,excel,17
+Chicago,excel,6
+Chihuahua,excel,8
+Chile,excel,0
+China,excel,8
+Chongqing,excel,0
+Chtillon,excel,0
+Clermont,excel,0
+Coimbatore,excel,6
+Colombia,excel,0
+Colorado,excel,0
+Connecticut,excel,0
+Conshohocken,excel,0
+Corpus Christi,excel,1
+Costa Rica,excel,2
+Courcouronnes,excel,0
+Craiova,excel,0
+Crteil,excel,0
+Cz_stochowa,excel,52
+Czech,excel,1
+Czech Republic,excel,3
+Czechia,excel,24
+Dallas,excel,0
+Dayton,excel,1
+Debrecen,excel,24
+Decatur,excel,2
+Delaware,excel,3
+Denmark,excel,11
+Denver,excel,6
+Detroit,excel,2
+Dieppe,excel,0
+Dornbirn,excel,0
+Dortmund,excel,0
+Dresden,excel,0
+Dsseldorf,excel,0
+Dubai,excel,1
+Dublin,excel,0
+Duncan,excel,1
+Edmonton,excel,0
+Eger,excel,3
+Egypt,excel,1
+Eindhoven,excel,0
+Eisenach,excel,1
+El Paso,excel,0
+Europe,excel,3
+Fairport,excel,5
+Farmington Hills,excel,17
+Faro,excel,0
+Fenton,excel,0
+Finland,excel,0
+Florence,excel,2
+Flores,excel,0
+Florida,excel,5
+Flowery Branch,excel,0
+Fort Lauderdale,excel,4
+Fountain Inn,excel,0
+France,excel,0
+Frankfurt,excel,0
+Fridley,excel,0
+Friedrichshafen,excel,11
+Gainesville,excel,5
+Gaithersburg,excel,0
+Garrett,excel,2
+Gelsenkirchen,excel,0
+Gennevilliers,excel,0
+Georgia,excel,6
+Germany,excel,30
+Ghana,excel,0
+Gieen,excel,0
+Gliwice,excel,6
+Gmez Palacio,excel,2
+Gothenburg,excel,1
+Grand Rapids,excel,1
+Graz,excel,0
+Greece,excel,0
+Greenville,excel,2
+Greer,excel,1
+Grove City,excel,2
+Guadalajara,excel,4
+Guadalupe,excel,0
+Guangzhou,excel,2
+Hagen,excel,0
+Hamamatsu,excel,0
+Hanau,excel,11
+Hangzhou,excel,0
+Hannover,excel,2
+Hanoi,excel,4
+Hartland,excel,1
+Hawaii,excel,0
+Hebron,excel,2
+Heilbronn,excel,2
+High Point,excel,0
+Ho Chi Minh City,excel,0
+Hoffman Estates,excel,0
+Hong Kong,excel,0
+Houston,excel,0
+Hungary,excel,1
+Hyder_b_d,excel,11
+Idaho,excel,0
+Illinois,excel,5
+Immenstadt,excel,1
+Incheon,excel,0
+Independence,excel,0
+India,excel,17
+Indiana,excel,6
+Indonesia,excel,0
+Indore,excel,0
+Ingolstadt,excel,0
+Innsbruck,excel,2
+Ireland,excel,0
+Istanbul,excel,1
+Italy,excel,6
+Jablonec nad Nisou,excel,0
+Jacksonville,excel,0
+Jaipur,excel,0
+Jakarta,excel,0
+Jamaica,excel,1
+Jamshedpur,excel,0
+Japan,excel,15
+Jersey City,excel,0
+Jiaxing,excel,0
+Jinan,excel,0
+Johannesburg,excel,1
+Jurez,excel,2
+Kalamazoo,excel,0
+Kaunas,excel,0
+Kecskemt,excel,2
+Klagenfurt,excel,0
+Koblenz,excel,1
+Kocaeli,excel,1
+Kranj,excel,0
+Kuala Lumpur,excel,0
+LA,excel,1
+Lafayette,excel,2
+Lancaster,excel,0
+Langenhagen,excel,0
+Laredo,excel,4
+Le Havre,excel,0
+Leipzig,excel,0
+Leverkusen,excel,0
+Lille,excel,1
+Lincoln,excel,0
+Lincolnshire,excel,4
+Lincolnton,excel,16
+Linz,excel,0
+Lisbon,excel,2
+Livonia,excel,0
+London,excel,1
+Londonderry,excel,1
+Lorient,excel,0
+Los Angeles,excel,0
+Louisiana,excel,6
+Lucknow,excel,0
+Lyon,excel,0
+Madrid,excel,13
+Mafra,excel,0
+Magdeburg,excel,0
+Maine,excel,1
+Malaysia,excel,23
+Manila,excel,0
+Manisa,excel,0
+Mankato,excel,15
+Marshall,excel,0
+Marysville,excel,7
+Massachusetts,excel,16
+Mechanicsville,excel,0
+Mechelen,excel,0
+Melun,excel,0
+Memphis,excel,0
+Mesa,excel,11
+Metz,excel,0
+Mexico,excel,33
+Mexico City,excel,0
+Miami,excel,0
+Michigan,excel,1
+Milan,excel,1
+Minneapolis,excel,0
+Minnesota,excel,1
+Miramar,excel,0
+Mississippi,excel,7
+Montana,excel,0
+Monterrey,excel,23
+Montreuil,excel,0
+Mooresville,excel,1
+Morocco,excel,9
+Morrisville,excel,0
+Mount Prospect,excel,6
+Mrignac,excel,0
+Mulhouse,excel,0
+Mumbai,excel,1
+Munich,excel,0
+Munster,excel,1
+Mut,excel,0
+Nancy,excel,0
+Nantes,excel,0
+Nasushiobara,excel,0
+Nebraska,excel,0
+Nederland,excel,2
+Netherlands,excel,0
+Neuwied,excel,0
+Nevada,excel,9
+New Hampshire,excel,2
+New Jersey,excel,0
+New York,excel,0
+New Zealand,excel,1
+Niagara,excel,0
+Nigeria,excel,0
+Nmes,excel,0
+North Carolina,excel,0
+North Charleston,excel,3
+Northern America,excel,2
+Northville,excel,7
+Norway,excel,0
+Nottingham,excel,0
+Novi Sad,excel,0
+Oak Brook,excel,2
+Oeiras,excel,0
+Ohio,excel,1
+Oregon,excel,1
+Orlando,excel,1
+Orlans,excel,0
+Osnabrck,excel,9
+Owatonna,excel,2
+Pamplona,excel,4
+Pan_evo,excel,1
+Panama,excel,2
+Pancevo,excel,1
+Paris,excel,0
+Passau,excel,8
+Pennsylvania,excel,0
+Peru,excel,1
+Petaling Jaya,excel,3
+Pforzheim,excel,1
+Philadelphia,excel,0
+Phoenix,excel,1
+Pierre,excel,0
+Pittsburgh,excel,0
+Pleasanton,excel,1
+Plymouth,excel,14
+Plze_,excel,1
+Poitiers,excel,0
+Poland,excel,19
+Ponte de Lima,excel,2
+Port Huron,excel,0
+Portland,excel,0
+Porto,excel,0
+Portugal,excel,29
+Prague,excel,0
+Pruszkw,excel,0
+Pune,excel,5
+Puteaux,excel,1
+Qingdao,excel,1
+Quertaro,excel,13
+R_jkot,excel,0
+Raleigh,excel,0
+Ramos Arizpe,excel,12
+Ravensburg,excel,1
+Rayong,excel,3
+Reutlingen,excel,1
+Reynosa,excel,5
+Rio Bravo,excel,0
+Rizhao,excel,0
+Rolla,excel,1
+Romania,excel,18
+Roseville,excel,7
+Saarbrcken,excel,1
+Sacramento,excel,0
+Saint Joseph,excel,0
+Saint Paul,excel,0
+Saitama,excel,2
+Sakarya,excel,1
+Salamanca,excel,0
+Salt Lake City,excel,0
+Salzburg,excel,12
+San,excel,0
+San Antonio,excel,0
+San Diego,excel,0
+San Francisco,excel,0
+San Luis Potos,excel,7
+Santa Barbara,excel,0
+Santa Fe,excel,2
+Santa Fe Springs,excel,1
+Santa Rosa Jauregui,excel,1
+Schweinfurt,excel,0
+Seattle,excel,0
+Seoul,excel,0
+Serbia,excel,7
+Setbal,excel,0
+Shah Alam,excel,0
+Shanghai,excel,32
+Shelby,excel,0
+Shenyang,excel,0
+Shibuya,excel,0
+Sibiu,excel,0
+Singapore,excel,3
+Slovakia,excel,5
+Slovenia,excel,1
+So Bernardo do Campo,excel,2
+So Paulo,excel,1
+Socorro,excel,2
+Sofia,excel,0
+Solihull,excel,2
+Sorocaba,excel,0
+South Africa,excel,0
+South Carolina,excel,35
+South Dakota,excel,0
+Southampton,excel,1
+Spain,excel,3
+Sri Lanka,excel,0
+Stamford,excel,0
+Strasbourg,excel,0
+Stuttgart,excel,5
+Sumar,excel,3
+Summerville,excel,2
+Sunnyvale,excel,1
+Suzhou,excel,1
+Switzerland,excel,0
+Sydney,excel,0
+Taishan,excel,0
+Taiwan,excel,0
+Tampa,excel,1
+Tennessee,excel,0
+Texas,excel,1
+Thailand,excel,13
+Tianjin,excel,0
+Timi_oara,excel,3
+Tlaquepaque,excel,0
+Tochigi,excel,0
+Tokyo,excel,1
+Toluca,excel,13
+Toulouse,excel,0
+Toyota,excel,0
+Trnava,excel,11
+Trujillo,excel,0
+Tsuchiura,excel,1
+Tulsa,excel,0
+Turin,excel,0
+Turkey,excel,0
+Tuscaloosa,excel,6
+Ukraine,excel,0
+United Kingdom,excel,4
+United States,excel,5
+Unity,excel,0
+Utrecht,excel,0
+Vermont,excel,0
+Vernier,excel,0
+Vernon,excel,0
+Vernon Hills,excel,3
+Vienna,excel,0
+Vietnam,excel,7
+Vigo,excel,1
+Vila Real,excel,0
+Villa Park,excel,9
+Vilnius,excel,5
+Virginia,excel,0
+Viseu,excel,0
+Walnut Ridge,excel,2
+Warsaw,excel,7
+Wartburg,excel,0
+Washington,excel,5
+Watertown,excel,0
+Weihai,excel,0
+Welcome,excel,0
+Wetzlar,excel,0
+Wilde,excel,1
+Wilmington,excel,0
+Windsor,excel,2
+Wisconsin,excel,3
+Wroc_aw,excel,1
+Wuhan,excel,12
+Wuxi,excel,0
+Yokohama,excel,7
+Zamora,excel,0
+Zaria,excel,0
+Zrich,excel,3
+Zwolle,excel,0
+_esk Bud_jovice,excel,5
+_zmir,excel,3
+,excel,54
+Aachen,tableau,0
+Aguascalientes,tableau,0
+Albion,tableau,0
+Alexandria,tableau,0
+Alicante,tableau,0
+Allen Park,tableau,0
+Allentown,tableau,0
+Almaty,tableau,0
+Ambato,tableau,0
+Amiens,tableau,0
+Amsterdam,tableau,0
+Anderlecht,tableau,0
+Anderson,tableau,0
+Angoulme,tableau,0
+Ankara,tableau,0
+Anna,tableau,0
+Ansbach,tableau,0
+Antofagasta,tableau,0
+Antwerp,tableau,0
+Arizona,tableau,0
+Arkansas,tableau,1
+Armenia,tableau,0
+Arras,tableau,0
+Aschaffenburg,tableau,0
+Asia,tableau,0
+Athens,tableau,0
+Atlanta,tableau,6
+Auburn,tableau,0
+Auburn Hills,tableau,0
+Auckland,tableau,0
+Augsburg,tableau,0
+August,tableau,0
+Austin,tableau,0
+Australia,tableau,0
+Austria,tableau,0
+Aveiro,tableau,3
+Avignon,tableau,0
+B_li,tableau,0
+Baltimore,tableau,0
+Bamberg,tableau,12
+Bandung,tableau,0
+Bangalore,tableau,4
+Bangkok,tableau,0
+Barcelona,tableau,3
+Bayreuth,tableau,0
+Beijing,tableau,0
+Bekasi,tableau,0
+Belgium,tableau,0
+Belgrade,tableau,0
+Belo Horizonte,tableau,0
+Bengaluru,tableau,0
+Bentonville,tableau,0
+Berlin,tableau,1
+Bern,tableau,0
+Bethlehem,tableau,0
+Bh_vnagar,tableau,0
+Bielefeld,tableau,0
+Bitterfeld,tableau,0
+Bochum,tableau,0
+Bogot,tableau,0
+Bologna,tableau,0
+Bonn,tableau,0
+Bordeaux,tableau,0
+Boston,tableau,0
+Bourges,tableau,0
+Braga,tableau,0
+Brandenburg,tableau,0
+Braselton,tableau,0
+Braslia,tableau,0
+Bratislava,tableau,0
+Braunschweig,tableau,0
+Brazil,tableau,0
+Brits,tableau,0
+Brno,tableau,0
+Bron,tableau,0
+Brussels,tableau,0
+Bucharest,tableau,0
+Budapest,tableau,4
+Buford,tableau,0
+Bulgaria,tableau,0
+Burlington,tableau,0
+Burnsville,tableau,0
+Bursa,tableau,7
+Busan,tableau,0
+C_l_ra_i,tableau,0
+Caen,tableau,0
+Calais,tableau,0
+Calama,tableau,0
+Cali,tableau,0
+California,tableau,0
+Campinas,tableau,4
+Campo Grande,tableau,0
+Canada,tableau,0
+Cartago,tableau,0
+Castelo Branco,tableau,0
+Celaya,tableau,0
+Cergy,tableau,0
+Chad,tableau,0
+Chandler,tableau,0
+Changchun,tableau,0
+Changsha,tableau,0
+Changzhou,tableau,0
+Charleston,tableau,17
+Charlotte,tableau,1
+Chengdu,tableau,0
+Chennai,tableau,3
+Chicago,tableau,0
+Chihuahua,tableau,1
+Chile,tableau,0
+China,tableau,0
+Chongqing,tableau,0
+Chtillon,tableau,0
+Clermont,tableau,0
+Coimbatore,tableau,0
+Colombia,tableau,0
+Colorado,tableau,0
+Connecticut,tableau,0
+Conshohocken,tableau,0
+Corpus Christi,tableau,0
+Costa Rica,tableau,0
+Courcouronnes,tableau,0
+Craiova,tableau,0
+Crteil,tableau,0
+Cz_stochowa,tableau,0
+Czech,tableau,0
+Czech Republic,tableau,0
+Czechia,tableau,0
+Dallas,tableau,0
+Dayton,tableau,0
+Debrecen,tableau,0
+Decatur,tableau,0
+Delaware,tableau,0
+Denmark,tableau,0
+Denver,tableau,3
+Detroit,tableau,0
+Dieppe,tableau,0
+Dornbirn,tableau,0
+Dortmund,tableau,0
+Dresden,tableau,0
+Dsseldorf,tableau,0
+Dubai,tableau,0
+Dublin,tableau,0
+Duncan,tableau,0
+Edmonton,tableau,0
+Eger,tableau,0
+Egypt,tableau,0
+Eindhoven,tableau,0
+Eisenach,tableau,0
+El Paso,tableau,0
+Europe,tableau,0
+Fairport,tableau,0
+Farmington Hills,tableau,0
+Faro,tableau,0
+Fenton,tableau,0
+Finland,tableau,0
+Florence,tableau,1
+Flores,tableau,0
+Florida,tableau,0
+Flowery Branch,tableau,0
+Fort Lauderdale,tableau,0
+Fountain Inn,tableau,0
+France,tableau,0
+Frankfurt,tableau,0
+Fridley,tableau,0
+Friedrichshafen,tableau,0
+Gainesville,tableau,0
+Gaithersburg,tableau,0
+Garrett,tableau,0
+Gelsenkirchen,tableau,0
+Gennevilliers,tableau,0
+Georgia,tableau,0
+Germany,tableau,0
+Ghana,tableau,0
+Gieen,tableau,0
+Gliwice,tableau,0
+Gmez Palacio,tableau,0
+Gothenburg,tableau,0
+Grand Rapids,tableau,0
+Graz,tableau,0
+Greece,tableau,0
+Greenville,tableau,0
+Greer,tableau,1
+Grove City,tableau,0
+Guadalajara,tableau,0
+Guadalupe,tableau,0
+Guangzhou,tableau,0
+Hagen,tableau,0
+Hamamatsu,tableau,0
+Hanau,tableau,0
+Hangzhou,tableau,0
+Hannover,tableau,0
+Hanoi,tableau,0
+Hartland,tableau,0
+Hawaii,tableau,0
+Hebron,tableau,0
+Heilbronn,tableau,0
+High Point,tableau,0
+Ho Chi Minh City,tableau,0
+Hoffman Estates,tableau,0
+Hong Kong,tableau,0
+Houston,tableau,0
+Hungary,tableau,0
+Hyder_b_d,tableau,2
+Idaho,tableau,0
+Illinois,tableau,0
+Immenstadt,tableau,0
+Incheon,tableau,0
+Independence,tableau,0
+India,tableau,4
+Indiana,tableau,2
+Indonesia,tableau,0
+Indore,tableau,0
+Ingolstadt,tableau,0
+Innsbruck,tableau,0
+Ireland,tableau,0
+Istanbul,tableau,0
+Italy,tableau,0
+Jablonec nad Nisou,tableau,0
+Jacksonville,tableau,0
+Jaipur,tableau,0
+Jakarta,tableau,0
+Jamaica,tableau,0
+Jamshedpur,tableau,0
+Japan,tableau,2
+Jersey City,tableau,0
+Jiaxing,tableau,0
+Jinan,tableau,0
+Johannesburg,tableau,0
+Jurez,tableau,0
+Kalamazoo,tableau,0
+Kaunas,tableau,0
+Kecskemt,tableau,0
+Klagenfurt,tableau,0
+Koblenz,tableau,0
+Kocaeli,tableau,0
+Kranj,tableau,0
+Kuala Lumpur,tableau,0
+LA,tableau,0
+Lafayette,tableau,0
+Lancaster,tableau,0
+Langenhagen,tableau,0
+Laredo,tableau,0
+Le Havre,tableau,0
+Leipzig,tableau,0
+Leverkusen,tableau,0
+Lille,tableau,0
+Lincoln,tableau,0
+Lincolnshire,tableau,0
+Lincolnton,tableau,0
+Linz,tableau,0
+Lisbon,tableau,0
+Livonia,tableau,0
+London,tableau,1
+Londonderry,tableau,0
+Lorient,tableau,0
+Los Angeles,tableau,0
+Louisiana,tableau,0
+Lucknow,tableau,0
+Lyon,tableau,0
+Madrid,tableau,4
+Mafra,tableau,0
+Magdeburg,tableau,0
+Maine,tableau,0
+Malaysia,tableau,1
+Manila,tableau,0
+Manisa,tableau,0
+Mankato,tableau,0
+Marshall,tableau,0
+Marysville,tableau,0
+Massachusetts,tableau,1
+Mechanicsville,tableau,0
+Mechelen,tableau,0
+Melun,tableau,0
+Memphis,tableau,0
+Mesa,tableau,0
+Metz,tableau,0
+Mexico,tableau,4
+Mexico City,tableau,0
+Miami,tableau,0
+Michigan,tableau,0
+Milan,tableau,0
+Minneapolis,tableau,0
+Minnesota,tableau,0
+Miramar,tableau,0
+Mississippi,tableau,1
+Montana,tableau,0
+Monterrey,tableau,0
+Montreuil,tableau,0
+Mooresville,tableau,0
+Morocco,tableau,0
+Morrisville,tableau,0
+Mount Prospect,tableau,0
+Mrignac,tableau,0
+Mulhouse,tableau,0
+Mumbai,tableau,0
+Munich,tableau,0
+Munster,tableau,0
+Mut,tableau,0
+Nancy,tableau,0
+Nantes,tableau,0
+Nasushiobara,tableau,0
+Nebraska,tableau,0
+Nederland,tableau,0
+Netherlands,tableau,0
+Neuwied,tableau,0
+Nevada,tableau,0
+New Hampshire,tableau,0
+New Jersey,tableau,0
+New York,tableau,0
+New Zealand,tableau,0
+Niagara,tableau,0
+Nigeria,tableau,0
+Nmes,tableau,0
+North Carolina,tableau,0
+North Charleston,tableau,0
+Northern America,tableau,0
+Northville,tableau,0
+Norway,tableau,0
+Nottingham,tableau,0
+Novi Sad,tableau,0
+Oak Brook,tableau,0
+Oeiras,tableau,0
+Ohio,tableau,0
+Oregon,tableau,0
+Orlando,tableau,0
+Orlans,tableau,0
+Osnabrck,tableau,0
+Owatonna,tableau,0
+Pamplona,tableau,0
+Pan_evo,tableau,0
+Panama,tableau,0
+Pancevo,tableau,0
+Paris,tableau,0
+Passau,tableau,0
+Pennsylvania,tableau,0
+Peru,tableau,0
+Petaling Jaya,tableau,2
+Pforzheim,tableau,0
+Philadelphia,tableau,0
+Phoenix,tableau,0
+Pierre,tableau,0
+Pittsburgh,tableau,0
+Pleasanton,tableau,0
+Plymouth,tableau,2
+Plze_,tableau,0
+Poitiers,tableau,0
+Poland,tableau,0
+Ponte de Lima,tableau,0
+Port Huron,tableau,0
+Portland,tableau,0
+Porto,tableau,0
+Portugal,tableau,1
+Prague,tableau,0
+Pruszkw,tableau,0
+Pune,tableau,0
+Puteaux,tableau,0
+Qingdao,tableau,0
+Quertaro,tableau,0
+R_jkot,tableau,0
+Raleigh,tableau,0
+Ramos Arizpe,tableau,0
+Ravensburg,tableau,0
+Rayong,tableau,0
+Reutlingen,tableau,0
+Reynosa,tableau,0
+Rio Bravo,tableau,0
+Rizhao,tableau,0
+Rolla,tableau,0
+Romania,tableau,0
+Roseville,tableau,0
+Saarbrcken,tableau,0
+Sacramento,tableau,0
+Saint Joseph,tableau,0
+Saint Paul,tableau,0
+Saitama,tableau,0
+Sakarya,tableau,0
+Salamanca,tableau,0
+Salt Lake City,tableau,0
+Salzburg,tableau,0
+San,tableau,0
+San Antonio,tableau,0
+San Diego,tableau,0
+San Francisco,tableau,0
+San Luis Potos,tableau,0
+Santa Barbara,tableau,0
+Santa Fe,tableau,0
+Santa Fe Springs,tableau,0
+Santa Rosa Jauregui,tableau,0
+Schweinfurt,tableau,0
+Seattle,tableau,0
+Seoul,tableau,0
+Serbia,tableau,2
+Setbal,tableau,0
+Shah Alam,tableau,0
+Shanghai,tableau,0
+Shelby,tableau,0
+Shenyang,tableau,0
+Shibuya,tableau,0
+Sibiu,tableau,0
+Singapore,tableau,0
+Slovakia,tableau,0
+Slovenia,tableau,0
+So Bernardo do Campo,tableau,0
+So Paulo,tableau,0
+Socorro,tableau,1
+Sofia,tableau,0
+Solihull,tableau,0
+Sorocaba,tableau,0
+South Africa,tableau,0
+South Carolina,tableau,0
+South Dakota,tableau,0
+Southampton,tableau,0
+Spain,tableau,0
+Sri Lanka,tableau,0
+Stamford,tableau,0
+Strasbourg,tableau,0
+Stuttgart,tableau,0
+Sumar,tableau,0
+Summerville,tableau,0
+Sunnyvale,tableau,0
+Suzhou,tableau,1
+Switzerland,tableau,0
+Sydney,tableau,0
+Taishan,tableau,0
+Taiwan,tableau,0
+Tampa,tableau,0
+Tennessee,tableau,0
+Texas,tableau,0
+Thailand,tableau,0
+Tianjin,tableau,0
+Timi_oara,tableau,0
+Tlaquepaque,tableau,0
+Tochigi,tableau,0
+Tokyo,tableau,0
+Toluca,tableau,0
+Toulouse,tableau,0
+Toyota,tableau,0
+Trnava,tableau,0
+Trujillo,tableau,0
+Tsuchiura,tableau,0
+Tulsa,tableau,0
+Turin,tableau,0
+Turkey,tableau,0
+Tuscaloosa,tableau,0
+Ukraine,tableau,0
+United Kingdom,tableau,1
+United States,tableau,1
+Unity,tableau,0
+Utrecht,tableau,0
+Vermont,tableau,0
+Vernier,tableau,0
+Vernon,tableau,0
+Vernon Hills,tableau,0
+Vienna,tableau,0
+Vietnam,tableau,0
+Vigo,tableau,0
+Vila Real,tableau,0
+Villa Park,tableau,0
+Vilnius,tableau,0
+Virginia,tableau,0
+Viseu,tableau,0
+Walnut Ridge,tableau,0
+Warsaw,tableau,1
+Wartburg,tableau,0
+Washington,tableau,0
+Watertown,tableau,0
+Weihai,tableau,0
+Welcome,tableau,0
+Wetzlar,tableau,0
+Wilde,tableau,0
+Wilmington,tableau,0
+Windsor,tableau,0
+Wisconsin,tableau,0
+Wroc_aw,tableau,0
+Wuhan,tableau,0
+Wuxi,tableau,0
+Yokohama,tableau,0
+Zamora,tableau,0
+Zaria,tableau,0
+Zrich,tableau,0
+Zwolle,tableau,0
+_esk Bud_jovice,tableau,2
+_zmir,tableau,0
+,tableau,1
+Aachen,powerbi,0
+Aguascalientes,powerbi,0
+Albion,powerbi,0
+Alexandria,powerbi,0
+Alicante,powerbi,0
+Allen Park,powerbi,0
+Allentown,powerbi,0
+Almaty,powerbi,0
+Ambato,powerbi,0
+Amiens,powerbi,0
+Amsterdam,powerbi,1
+Anderlecht,powerbi,0
+Anderson,powerbi,0
+Angoulme,powerbi,0
+Ankara,powerbi,0
+Anna,powerbi,0
+Ansbach,powerbi,2
+Antofagasta,powerbi,0
+Antwerp,powerbi,1
+Arizona,powerbi,1
+Arkansas,powerbi,0
+Armenia,powerbi,0
+Arras,powerbi,0
+Aschaffenburg,powerbi,0
+Asia,powerbi,0
+Athens,powerbi,0
+Atlanta,powerbi,7
+Auburn,powerbi,0
+Auburn Hills,powerbi,1
+Auckland,powerbi,0
+Augsburg,powerbi,0
+August,powerbi,0
+Austin,powerbi,0
+Australia,powerbi,4
+Austria,powerbi,0
+Aveiro,powerbi,8
+Avignon,powerbi,0
+B_li,powerbi,0
+Baltimore,powerbi,1
+Bamberg,powerbi,8
+Bandung,powerbi,0
+Bangalore,powerbi,30
+Bangkok,powerbi,0
+Barcelona,powerbi,4
+Bayreuth,powerbi,0
+Beijing,powerbi,0
+Bekasi,powerbi,1
+Belgium,powerbi,2
+Belgrade,powerbi,0
+Belo Horizonte,powerbi,1
+Bengaluru,powerbi,0
+Bentonville,powerbi,0
+Berlin,powerbi,0
+Bern,powerbi,0
+Bethlehem,powerbi,0
+Bh_vnagar,powerbi,0
+Bielefeld,powerbi,0
+Bitterfeld,powerbi,0
+Bochum,powerbi,0
+Bogot,powerbi,10
+Bologna,powerbi,0
+Bonn,powerbi,0
+Bordeaux,powerbi,0
+Boston,powerbi,2
+Bourges,powerbi,0
+Braga,powerbi,0
+Brandenburg,powerbi,1
+Braselton,powerbi,0
+Braslia,powerbi,0
+Bratislava,powerbi,0
+Braunschweig,powerbi,0
+Brazil,powerbi,36
+Brits,powerbi,2
+Brno,powerbi,0
+Bron,powerbi,0
+Brussels,powerbi,0
+Bucharest,powerbi,3
+Budapest,powerbi,18
+Buford,powerbi,0
+Bulgaria,powerbi,1
+Burlington,powerbi,0
+Burnsville,powerbi,4
+Bursa,powerbi,13
+Busan,powerbi,0
+C_l_ra_i,powerbi,1
+Caen,powerbi,0
+Calais,powerbi,0
+Calama,powerbi,0
+Cali,powerbi,0
+California,powerbi,1
+Campinas,powerbi,66
+Campo Grande,powerbi,0
+Canada,powerbi,0
+Cartago,powerbi,0
+Castelo Branco,powerbi,0
+Celaya,powerbi,1
+Cergy,powerbi,0
+Chad,powerbi,0
+Chandler,powerbi,0
+Changchun,powerbi,0
+Changsha,powerbi,0
+Changzhou,powerbi,1
+Charleston,powerbi,15
+Charlotte,powerbi,2
+Chengdu,powerbi,1
+Chennai,powerbi,18
+Chicago,powerbi,1
+Chihuahua,powerbi,2
+Chile,powerbi,0
+China,powerbi,0
+Chongqing,powerbi,0
+Chtillon,powerbi,0
+Clermont,powerbi,0
+Coimbatore,powerbi,5
+Colombia,powerbi,0
+Colorado,powerbi,0
+Connecticut,powerbi,0
+Conshohocken,powerbi,0
+Corpus Christi,powerbi,0
+Costa Rica,powerbi,0
+Courcouronnes,powerbi,0
+Craiova,powerbi,0
+Crteil,powerbi,0
+Cz_stochowa,powerbi,13
+Czech,powerbi,0
+Czech Republic,powerbi,1
+Czechia,powerbi,7
+Dallas,powerbi,0
+Dayton,powerbi,0
+Debrecen,powerbi,3
+Decatur,powerbi,0
+Delaware,powerbi,0
+Denmark,powerbi,4
+Denver,powerbi,0
+Detroit,powerbi,0
+Dieppe,powerbi,0
+Dornbirn,powerbi,0
+Dortmund,powerbi,0
+Dresden,powerbi,0
+Dsseldorf,powerbi,0
+Dubai,powerbi,0
+Dublin,powerbi,0
+Duncan,powerbi,0
+Edmonton,powerbi,0
+Eger,powerbi,2
+Egypt,powerbi,0
+Eindhoven,powerbi,0
+Eisenach,powerbi,0
+El Paso,powerbi,0
+Europe,powerbi,0
+Fairport,powerbi,0
+Farmington Hills,powerbi,3
+Faro,powerbi,0
+Fenton,powerbi,0
+Finland,powerbi,0
+Florence,powerbi,1
+Flores,powerbi,0
+Florida,powerbi,0
+Flowery Branch,powerbi,0
+Fort Lauderdale,powerbi,2
+Fountain Inn,powerbi,0
+France,powerbi,0
+Frankfurt,powerbi,0
+Fridley,powerbi,0
+Friedrichshafen,powerbi,2
+Gainesville,powerbi,0
+Gaithersburg,powerbi,0
+Garrett,powerbi,2
+Gelsenkirchen,powerbi,0
+Gennevilliers,powerbi,0
+Georgia,powerbi,1
+Germany,powerbi,10
+Ghana,powerbi,0
+Gieen,powerbi,0
+Gliwice,powerbi,4
+Gmez Palacio,powerbi,0
+Gothenburg,powerbi,0
+Grand Rapids,powerbi,0
+Graz,powerbi,0
+Greece,powerbi,0
+Greenville,powerbi,0
+Greer,powerbi,2
+Grove City,powerbi,0
+Guadalajara,powerbi,1
+Guadalupe,powerbi,0
+Guangzhou,powerbi,0
+Hagen,powerbi,0
+Hamamatsu,powerbi,0
+Hanau,powerbi,3
+Hangzhou,powerbi,1
+Hannover,powerbi,1
+Hanoi,powerbi,0
+Hartland,powerbi,0
+Hawaii,powerbi,0
+Hebron,powerbi,0
+Heilbronn,powerbi,0
+High Point,powerbi,0
+Ho Chi Minh City,powerbi,0
+Hoffman Estates,powerbi,0
+Hong Kong,powerbi,0
+Houston,powerbi,0
+Hungary,powerbi,2
+Hyder_b_d,powerbi,12
+Idaho,powerbi,0
+Illinois,powerbi,3
+Immenstadt,powerbi,0
+Incheon,powerbi,0
+Independence,powerbi,0
+India,powerbi,16
+Indiana,powerbi,9
+Indonesia,powerbi,0
+Indore,powerbi,0
+Ingolstadt,powerbi,0
+Innsbruck,powerbi,0
+Ireland,powerbi,0
+Istanbul,powerbi,0
+Italy,powerbi,4
+Jablonec nad Nisou,powerbi,0
+Jacksonville,powerbi,0
+Jaipur,powerbi,0
+Jakarta,powerbi,0
+Jamaica,powerbi,0
+Jamshedpur,powerbi,0
+Japan,powerbi,13
+Jersey City,powerbi,0
+Jiaxing,powerbi,1
+Jinan,powerbi,0
+Johannesburg,powerbi,0
+Jurez,powerbi,0
+Kalamazoo,powerbi,0
+Kaunas,powerbi,0
+Kecskemt,powerbi,0
+Klagenfurt,powerbi,0
+Koblenz,powerbi,0
+Kocaeli,powerbi,0
+Kranj,powerbi,0
+Kuala Lumpur,powerbi,0
+LA,powerbi,1
+Lafayette,powerbi,1
+Lancaster,powerbi,0
+Langenhagen,powerbi,0
+Laredo,powerbi,0
+Le Havre,powerbi,0
+Leipzig,powerbi,0
+Leverkusen,powerbi,0
+Lille,powerbi,0
+Lincoln,powerbi,0
+Lincolnshire,powerbi,1
+Lincolnton,powerbi,1
+Linz,powerbi,0
+Lisbon,powerbi,0
+Livonia,powerbi,0
+London,powerbi,0
+Londonderry,powerbi,0
+Lorient,powerbi,0
+Los Angeles,powerbi,0
+Louisiana,powerbi,11
+Lucknow,powerbi,0
+Lyon,powerbi,0
+Madrid,powerbi,4
+Mafra,powerbi,0
+Magdeburg,powerbi,0
+Maine,powerbi,0
+Malaysia,powerbi,6
+Manila,powerbi,0
+Manisa,powerbi,0
+Mankato,powerbi,0
+Marshall,powerbi,0
+Marysville,powerbi,1
+Massachusetts,powerbi,15
+Mechanicsville,powerbi,0
+Mechelen,powerbi,0
+Melun,powerbi,0
+Memphis,powerbi,0
+Mesa,powerbi,0
+Metz,powerbi,0
+Mexico,powerbi,12
+Mexico City,powerbi,0
+Miami,powerbi,0
+Michigan,powerbi,0
+Milan,powerbi,0
+Minneapolis,powerbi,0
+Minnesota,powerbi,0
+Miramar,powerbi,0
+Mississippi,powerbi,4
+Montana,powerbi,0
+Monterrey,powerbi,8
+Montreuil,powerbi,0
+Mooresville,powerbi,0
+Morocco,powerbi,3
+Morrisville,powerbi,0
+Mount Prospect,powerbi,2
+Mrignac,powerbi,0
+Mulhouse,powerbi,0
+Mumbai,powerbi,0
+Munich,powerbi,0
+Munster,powerbi,1
+Mut,powerbi,0
+Nancy,powerbi,0
+Nantes,powerbi,0
+Nasushiobara,powerbi,0
+Nebraska,powerbi,0
+Nederland,powerbi,0
+Netherlands,powerbi,0
+Neuwied,powerbi,0
+Nevada,powerbi,0
+New Hampshire,powerbi,0
+New Jersey,powerbi,0
+New York,powerbi,0
+New Zealand,powerbi,0
+Niagara,powerbi,0
+Nigeria,powerbi,0
+Nmes,powerbi,0
+North Carolina,powerbi,0
+North Charleston,powerbi,0
+Northern America,powerbi,1
+Northville,powerbi,1
+Norway,powerbi,0
+Nottingham,powerbi,0
+Novi Sad,powerbi,0
+Oak Brook,powerbi,0
+Oeiras,powerbi,0
+Ohio,powerbi,0
+Oregon,powerbi,0
+Orlando,powerbi,0
+Orlans,powerbi,0
+Osnabrck,powerbi,3
+Owatonna,powerbi,0
+Pamplona,powerbi,0
+Pan_evo,powerbi,0
+Panama,powerbi,2
+Pancevo,powerbi,1
+Paris,powerbi,0
+Passau,powerbi,5
+Pennsylvania,powerbi,0
+Peru,powerbi,0
+Petaling Jaya,powerbi,2
+Pforzheim,powerbi,0
+Philadelphia,powerbi,0
+Phoenix,powerbi,0
+Pierre,powerbi,0
+Pittsburgh,powerbi,0
+Pleasanton,powerbi,0
+Plymouth,powerbi,7
+Plze_,powerbi,0
+Poitiers,powerbi,0
+Poland,powerbi,6
+Ponte de Lima,powerbi,0
+Port Huron,powerbi,0
+Portland,powerbi,0
+Porto,powerbi,0
+Portugal,powerbi,11
+Prague,powerbi,0
+Pruszkw,powerbi,0
+Pune,powerbi,5
+Puteaux,powerbi,0
+Qingdao,powerbi,0
+Quertaro,powerbi,0
+R_jkot,powerbi,0
+Raleigh,powerbi,0
+Ramos Arizpe,powerbi,6
+Ravensburg,powerbi,0
+Rayong,powerbi,0
+Reutlingen,powerbi,1
+Reynosa,powerbi,0
+Rio Bravo,powerbi,1
+Rizhao,powerbi,0
+Rolla,powerbi,0
+Romania,powerbi,2
+Roseville,powerbi,0
+Saarbrcken,powerbi,0
+Sacramento,powerbi,0
+Saint Joseph,powerbi,0
+Saint Paul,powerbi,0
+Saitama,powerbi,1
+Sakarya,powerbi,0
+Salamanca,powerbi,0
+Salt Lake City,powerbi,0
+Salzburg,powerbi,2
+San,powerbi,0
+San Antonio,powerbi,0
+San Diego,powerbi,0
+San Francisco,powerbi,1
+San Luis Potos,powerbi,0
+Santa Barbara,powerbi,0
+Santa Fe,powerbi,1
+Santa Fe Springs,powerbi,0
+Santa Rosa Jauregui,powerbi,0
+Schweinfurt,powerbi,0
+Seattle,powerbi,0
+Seoul,powerbi,0
+Serbia,powerbi,13
+Setbal,powerbi,0
+Shah Alam,powerbi,0
+Shanghai,powerbi,10
+Shelby,powerbi,0
+Shenyang,powerbi,0
+Shibuya,powerbi,0
+Sibiu,powerbi,0
+Singapore,powerbi,0
+Slovakia,powerbi,0
+Slovenia,powerbi,0
+So Bernardo do Campo,powerbi,2
+So Paulo,powerbi,3
+Socorro,powerbi,1
+Sofia,powerbi,0
+Solihull,powerbi,0
+Sorocaba,powerbi,0
+South Africa,powerbi,0
+South Carolina,powerbi,5
+South Dakota,powerbi,1
+Southampton,powerbi,0
+Spain,powerbi,1
+Sri Lanka,powerbi,0
+Stamford,powerbi,0
+Strasbourg,powerbi,0
+Stuttgart,powerbi,0
+Sumar,powerbi,3
+Summerville,powerbi,0
+Sunnyvale,powerbi,0
+Suzhou,powerbi,1
+Switzerland,powerbi,0
+Sydney,powerbi,0
+Taishan,powerbi,0
+Taiwan,powerbi,0
+Tampa,powerbi,1
+Tennessee,powerbi,0
+Texas,powerbi,0
+Thailand,powerbi,6
+Tianjin,powerbi,0
+Timi_oara,powerbi,2
+Tlaquepaque,powerbi,0
+Tochigi,powerbi,0
+Tokyo,powerbi,0
+Toluca,powerbi,1
+Toulouse,powerbi,0
+Toyota,powerbi,0
+Trnava,powerbi,2
+Trujillo,powerbi,0
+Tsuchiura,powerbi,1
+Tulsa,powerbi,0
+Turin,powerbi,0
+Turkey,powerbi,0
+Tuscaloosa,powerbi,0
+Ukraine,powerbi,0
+United Kingdom,powerbi,0
+United States,powerbi,0
+Unity,powerbi,0
+Utrecht,powerbi,0
+Vermont,powerbi,0
+Vernier,powerbi,0
+Vernon,powerbi,0
+Vernon Hills,powerbi,0
+Vienna,powerbi,0
+Vietnam,powerbi,1
+Vigo,powerbi,0
+Vila Real,powerbi,0
+Villa Park,powerbi,1
+Vilnius,powerbi,0
+Virginia,powerbi,2
+Viseu,powerbi,0
+Walnut Ridge,powerbi,2
+Warsaw,powerbi,6
+Wartburg,powerbi,0
+Washington,powerbi,1
+Watertown,powerbi,0
+Weihai,powerbi,0
+Welcome,powerbi,0
+Wetzlar,powerbi,0
+Wilde,powerbi,0
+Wilmington,powerbi,0
+Windsor,powerbi,0
+Wisconsin,powerbi,1
+Wroc_aw,powerbi,0
+Wuhan,powerbi,0
+Wuxi,powerbi,0
+Yokohama,powerbi,3
+Zamora,powerbi,0
+Zaria,powerbi,0
+Zrich,powerbi,2
+Zwolle,powerbi,0
+_esk Bud_jovice,powerbi,2
+_zmir,powerbi,4
+,powerbi,15
+Aachen,sap,0
+Aguascalientes,sap,4
+Albion,sap,8
+Alexandria,sap,0
+Alicante,sap,0
+Allen Park,sap,0
+Allentown,sap,0
+Almaty,sap,0
+Ambato,sap,0
+Amiens,sap,0
+Amsterdam,sap,8
+Anderlecht,sap,5
+Anderson,sap,3
+Angoulme,sap,0
+Ankara,sap,0
+Anna,sap,0
+Ansbach,sap,4
+Antofagasta,sap,0
+Antwerp,sap,6
+Arizona,sap,1
+Arkansas,sap,7
+Armenia,sap,0
+Arras,sap,0
+Aschaffenburg,sap,2
+Asia,sap,0
+Athens,sap,0
+Atlanta,sap,37
+Auburn,sap,0
+Auburn Hills,sap,10
+Auckland,sap,0
+Augsburg,sap,0
+August,sap,3
+Austin,sap,1
+Australia,sap,7
+Austria,sap,9
+Aveiro,sap,20
+Avignon,sap,0
+B_li,sap,0
+Baltimore,sap,1
+Bamberg,sap,10
+Bandung,sap,0
+Bangalore,sap,165
+Bangkok,sap,2
+Barcelona,sap,6
+Bayreuth,sap,1
+Beijing,sap,4
+Bekasi,sap,0
+Belgium,sap,13
+Belgrade,sap,1
+Belo Horizonte,sap,2
+Bengaluru,sap,0
+Bentonville,sap,3
+Berlin,sap,4
+Bern,sap,0
+Bethlehem,sap,3
+Bh_vnagar,sap,0
+Bielefeld,sap,0
+Bitterfeld,sap,2
+Bochum,sap,0
+Bogot,sap,5
+Bologna,sap,0
+Bonn,sap,0
+Bordeaux,sap,0
+Boston,sap,4
+Bourges,sap,0
+Braga,sap,0
+Brandenburg,sap,3
+Braselton,sap,0
+Braslia,sap,0
+Bratislava,sap,0
+Braunschweig,sap,3
+Brazil,sap,77
+Brits,sap,1
+Brno,sap,0
+Bron,sap,0
+Brussels,sap,1
+Bucharest,sap,1
+Budapest,sap,59
+Buford,sap,3
+Bulgaria,sap,1
+Burlington,sap,0
+Burnsville,sap,5
+Bursa,sap,32
+Busan,sap,1
+C_l_ra_i,sap,1
+Caen,sap,0
+Calais,sap,0
+Calama,sap,0
+Cali,sap,0
+California,sap,10
+Campinas,sap,71
+Campo Grande,sap,0
+Canada,sap,1
+Cartago,sap,2
+Castelo Branco,sap,0
+Celaya,sap,7
+Cergy,sap,0
+Chad,sap,0
+Chandler,sap,8
+Changchun,sap,0
+Changsha,sap,0
+Changzhou,sap,2
+Charleston,sap,20
+Charlotte,sap,8
+Chengdu,sap,0
+Chennai,sap,168
+Chicago,sap,11
+Chihuahua,sap,37
+Chile,sap,0
+China,sap,48
+Chongqing,sap,0
+Chtillon,sap,0
+Clermont,sap,0
+Coimbatore,sap,16
+Colombia,sap,0
+Colorado,sap,9
+Connecticut,sap,0
+Conshohocken,sap,1
+Corpus Christi,sap,0
+Costa Rica,sap,0
+Courcouronnes,sap,0
+Craiova,sap,1
+Crteil,sap,0
+Cz_stochowa,sap,132
+Czech,sap,0
+Czech Republic,sap,5
+Czechia,sap,41
+Dallas,sap,0
+Dayton,sap,1
+Debrecen,sap,29
+Decatur,sap,4
+Delaware,sap,20
+Denmark,sap,10
+Denver,sap,1
+Detroit,sap,6
+Dieppe,sap,0
+Dornbirn,sap,0
+Dortmund,sap,0
+Dresden,sap,0
+Dsseldorf,sap,0
+Dubai,sap,4
+Dublin,sap,6
+Duncan,sap,0
+Edmonton,sap,1
+Eger,sap,9
+Egypt,sap,3
+Eindhoven,sap,0
+Eisenach,sap,1
+El Paso,sap,1
+Europe,sap,5
+Fairport,sap,1
+Farmington Hills,sap,6
+Faro,sap,0
+Fenton,sap,0
+Finland,sap,0
+Florence,sap,1
+Flores,sap,1
+Florida,sap,2
+Flowery Branch,sap,2
+Fort Lauderdale,sap,1
+Fountain Inn,sap,1
+France,sap,6
+Frankfurt,sap,0
+Fridley,sap,0
+Friedrichshafen,sap,32
+Gainesville,sap,15
+Gaithersburg,sap,0
+Garrett,sap,10
+Gelsenkirchen,sap,0
+Gennevilliers,sap,0
+Georgia,sap,0
+Germany,sap,51
+Ghana,sap,0
+Gieen,sap,0
+Gliwice,sap,6
+Gmez Palacio,sap,19
+Gothenburg,sap,4
+Grand Rapids,sap,1
+Graz,sap,1
+Greece,sap,0
+Greenville,sap,0
+Greer,sap,2
+Grove City,sap,2
+Guadalajara,sap,13
+Guadalupe,sap,1
+Guangzhou,sap,42
+Hagen,sap,0
+Hamamatsu,sap,0
+Hanau,sap,26
+Hangzhou,sap,3
+Hannover,sap,18
+Hanoi,sap,5
+Hartland,sap,1
+Hawaii,sap,0
+Hebron,sap,5
+Heilbronn,sap,1
+High Point,sap,0
+Ho Chi Minh City,sap,0
+Hoffman Estates,sap,0
+Hong Kong,sap,1
+Houston,sap,1
+Hungary,sap,8
+Hyder_b_d,sap,50
+Idaho,sap,1
+Illinois,sap,5
+Immenstadt,sap,0
+Incheon,sap,1
+Independence,sap,0
+India,sap,80
+Indiana,sap,53
+Indonesia,sap,0
+Indore,sap,0
+Ingolstadt,sap,0
+Innsbruck,sap,0
+Ireland,sap,0
+Istanbul,sap,10
+Italy,sap,4
+Jablonec nad Nisou,sap,2
+Jacksonville,sap,0
+Jaipur,sap,0
+Jakarta,sap,1
+Jamaica,sap,0
+Jamshedpur,sap,7
+Japan,sap,17
+Jersey City,sap,0
+Jiaxing,sap,22
+Jinan,sap,2
+Johannesburg,sap,4
+Jurez,sap,13
+Kalamazoo,sap,0
+Kaunas,sap,0
+Kecskemt,sap,3
+Klagenfurt,sap,0
+Koblenz,sap,3
+Kocaeli,sap,2
+Kranj,sap,0
+Kuala Lumpur,sap,0
+LA,sap,1
+Lafayette,sap,19
+Lancaster,sap,1
+Langenhagen,sap,1
+Laredo,sap,1
+Le Havre,sap,0
+Leipzig,sap,0
+Leverkusen,sap,0
+Lille,sap,0
+Lincoln,sap,0
+Lincolnshire,sap,1
+Lincolnton,sap,16
+Linz,sap,2
+Lisbon,sap,1
+Livonia,sap,9
+London,sap,1
+Londonderry,sap,0
+Lorient,sap,0
+Los Angeles,sap,0
+Louisiana,sap,23
+Lucknow,sap,3
+Lyon,sap,0
+Madrid,sap,8
+Mafra,sap,0
+Magdeburg,sap,0
+Maine,sap,3
+Malaysia,sap,37
+Manila,sap,0
+Manisa,sap,0
+Mankato,sap,23
+Marshall,sap,1
+Marysville,sap,20
+Massachusetts,sap,22
+Mechanicsville,sap,0
+Mechelen,sap,0
+Melun,sap,0
+Memphis,sap,2
+Mesa,sap,19
+Metz,sap,0
+Mexico,sap,65
+Mexico City,sap,2
+Miami,sap,1
+Michigan,sap,5
+Milan,sap,2
+Minneapolis,sap,0
+Minnesota,sap,1
+Miramar,sap,1
+Mississippi,sap,10
+Montana,sap,0
+Monterrey,sap,92
+Montreuil,sap,0
+Mooresville,sap,1
+Morocco,sap,8
+Morrisville,sap,0
+Mount Prospect,sap,4
+Mrignac,sap,0
+Mulhouse,sap,0
+Mumbai,sap,2
+Munich,sap,1
+Munster,sap,6
+Mut,sap,0
+Nancy,sap,0
+Nantes,sap,0
+Nasushiobara,sap,0
+Nebraska,sap,0
+Nederland,sap,1
+Netherlands,sap,2
+Neuwied,sap,6
+Nevada,sap,0
+New Hampshire,sap,1
+New Jersey,sap,1
+New York,sap,1
+New Zealand,sap,2
+Niagara,sap,0
+Nigeria,sap,0
+Nmes,sap,0
+North Carolina,sap,4
+North Charleston,sap,6
+Northern America,sap,0
+Northville,sap,22
+Norway,sap,0
+Nottingham,sap,2
+Novi Sad,sap,1
+Oak Brook,sap,0
+Oeiras,sap,0
+Ohio,sap,0
+Oregon,sap,0
+Orlando,sap,1
+Orlans,sap,0
+Osnabrck,sap,8
+Owatonna,sap,8
+Pamplona,sap,2
+Pan_evo,sap,3
+Panama,sap,0
+Pancevo,sap,1
+Paris,sap,0
+Passau,sap,13
+Pennsylvania,sap,3
+Peru,sap,0
+Petaling Jaya,sap,13
+Pforzheim,sap,0
+Philadelphia,sap,0
+Phoenix,sap,1
+Pierre,sap,0
+Pittsburgh,sap,0
+Pleasanton,sap,1
+Plymouth,sap,5
+Plze_,sap,3
+Poitiers,sap,0
+Poland,sap,74
+Ponte de Lima,sap,5
+Port Huron,sap,2
+Portland,sap,0
+Porto,sap,0
+Portugal,sap,39
+Prague,sap,0
+Pruszkw,sap,0
+Pune,sap,39
+Puteaux,sap,1
+Qingdao,sap,17
+Quertaro,sap,36
+R_jkot,sap,0
+Raleigh,sap,0
+Ramos Arizpe,sap,15
+Ravensburg,sap,1
+Rayong,sap,3
+Reutlingen,sap,1
+Reynosa,sap,16
+Rio Bravo,sap,1
+Rizhao,sap,1
+Rolla,sap,1
+Romania,sap,23
+Roseville,sap,0
+Saarbrcken,sap,8
+Sacramento,sap,0
+Saint Joseph,sap,2
+Saint Paul,sap,0
+Saitama,sap,4
+Sakarya,sap,8
+Salamanca,sap,0
+Salt Lake City,sap,0
+Salzburg,sap,16
+San,sap,0
+San Antonio,sap,0
+San Diego,sap,0
+San Francisco,sap,1
+San Luis Potos,sap,6
+Santa Barbara,sap,0
+Santa Fe,sap,0
+Santa Fe Springs,sap,1
+Santa Rosa Jauregui,sap,3
+Schweinfurt,sap,1
+Seattle,sap,1
+Seoul,sap,1
+Serbia,sap,20
+Setbal,sap,0
+Shah Alam,sap,0
+Shanghai,sap,64
+Shelby,sap,0
+Shenyang,sap,3
+Shibuya,sap,0
+Sibiu,sap,0
+Singapore,sap,5
+Slovakia,sap,15
+Slovenia,sap,3
+So Bernardo do Campo,sap,3
+So Paulo,sap,4
+Socorro,sap,3
+Sofia,sap,1
+Solihull,sap,8
+Sorocaba,sap,1
+South Africa,sap,2
+South Carolina,sap,47
+South Dakota,sap,17
+Southampton,sap,0
+Spain,sap,13
+Sri Lanka,sap,0
+Stamford,sap,0
+Strasbourg,sap,0
+Stuttgart,sap,0
+Sumar,sap,4
+Summerville,sap,5
+Sunnyvale,sap,0
+Suzhou,sap,3
+Switzerland,sap,0
+Sydney,sap,0
+Taishan,sap,1
+Taiwan,sap,0
+Tampa,sap,1
+Tennessee,sap,1
+Texas,sap,3
+Thailand,sap,17
+Tianjin,sap,1
+Timi_oara,sap,43
+Tlaquepaque,sap,2
+Tochigi,sap,0
+Tokyo,sap,1
+Toluca,sap,35
+Toulouse,sap,0
+Toyota,sap,0
+Trnava,sap,31
+Trujillo,sap,0
+Tsuchiura,sap,0
+Tulsa,sap,0
+Turin,sap,1
+Turkey,sap,2
+Tuscaloosa,sap,6
+Ukraine,sap,0
+United Kingdom,sap,9
+United States,sap,2
+Unity,sap,0
+Utrecht,sap,1
+Vermont,sap,0
+Vernier,sap,1
+Vernon,sap,0
+Vernon Hills,sap,8
+Vienna,sap,1
+Vietnam,sap,18
+Vigo,sap,1
+Vila Real,sap,0
+Villa Park,sap,5
+Vilnius,sap,1
+Virginia,sap,6
+Viseu,sap,0
+Walnut Ridge,sap,2
+Warsaw,sap,27
+Wartburg,sap,0
+Washington,sap,9
+Watertown,sap,0
+Weihai,sap,2
+Welcome,sap,1
+Wetzlar,sap,0
+Wilde,sap,1
+Wilmington,sap,0
+Windsor,sap,2
+Wisconsin,sap,2
+Wroc_aw,sap,15
+Wuhan,sap,23
+Wuxi,sap,0
+Yokohama,sap,9
+Zamora,sap,0
+Zaria,sap,0
+Zrich,sap,0
+Zwolle,sap,0
+_esk Bud_jovice,sap,5
+_zmir,sap,14
+,sap,63
+Aachen,jira,0
+Aguascalientes,jira,0
+Albion,jira,0
+Alexandria,jira,0
+Alicante,jira,0
+Allen Park,jira,0
+Allentown,jira,0
+Almaty,jira,0
+Ambato,jira,0
+Amiens,jira,0
+Amsterdam,jira,0
+Anderlecht,jira,0
+Anderson,jira,0
+Angoulme,jira,0
+Ankara,jira,0
+Anna,jira,0
+Ansbach,jira,0
+Antofagasta,jira,0
+Antwerp,jira,0
+Arizona,jira,0
+Arkansas,jira,0
+Armenia,jira,0
+Arras,jira,0
+Aschaffenburg,jira,0
+Asia,jira,0
+Athens,jira,0
+Atlanta,jira,1
+Auburn,jira,0
+Auburn Hills,jira,0
+Auckland,jira,0
+Augsburg,jira,0
+August,jira,0
+Austin,jira,0
+Australia,jira,0
+Austria,jira,0
+Aveiro,jira,8
+Avignon,jira,0
+B_li,jira,0
+Baltimore,jira,0
+Bamberg,jira,2
+Bandung,jira,0
+Bangalore,jira,19
+Bangkok,jira,0
+Barcelona,jira,0
+Bayreuth,jira,0
+Beijing,jira,0
+Bekasi,jira,0
+Belgium,jira,0
+Belgrade,jira,0
+Belo Horizonte,jira,0
+Bengaluru,jira,0
+Bentonville,jira,0
+Berlin,jira,2
+Bern,jira,0
+Bethlehem,jira,0
+Bh_vnagar,jira,0
+Bielefeld,jira,0
+Bitterfeld,jira,0
+Bochum,jira,0
+Bogot,jira,0
+Bologna,jira,0
+Bonn,jira,0
+Bordeaux,jira,0
+Boston,jira,0
+Bourges,jira,0
+Braga,jira,0
+Brandenburg,jira,0
+Braselton,jira,0
+Braslia,jira,0
+Bratislava,jira,0
+Braunschweig,jira,1
+Brazil,jira,2
+Brits,jira,0
+Brno,jira,0
+Bron,jira,0
+Brussels,jira,0
+Bucharest,jira,1
+Budapest,jira,3
+Buford,jira,0
+Bulgaria,jira,0
+Burlington,jira,0
+Burnsville,jira,0
+Bursa,jira,0
+Busan,jira,0
+C_l_ra_i,jira,0
+Caen,jira,0
+Calais,jira,0
+Calama,jira,0
+Cali,jira,0
+California,jira,0
+Campinas,jira,7
+Campo Grande,jira,0
+Canada,jira,1
+Cartago,jira,0
+Castelo Branco,jira,0
+Celaya,jira,0
+Cergy,jira,0
+Chad,jira,0
+Chandler,jira,0
+Changchun,jira,0
+Changsha,jira,0
+Changzhou,jira,0
+Charleston,jira,0
+Charlotte,jira,0
+Chengdu,jira,0
+Chennai,jira,6
+Chicago,jira,0
+Chihuahua,jira,0
+Chile,jira,0
+China,jira,0
+Chongqing,jira,0
+Chtillon,jira,0
+Clermont,jira,0
+Coimbatore,jira,2
+Colombia,jira,0
+Colorado,jira,0
+Connecticut,jira,1
+Conshohocken,jira,0
+Corpus Christi,jira,0
+Costa Rica,jira,0
+Courcouronnes,jira,0
+Craiova,jira,0
+Crteil,jira,0
+Cz_stochowa,jira,4
+Czech,jira,0
+Czech Republic,jira,0
+Czechia,jira,1
+Dallas,jira,0
+Dayton,jira,0
+Debrecen,jira,0
+Decatur,jira,0
+Delaware,jira,0
+Denmark,jira,1
+Denver,jira,2
+Detroit,jira,0
+Dieppe,jira,0
+Dornbirn,jira,0
+Dortmund,jira,0
+Dresden,jira,0
+Dsseldorf,jira,0
+Dubai,jira,0
+Dublin,jira,1
+Duncan,jira,0
+Edmonton,jira,0
+Eger,jira,0
+Egypt,jira,0
+Eindhoven,jira,0
+Eisenach,jira,0
+El Paso,jira,0
+Europe,jira,0
+Fairport,jira,5
+Farmington Hills,jira,0
+Faro,jira,0
+Fenton,jira,0
+Finland,jira,0
+Florence,jira,0
+Flores,jira,0
+Florida,jira,0
+Flowery Branch,jira,0
+Fort Lauderdale,jira,0
+Fountain Inn,jira,0
+France,jira,1
+Frankfurt,jira,0
+Fridley,jira,0
+Friedrichshafen,jira,0
+Gainesville,jira,0
+Gaithersburg,jira,0
+Garrett,jira,0
+Gelsenkirchen,jira,0
+Gennevilliers,jira,0
+Georgia,jira,0
+Germany,jira,2
+Ghana,jira,0
+Gieen,jira,0
+Gliwice,jira,0
+Gmez Palacio,jira,0
+Gothenburg,jira,0
+Grand Rapids,jira,0
+Graz,jira,0
+Greece,jira,0
+Greenville,jira,0
+Greer,jira,0
+Grove City,jira,0
+Guadalajara,jira,1
+Guadalupe,jira,0
+Guangzhou,jira,0
+Hagen,jira,0
+Hamamatsu,jira,0
+Hanau,jira,0
+Hangzhou,jira,0
+Hannover,jira,0
+Hanoi,jira,1
+Hartland,jira,0
+Hawaii,jira,0
+Hebron,jira,0
+Heilbronn,jira,0
+High Point,jira,0
+Ho Chi Minh City,jira,0
+Hoffman Estates,jira,0
+Hong Kong,jira,0
+Houston,jira,0
+Hungary,jira,0
+Hyder_b_d,jira,2
+Idaho,jira,0
+Illinois,jira,0
+Immenstadt,jira,0
+Incheon,jira,0
+Independence,jira,0
+India,jira,8
+Indiana,jira,2
+Indonesia,jira,0
+Indore,jira,0
+Ingolstadt,jira,0
+Innsbruck,jira,0
+Ireland,jira,0
+Istanbul,jira,0
+Italy,jira,0
+Jablonec nad Nisou,jira,0
+Jacksonville,jira,0
+Jaipur,jira,0
+Jakarta,jira,0
+Jamaica,jira,0
+Jamshedpur,jira,0
+Japan,jira,1
+Jersey City,jira,0
+Jiaxing,jira,0
+Jinan,jira,0
+Johannesburg,jira,0
+Jurez,jira,0
+Kalamazoo,jira,0
+Kaunas,jira,0
+Kecskemt,jira,0
+Klagenfurt,jira,0
+Koblenz,jira,0
+Kocaeli,jira,0
+Kranj,jira,0
+Kuala Lumpur,jira,0
+LA,jira,0
+Lafayette,jira,0
+Lancaster,jira,0
+Langenhagen,jira,0
+Laredo,jira,0
+Le Havre,jira,0
+Leipzig,jira,0
+Leverkusen,jira,0
+Lille,jira,0
+Lincoln,jira,0
+Lincolnshire,jira,0
+Lincolnton,jira,0
+Linz,jira,1
+Lisbon,jira,0
+Livonia,jira,0
+London,jira,1
+Londonderry,jira,0
+Lorient,jira,0
+Los Angeles,jira,0
+Louisiana,jira,0
+Lucknow,jira,0
+Lyon,jira,0
+Madrid,jira,0
+Mafra,jira,0
+Magdeburg,jira,0
+Maine,jira,1
+Malaysia,jira,0
+Manila,jira,0
+Manisa,jira,1
+Mankato,jira,0
+Marshall,jira,0
+Marysville,jira,0
+Massachusetts,jira,0
+Mechanicsville,jira,0
+Mechelen,jira,0
+Melun,jira,0
+Memphis,jira,0
+Mesa,jira,0
+Metz,jira,0
+Mexico,jira,0
+Mexico City,jira,0
+Miami,jira,0
+Michigan,jira,0
+Milan,jira,0
+Minneapolis,jira,0
+Minnesota,jira,0
+Miramar,jira,0
+Mississippi,jira,1
+Montana,jira,0
+Monterrey,jira,1
+Montreuil,jira,0
+Mooresville,jira,0
+Morocco,jira,0
+Morrisville,jira,0
+Mount Prospect,jira,0
+Mrignac,jira,0
+Mulhouse,jira,0
+Mumbai,jira,0
+Munich,jira,0
+Munster,jira,0
+Mut,jira,0
+Nancy,jira,0
+Nantes,jira,0
+Nasushiobara,jira,0
+Nebraska,jira,3
+Nederland,jira,0
+Netherlands,jira,0
+Neuwied,jira,0
+Nevada,jira,0
+New Hampshire,jira,0
+New Jersey,jira,0
+New York,jira,2
+New Zealand,jira,0
+Niagara,jira,0
+Nigeria,jira,0
+Nmes,jira,0
+North Carolina,jira,0
+North Charleston,jira,0
+Northern America,jira,0
+Northville,jira,0
+Norway,jira,0
+Nottingham,jira,0
+Novi Sad,jira,0
+Oak Brook,jira,0
+Oeiras,jira,0
+Ohio,jira,0
+Oregon,jira,0
+Orlando,jira,0
+Orlans,jira,0
+Osnabrck,jira,0
+Owatonna,jira,0
+Pamplona,jira,0
+Pan_evo,jira,0
+Panama,jira,0
+Pancevo,jira,0
+Paris,jira,0
+Passau,jira,0
+Pennsylvania,jira,0
+Peru,jira,0
+Petaling Jaya,jira,0
+Pforzheim,jira,0
+Philadelphia,jira,0
+Phoenix,jira,0
+Pierre,jira,0
+Pittsburgh,jira,0
+Pleasanton,jira,0
+Plymouth,jira,5
+Plze_,jira,0
+Poitiers,jira,0
+Poland,jira,1
+Ponte de Lima,jira,0
+Port Huron,jira,0
+Portland,jira,0
+Porto,jira,0
+Portugal,jira,2
+Prague,jira,0
+Pruszkw,jira,0
+Pune,jira,7
+Puteaux,jira,0
+Qingdao,jira,0
+Quertaro,jira,0
+R_jkot,jira,0
+Raleigh,jira,0
+Ramos Arizpe,jira,0
+Ravensburg,jira,0
+Rayong,jira,0
+Reutlingen,jira,1
+Reynosa,jira,0
+Rio Bravo,jira,0
+Rizhao,jira,0
+Rolla,jira,0
+Romania,jira,1
+Roseville,jira,0
+Saarbrcken,jira,0
+Sacramento,jira,0
+Saint Joseph,jira,0
+Saint Paul,jira,0
+Saitama,jira,0
+Sakarya,jira,0
+Salamanca,jira,0
+Salt Lake City,jira,0
+Salzburg,jira,0
+San,jira,0
+San Antonio,jira,0
+San Diego,jira,0
+San Francisco,jira,2
+San Luis Potos,jira,0
+Santa Barbara,jira,0
+Santa Fe,jira,0
+Santa Fe Springs,jira,0
+Santa Rosa Jauregui,jira,0
+Schweinfurt,jira,0
+Seattle,jira,0
+Seoul,jira,0
+Serbia,jira,2
+Setbal,jira,0
+Shah Alam,jira,0
+Shanghai,jira,0
+Shelby,jira,0
+Shenyang,jira,0
+Shibuya,jira,0
+Sibiu,jira,0
+Singapore,jira,0
+Slovakia,jira,0
+Slovenia,jira,0
+So Bernardo do Campo,jira,0
+So Paulo,jira,0
+Socorro,jira,0
+Sofia,jira,0
+Solihull,jira,0
+Sorocaba,jira,0
+South Africa,jira,0
+South Carolina,jira,0
+South Dakota,jira,0
+Southampton,jira,0
+Spain,jira,0
+Sri Lanka,jira,0
+Stamford,jira,0
+Strasbourg,jira,0
+Stuttgart,jira,0
+Sumar,jira,0
+Summerville,jira,0
+Sunnyvale,jira,0
+Suzhou,jira,0
+Switzerland,jira,0
+Sydney,jira,0
+Taishan,jira,0
+Taiwan,jira,0
+Tampa,jira,0
+Tennessee,jira,0
+Texas,jira,0
+Thailand,jira,0
+Tianjin,jira,0
+Timi_oara,jira,0
+Tlaquepaque,jira,0
+Tochigi,jira,0
+Tokyo,jira,0
+Toluca,jira,0
+Toulouse,jira,0
+Toyota,jira,0
+Trnava,jira,0
+Trujillo,jira,0
+Tsuchiura,jira,0
+Tulsa,jira,0
+Turin,jira,0
+Turkey,jira,0
+Tuscaloosa,jira,0
+Ukraine,jira,0
+United Kingdom,jira,0
+United States,jira,1
+Unity,jira,0
+Utrecht,jira,0
+Vermont,jira,0
+Vernier,jira,0
+Vernon,jira,0
+Vernon Hills,jira,1
+Vienna,jira,0
+Vietnam,jira,0
+Vigo,jira,0
+Vila Real,jira,0
+Villa Park,jira,0
+Vilnius,jira,0
+Virginia,jira,0
+Viseu,jira,0
+Walnut Ridge,jira,0
+Warsaw,jira,0
+Wartburg,jira,0
+Washington,jira,0
+Watertown,jira,0
+Weihai,jira,0
+Welcome,jira,0
+Wetzlar,jira,0
+Wilde,jira,0
+Wilmington,jira,0
+Windsor,jira,0
+Wisconsin,jira,0
+Wroc_aw,jira,0
+Wuhan,jira,0
+Wuxi,jira,0
+Yokohama,jira,1
+Zamora,jira,0
+Zaria,jira,0
+Zrich,jira,0
+Zwolle,jira,0
+_esk Bud_jovice,jira,2
+_zmir,jira,0
+,jira,0
+Aachen,confluence,0
+Aguascalientes,confluence,0
+Albion,confluence,0
+Alexandria,confluence,0
+Alicante,confluence,0
+Allen Park,confluence,0
+Allentown,confluence,0
+Almaty,confluence,0
+Ambato,confluence,0
+Amiens,confluence,0
+Amsterdam,confluence,0
+Anderlecht,confluence,0
+Anderson,confluence,0
+Angoulme,confluence,0
+Ankara,confluence,0
+Anna,confluence,0
+Ansbach,confluence,0
+Antofagasta,confluence,0
+Antwerp,confluence,0
+Arizona,confluence,0
+Arkansas,confluence,0
+Armenia,confluence,0
+Arras,confluence,0
+Aschaffenburg,confluence,0
+Asia,confluence,0
+Athens,confluence,0
+Atlanta,confluence,0
+Auburn,confluence,0
+Auburn Hills,confluence,0
+Auckland,confluence,0
+Augsburg,confluence,0
+August,confluence,0
+Austin,confluence,0
+Australia,confluence,0
+Austria,confluence,0
+Aveiro,confluence,2
+Avignon,confluence,0
+B_li,confluence,0
+Baltimore,confluence,0
+Bamberg,confluence,2
+Bandung,confluence,0
+Bangalore,confluence,4
+Bangkok,confluence,0
+Barcelona,confluence,0
+Bayreuth,confluence,0
+Beijing,confluence,0
+Bekasi,confluence,0
+Belgium,confluence,0
+Belgrade,confluence,0
+Belo Horizonte,confluence,0
+Bengaluru,confluence,0
+Bentonville,confluence,0
+Berlin,confluence,0
+Bern,confluence,0
+Bethlehem,confluence,0
+Bh_vnagar,confluence,0
+Bielefeld,confluence,0
+Bitterfeld,confluence,0
+Bochum,confluence,0
+Bogot,confluence,0
+Bologna,confluence,0
+Bonn,confluence,0
+Bordeaux,confluence,0
+Boston,confluence,0
+Bourges,confluence,0
+Braga,confluence,0
+Brandenburg,confluence,0
+Braselton,confluence,0
+Braslia,confluence,0
+Bratislava,confluence,0
+Braunschweig,confluence,1
+Brazil,confluence,1
+Brits,confluence,0
+Brno,confluence,0
+Bron,confluence,0
+Brussels,confluence,0
+Bucharest,confluence,1
+Budapest,confluence,2
+Buford,confluence,0
+Bulgaria,confluence,0
+Burlington,confluence,0
+Burnsville,confluence,0
+Bursa,confluence,0
+Busan,confluence,0
+C_l_ra_i,confluence,0
+Caen,confluence,0
+Calais,confluence,0
+Calama,confluence,0
+Cali,confluence,0
+California,confluence,0
+Campinas,confluence,1
+Campo Grande,confluence,0
+Canada,confluence,0
+Cartago,confluence,0
+Castelo Branco,confluence,0
+Celaya,confluence,0
+Cergy,confluence,0
+Chad,confluence,0
+Chandler,confluence,0
+Changchun,confluence,0
+Changsha,confluence,0
+Changzhou,confluence,0
+Charleston,confluence,0
+Charlotte,confluence,0
+Chengdu,confluence,0
+Chennai,confluence,1
+Chicago,confluence,0
+Chihuahua,confluence,0
+Chile,confluence,0
+China,confluence,0
+Chongqing,confluence,0
+Chtillon,confluence,0
+Clermont,confluence,0
+Coimbatore,confluence,0
+Colombia,confluence,0
+Colorado,confluence,0
+Connecticut,confluence,1
+Conshohocken,confluence,0
+Corpus Christi,confluence,0
+Costa Rica,confluence,0
+Courcouronnes,confluence,0
+Craiova,confluence,0
+Crteil,confluence,0
+Cz_stochowa,confluence,0
+Czech,confluence,0
+Czech Republic,confluence,0
+Czechia,confluence,1
+Dallas,confluence,0
+Dayton,confluence,0
+Debrecen,confluence,0
+Decatur,confluence,0
+Delaware,confluence,0
+Denmark,confluence,2
+Denver,confluence,0
+Detroit,confluence,0
+Dieppe,confluence,0
+Dornbirn,confluence,0
+Dortmund,confluence,0
+Dresden,confluence,0
+Dsseldorf,confluence,0
+Dubai,confluence,0
+Dublin,confluence,0
+Duncan,confluence,0
+Edmonton,confluence,0
+Eger,confluence,0
+Egypt,confluence,0
+Eindhoven,confluence,0
+Eisenach,confluence,0
+El Paso,confluence,0
+Europe,confluence,0
+Fairport,confluence,0
+Farmington Hills,confluence,0
+Faro,confluence,0
+Fenton,confluence,0
+Finland,confluence,0
+Florence,confluence,0
+Flores,confluence,0
+Florida,confluence,0
+Flowery Branch,confluence,0
+Fort Lauderdale,confluence,0
+Fountain Inn,confluence,0
+France,confluence,1
+Frankfurt,confluence,0
+Fridley,confluence,0
+Friedrichshafen,confluence,0
+Gainesville,confluence,0
+Gaithersburg,confluence,0
+Garrett,confluence,0
+Gelsenkirchen,confluence,0
+Gennevilliers,confluence,0
+Georgia,confluence,0
+Germany,confluence,1
+Ghana,confluence,0
+Gieen,confluence,0
+Gliwice,confluence,0
+Gmez Palacio,confluence,0
+Gothenburg,confluence,0
+Grand Rapids,confluence,0
+Graz,confluence,0
+Greece,confluence,0
+Greenville,confluence,0
+Greer,confluence,0
+Grove City,confluence,0
+Guadalajara,confluence,0
+Guadalupe,confluence,0
+Guangzhou,confluence,0
+Hagen,confluence,0
+Hamamatsu,confluence,0
+Hanau,confluence,0
+Hangzhou,confluence,0
+Hannover,confluence,0
+Hanoi,confluence,0
+Hartland,confluence,0
+Hawaii,confluence,0
+Hebron,confluence,0
+Heilbronn,confluence,0
+High Point,confluence,0
+Ho Chi Minh City,confluence,0
+Hoffman Estates,confluence,0
+Hong Kong,confluence,0
+Houston,confluence,0
+Hungary,confluence,0
+Hyder_b_d,confluence,0
+Idaho,confluence,0
+Illinois,confluence,0
+Immenstadt,confluence,0
+Incheon,confluence,0
+Independence,confluence,0
+India,confluence,2
+Indiana,confluence,2
+Indonesia,confluence,0
+Indore,confluence,0
+Ingolstadt,confluence,0
+Innsbruck,confluence,0
+Ireland,confluence,0
+Istanbul,confluence,0
+Italy,confluence,0
+Jablonec nad Nisou,confluence,0
+Jacksonville,confluence,0
+Jaipur,confluence,0
+Jakarta,confluence,0
+Jamaica,confluence,0
+Jamshedpur,confluence,0
+Japan,confluence,0
+Jersey City,confluence,0
+Jiaxing,confluence,0
+Jinan,confluence,0
+Johannesburg,confluence,0
+Jurez,confluence,0
+Kalamazoo,confluence,0
+Kaunas,confluence,0
+Kecskemt,confluence,0
+Klagenfurt,confluence,0
+Koblenz,confluence,0
+Kocaeli,confluence,0
+Kranj,confluence,0
+Kuala Lumpur,confluence,0
+LA,confluence,0
+Lafayette,confluence,0
+Lancaster,confluence,0
+Langenhagen,confluence,0
+Laredo,confluence,0
+Le Havre,confluence,0
+Leipzig,confluence,0
+Leverkusen,confluence,0
+Lille,confluence,0
+Lincoln,confluence,0
+Lincolnshire,confluence,0
+Lincolnton,confluence,0
+Linz,confluence,0
+Lisbon,confluence,0
+Livonia,confluence,0
+London,confluence,0
+Londonderry,confluence,0
+Lorient,confluence,0
+Los Angeles,confluence,0
+Louisiana,confluence,0
+Lucknow,confluence,0
+Lyon,confluence,0
+Madrid,confluence,0
+Mafra,confluence,0
+Magdeburg,confluence,0
+Maine,confluence,0
+Malaysia,confluence,0
+Manila,confluence,0
+Manisa,confluence,1
+Mankato,confluence,0
+Marshall,confluence,0
+Marysville,confluence,0
+Massachusetts,confluence,0
+Mechanicsville,confluence,0
+Mechelen,confluence,0
+Melun,confluence,0
+Memphis,confluence,0
+Mesa,confluence,0
+Metz,confluence,0
+Mexico,confluence,0
+Mexico City,confluence,0
+Miami,confluence,0
+Michigan,confluence,0
+Milan,confluence,0
+Minneapolis,confluence,0
+Minnesota,confluence,0
+Miramar,confluence,0
+Mississippi,confluence,0
+Montana,confluence,0
+Monterrey,confluence,0
+Montreuil,confluence,0
+Mooresville,confluence,0
+Morocco,confluence,0
+Morrisville,confluence,0
+Mount Prospect,confluence,0
+Mrignac,confluence,0
+Mulhouse,confluence,0
+Mumbai,confluence,0
+Munich,confluence,0
+Munster,confluence,0
+Mut,confluence,0
+Nancy,confluence,0
+Nantes,confluence,0
+Nasushiobara,confluence,0
+Nebraska,confluence,0
+Nederland,confluence,0
+Netherlands,confluence,0
+Neuwied,confluence,0
+Nevada,confluence,0
+New Hampshire,confluence,0
+New Jersey,confluence,0
+New York,confluence,0
+New Zealand,confluence,0
+Niagara,confluence,0
+Nigeria,confluence,0
+Nmes,confluence,0
+North Carolina,confluence,0
+North Charleston,confluence,0
+Northern America,confluence,0
+Northville,confluence,0
+Norway,confluence,0
+Nottingham,confluence,0
+Novi Sad,confluence,0
+Oak Brook,confluence,0
+Oeiras,confluence,0
+Ohio,confluence,0
+Oregon,confluence,0
+Orlando,confluence,0
+Orlans,confluence,0
+Osnabrck,confluence,0
+Owatonna,confluence,0
+Pamplona,confluence,0
+Pan_evo,confluence,0
+Panama,confluence,0
+Pancevo,confluence,0
+Paris,confluence,0
+Passau,confluence,0
+Pennsylvania,confluence,0
+Peru,confluence,0
+Petaling Jaya,confluence,0
+Pforzheim,confluence,0
+Philadelphia,confluence,0
+Phoenix,confluence,0
+Pierre,confluence,0
+Pittsburgh,confluence,0
+Pleasanton,confluence,0
+Plymouth,confluence,0
+Plze_,confluence,0
+Poitiers,confluence,0
+Poland,confluence,0
+Ponte de Lima,confluence,0
+Port Huron,confluence,0
+Portland,confluence,0
+Porto,confluence,0
+Portugal,confluence,1
+Prague,confluence,0
+Pruszkw,confluence,0
+Pune,confluence,0
+Puteaux,confluence,0
+Qingdao,confluence,0
+Quertaro,confluence,0
+R_jkot,confluence,0
+Raleigh,confluence,0
+Ramos Arizpe,confluence,0
+Ravensburg,confluence,0
+Rayong,confluence,0
+Reutlingen,confluence,0
+Reynosa,confluence,0
+Rio Bravo,confluence,0
+Rizhao,confluence,0
+Rolla,confluence,0
+Romania,confluence,0
+Roseville,confluence,0
+Saarbrcken,confluence,0
+Sacramento,confluence,0
+Saint Joseph,confluence,0
+Saint Paul,confluence,0
+Saitama,confluence,0
+Sakarya,confluence,0
+Salamanca,confluence,0
+Salt Lake City,confluence,0
+Salzburg,confluence,2
+San,confluence,0
+San Antonio,confluence,0
+San Diego,confluence,0
+San Francisco,confluence,0
+San Luis Potos,confluence,0
+Santa Barbara,confluence,0
+Santa Fe,confluence,0
+Santa Fe Springs,confluence,0
+Santa Rosa Jauregui,confluence,0
+Schweinfurt,confluence,0
+Seattle,confluence,0
+Seoul,confluence,0
+Serbia,confluence,1
+Setbal,confluence,0
+Shah Alam,confluence,0
+Shanghai,confluence,0
+Shelby,confluence,0
+Shenyang,confluence,0
+Shibuya,confluence,0
+Sibiu,confluence,0
+Singapore,confluence,0
+Slovakia,confluence,0
+Slovenia,confluence,0
+So Bernardo do Campo,confluence,0
+So Paulo,confluence,0
+Socorro,confluence,0
+Sofia,confluence,0
+Solihull,confluence,0
+Sorocaba,confluence,0
+South Africa,confluence,0
+South Carolina,confluence,0
+South Dakota,confluence,0
+Southampton,confluence,0
+Spain,confluence,0
+Sri Lanka,confluence,0
+Stamford,confluence,0
+Strasbourg,confluence,0
+Stuttgart,confluence,0
+Sumar,confluence,0
+Summerville,confluence,0
+Sunnyvale,confluence,0
+Suzhou,confluence,0
+Switzerland,confluence,0
+Sydney,confluence,0
+Taishan,confluence,0
+Taiwan,confluence,0
+Tampa,confluence,0
+Tennessee,confluence,0
+Texas,confluence,0
+Thailand,confluence,0
+Tianjin,confluence,0
+Timi_oara,confluence,0
+Tlaquepaque,confluence,0
+Tochigi,confluence,0
+Tokyo,confluence,0
+Toluca,confluence,0
+Toulouse,confluence,0
+Toyota,confluence,0
+Trnava,confluence,0
+Trujillo,confluence,0
+Tsuchiura,confluence,0
+Tulsa,confluence,0
+Turin,confluence,0
+Turkey,confluence,0
+Tuscaloosa,confluence,0
+Ukraine,confluence,0
+United Kingdom,confluence,0
+United States,confluence,0
+Unity,confluence,0
+Utrecht,confluence,0
+Vermont,confluence,0
+Vernier,confluence,0
+Vernon,confluence,0
+Vernon Hills,confluence,0
+Vienna,confluence,0
+Vietnam,confluence,0
+Vigo,confluence,0
+Vila Real,confluence,0
+Villa Park,confluence,0
+Vilnius,confluence,0
+Virginia,confluence,0
+Viseu,confluence,0
+Walnut Ridge,confluence,0
+Warsaw,confluence,0
+Wartburg,confluence,0
+Washington,confluence,0
+Watertown,confluence,0
+Weihai,confluence,0
+Welcome,confluence,0
+Wetzlar,confluence,0
+Wilde,confluence,0
+Wilmington,confluence,0
+Windsor,confluence,0
+Wisconsin,confluence,0
+Wroc_aw,confluence,0
+Wuhan,confluence,0
+Wuxi,confluence,0
+Yokohama,confluence,1
+Zamora,confluence,0
+Zaria,confluence,0
+Zrich,confluence,0
+Zwolle,confluence,0
+_esk Bud_jovice,confluence,0
+_zmir,confluence,0
+,confluence,0
+Aachen,aws,0
+Aguascalientes,aws,0
+Albion,aws,0
+Alexandria,aws,0
+Alicante,aws,0
+Allen Park,aws,0
+Allentown,aws,0
+Almaty,aws,0
+Ambato,aws,0
+Amiens,aws,0
+Amsterdam,aws,0
+Anderlecht,aws,0
+Anderson,aws,0
+Angoulme,aws,0
+Ankara,aws,0
+Anna,aws,0
+Ansbach,aws,0
+Antofagasta,aws,0
+Antwerp,aws,0
+Arizona,aws,0
+Arkansas,aws,0
+Armenia,aws,0
+Arras,aws,0
+Aschaffenburg,aws,0
+Asia,aws,0
+Athens,aws,0
+Atlanta,aws,0
+Auburn,aws,0
+Auburn Hills,aws,0
+Auckland,aws,0
+Augsburg,aws,0
+August,aws,0
+Austin,aws,1
+Australia,aws,0
+Austria,aws,0
+Aveiro,aws,1
+Avignon,aws,0
+B_li,aws,0
+Baltimore,aws,0
+Bamberg,aws,0
+Bandung,aws,0
+Bangalore,aws,52
+Bangkok,aws,0
+Barcelona,aws,5
+Bayreuth,aws,0
+Beijing,aws,0
+Bekasi,aws,0
+Belgium,aws,0
+Belgrade,aws,0
+Belo Horizonte,aws,0
+Bengaluru,aws,0
+Bentonville,aws,0
+Berlin,aws,6
+Bern,aws,0
+Bethlehem,aws,0
+Bh_vnagar,aws,0
+Bielefeld,aws,0
+Bitterfeld,aws,0
+Bochum,aws,0
+Bogot,aws,0
+Bologna,aws,0
+Bonn,aws,0
+Bordeaux,aws,0
+Boston,aws,1
+Bourges,aws,0
+Braga,aws,0
+Brandenburg,aws,0
+Braselton,aws,0
+Braslia,aws,0
+Bratislava,aws,0
+Braunschweig,aws,0
+Brazil,aws,2
+Brits,aws,0
+Brno,aws,0
+Bron,aws,0
+Brussels,aws,0
+Bucharest,aws,5
+Budapest,aws,1
+Buford,aws,0
+Bulgaria,aws,0
+Burlington,aws,0
+Burnsville,aws,0
+Bursa,aws,1
+Busan,aws,0
+C_l_ra_i,aws,0
+Caen,aws,0
+Calais,aws,0
+Calama,aws,0
+Cali,aws,0
+California,aws,0
+Campinas,aws,7
+Campo Grande,aws,0
+Canada,aws,0
+Cartago,aws,0
+Castelo Branco,aws,0
+Celaya,aws,0
+Cergy,aws,0
+Chad,aws,2
+Chandler,aws,0
+Changchun,aws,0
+Changsha,aws,0
+Changzhou,aws,0
+Charleston,aws,0
+Charlotte,aws,0
+Chengdu,aws,0
+Chennai,aws,9
+Chicago,aws,0
+Chihuahua,aws,1
+Chile,aws,0
+China,aws,0
+Chongqing,aws,0
+Chtillon,aws,0
+Clermont,aws,0
+Coimbatore,aws,1
+Colombia,aws,0
+Colorado,aws,0
+Connecticut,aws,0
+Conshohocken,aws,0
+Corpus Christi,aws,0
+Costa Rica,aws,0
+Courcouronnes,aws,0
+Craiova,aws,0
+Crteil,aws,0
+Cz_stochowa,aws,0
+Czech,aws,0
+Czech Republic,aws,0
+Czechia,aws,1
+Dallas,aws,0
+Dayton,aws,0
+Debrecen,aws,0
+Decatur,aws,0
+Delaware,aws,0
+Denmark,aws,0
+Denver,aws,2
+Detroit,aws,0
+Dieppe,aws,0
+Dornbirn,aws,0
+Dortmund,aws,0
+Dresden,aws,0
+Dsseldorf,aws,0
+Dubai,aws,0
+Dublin,aws,4
+Duncan,aws,0
+Edmonton,aws,0
+Eger,aws,0
+Egypt,aws,0
+Eindhoven,aws,0
+Eisenach,aws,0
+El Paso,aws,0
+Europe,aws,2
+Fairport,aws,0
+Farmington Hills,aws,0
+Faro,aws,0
+Fenton,aws,0
+Finland,aws,0
+Florence,aws,0
+Flores,aws,0
+Florida,aws,0
+Flowery Branch,aws,0
+Fort Lauderdale,aws,0
+Fountain Inn,aws,0
+France,aws,1
+Frankfurt,aws,0
+Fridley,aws,0
+Friedrichshafen,aws,0
+Gainesville,aws,0
+Gaithersburg,aws,0
+Garrett,aws,0
+Gelsenkirchen,aws,0
+Gennevilliers,aws,0
+Georgia,aws,0
+Germany,aws,1
+Ghana,aws,0
+Gieen,aws,0
+Gliwice,aws,0
+Gmez Palacio,aws,0
+Gothenburg,aws,0
+Grand Rapids,aws,0
+Graz,aws,0
+Greece,aws,0
+Greenville,aws,0
+Greer,aws,0
+Grove City,aws,0
+Guadalajara,aws,0
+Guadalupe,aws,0
+Guangzhou,aws,0
+Hagen,aws,0
+Hamamatsu,aws,0
+Hanau,aws,0
+Hangzhou,aws,0
+Hannover,aws,1
+Hanoi,aws,0
+Hartland,aws,0
+Hawaii,aws,0
+Hebron,aws,0
+Heilbronn,aws,0
+High Point,aws,0
+Ho Chi Minh City,aws,0
+Hoffman Estates,aws,0
+Hong Kong,aws,0
+Houston,aws,0
+Hungary,aws,0
+Hyder_b_d,aws,2
+Idaho,aws,0
+Illinois,aws,0
+Immenstadt,aws,0
+Incheon,aws,0
+Independence,aws,0
+India,aws,16
+Indiana,aws,6
+Indonesia,aws,0
+Indore,aws,0
+Ingolstadt,aws,0
+Innsbruck,aws,0
+Ireland,aws,1
+Istanbul,aws,0
+Italy,aws,0
+Jablonec nad Nisou,aws,0
+Jacksonville,aws,0
+Jaipur,aws,0
+Jakarta,aws,0
+Jamaica,aws,0
+Jamshedpur,aws,0
+Japan,aws,4
+Jersey City,aws,0
+Jiaxing,aws,0
+Jinan,aws,0
+Johannesburg,aws,0
+Jurez,aws,0
+Kalamazoo,aws,0
+Kaunas,aws,0
+Kecskemt,aws,0
+Klagenfurt,aws,0
+Koblenz,aws,0
+Kocaeli,aws,0
+Kranj,aws,0
+Kuala Lumpur,aws,0
+LA,aws,0
+Lafayette,aws,0
+Lancaster,aws,0
+Langenhagen,aws,0
+Laredo,aws,0
+Le Havre,aws,0
+Leipzig,aws,0
+Leverkusen,aws,0
+Lille,aws,0
+Lincoln,aws,0
+Lincolnshire,aws,0
+Lincolnton,aws,0
+Linz,aws,0
+Lisbon,aws,0
+Livonia,aws,0
+London,aws,2
+Londonderry,aws,0
+Lorient,aws,0
+Los Angeles,aws,0
+Louisiana,aws,0
+Lucknow,aws,0
+Lyon,aws,0
+Madrid,aws,0
+Mafra,aws,0
+Magdeburg,aws,0
+Maine,aws,0
+Malaysia,aws,0
+Manila,aws,0
+Manisa,aws,0
+Mankato,aws,0
+Marshall,aws,0
+Marysville,aws,0
+Massachusetts,aws,0
+Mechanicsville,aws,0
+Mechelen,aws,0
+Melun,aws,0
+Memphis,aws,0
+Mesa,aws,0
+Metz,aws,0
+Mexico,aws,0
+Mexico City,aws,0
+Miami,aws,0
+Michigan,aws,0
+Milan,aws,0
+Minneapolis,aws,0
+Minnesota,aws,0
+Miramar,aws,0
+Mississippi,aws,1
+Montana,aws,0
+Monterrey,aws,2
+Montreuil,aws,0
+Mooresville,aws,0
+Morocco,aws,0
+Morrisville,aws,0
+Mount Prospect,aws,2
+Mrignac,aws,0
+Mulhouse,aws,0
+Mumbai,aws,0
+Munich,aws,0
+Munster,aws,0
+Mut,aws,0
+Nancy,aws,0
+Nantes,aws,0
+Nasushiobara,aws,0
+Nebraska,aws,0
+Nederland,aws,0
+Netherlands,aws,0
+Neuwied,aws,0
+Nevada,aws,0
+New Hampshire,aws,0
+New Jersey,aws,0
+New York,aws,1
+New Zealand,aws,0
+Niagara,aws,1
+Nigeria,aws,0
+Nmes,aws,0
+North Carolina,aws,0
+North Charleston,aws,0
+Northern America,aws,0
+Northville,aws,0
+Norway,aws,0
+Nottingham,aws,0
+Novi Sad,aws,0
+Oak Brook,aws,0
+Oeiras,aws,0
+Ohio,aws,0
+Oregon,aws,0
+Orlando,aws,0
+Orlans,aws,0
+Osnabrck,aws,0
+Owatonna,aws,0
+Pamplona,aws,0
+Pan_evo,aws,0
+Panama,aws,0
+Pancevo,aws,0
+Paris,aws,0
+Passau,aws,0
+Pennsylvania,aws,0
+Peru,aws,0
+Petaling Jaya,aws,0
+Pforzheim,aws,0
+Philadelphia,aws,0
+Phoenix,aws,0
+Pierre,aws,0
+Pittsburgh,aws,1
+Pleasanton,aws,0
+Plymouth,aws,0
+Plze_,aws,0
+Poitiers,aws,0
+Poland,aws,2
+Ponte de Lima,aws,0
+Port Huron,aws,0
+Portland,aws,0
+Porto,aws,0
+Portugal,aws,3
+Prague,aws,0
+Pruszkw,aws,0
+Pune,aws,0
+Puteaux,aws,0
+Qingdao,aws,0
+Quertaro,aws,0
+R_jkot,aws,0
+Raleigh,aws,0
+Ramos Arizpe,aws,0
+Ravensburg,aws,0
+Rayong,aws,0
+Reutlingen,aws,0
+Reynosa,aws,0
+Rio Bravo,aws,0
+Rizhao,aws,0
+Rolla,aws,0
+Romania,aws,0
+Roseville,aws,0
+Saarbrcken,aws,0
+Sacramento,aws,0
+Saint Joseph,aws,0
+Saint Paul,aws,0
+Saitama,aws,0
+Sakarya,aws,0
+Salamanca,aws,0
+Salt Lake City,aws,0
+Salzburg,aws,0
+San,aws,0
+San Antonio,aws,0
+San Diego,aws,0
+San Francisco,aws,0
+San Luis Potos,aws,0
+Santa Barbara,aws,0
+Santa Fe,aws,0
+Santa Fe Springs,aws,0
+Santa Rosa Jauregui,aws,0
+Schweinfurt,aws,0
+Seattle,aws,1
+Seoul,aws,0
+Serbia,aws,0
+Setbal,aws,0
+Shah Alam,aws,0
+Shanghai,aws,0
+Shelby,aws,0
+Shenyang,aws,0
+Shibuya,aws,0
+Sibiu,aws,0
+Singapore,aws,0
+Slovakia,aws,0
+Slovenia,aws,0
+So Bernardo do Campo,aws,0
+So Paulo,aws,0
+Socorro,aws,0
+Sofia,aws,0
+Solihull,aws,0
+Sorocaba,aws,0
+South Africa,aws,0
+South Carolina,aws,0
+South Dakota,aws,0
+Southampton,aws,0
+Spain,aws,0
+Sri Lanka,aws,0
+Stamford,aws,0
+Strasbourg,aws,0
+Stuttgart,aws,1
+Sumar,aws,0
+Summerville,aws,0
+Sunnyvale,aws,1
+Suzhou,aws,0
+Switzerland,aws,0
+Sydney,aws,0
+Taishan,aws,0
+Taiwan,aws,0
+Tampa,aws,0
+Tennessee,aws,0
+Texas,aws,0
+Thailand,aws,0
+Tianjin,aws,0
+Timi_oara,aws,0
+Tlaquepaque,aws,0
+Tochigi,aws,0
+Tokyo,aws,0
+Toluca,aws,0
+Toulouse,aws,0
+Toyota,aws,0
+Trnava,aws,0
+Trujillo,aws,0
+Tsuchiura,aws,0
+Tulsa,aws,0
+Turin,aws,0
+Turkey,aws,0
+Tuscaloosa,aws,0
+Ukraine,aws,0
+United Kingdom,aws,1
+United States,aws,1
+Unity,aws,0
+Utrecht,aws,0
+Vermont,aws,0
+Vernier,aws,0
+Vernon,aws,0
+Vernon Hills,aws,0
+Vienna,aws,0
+Vietnam,aws,0
+Vigo,aws,0
+Vila Real,aws,0
+Villa Park,aws,0
+Vilnius,aws,0
+Virginia,aws,2
+Viseu,aws,0
+Walnut Ridge,aws,0
+Warsaw,aws,0
+Wartburg,aws,0
+Washington,aws,0
+Watertown,aws,1
+Weihai,aws,0
+Welcome,aws,0
+Wetzlar,aws,0
+Wilde,aws,0
+Wilmington,aws,0
+Windsor,aws,0
+Wisconsin,aws,0
+Wroc_aw,aws,0
+Wuhan,aws,0
+Wuxi,aws,0
+Yokohama,aws,0
+Zamora,aws,0
+Zaria,aws,0
+Zrich,aws,0
+Zwolle,aws,0
+_esk Bud_jovice,aws,0
+_zmir,aws,0
+,aws,7
+Aachen,azure,1
+Aguascalientes,azure,0
+Albion,azure,0
+Alexandria,azure,0
+Alicante,azure,0
+Allen Park,azure,0
+Allentown,azure,0
+Almaty,azure,0
+Ambato,azure,0
+Amiens,azure,0
+Amsterdam,azure,1
+Anderlecht,azure,0
+Anderson,azure,0
+Angoulme,azure,0
+Ankara,azure,0
+Anna,azure,0
+Ansbach,azure,0
+Antofagasta,azure,0
+Antwerp,azure,0
+Arizona,azure,5
+Arkansas,azure,0
+Armenia,azure,0
+Arras,azure,0
+Aschaffenburg,azure,0
+Asia,azure,0
+Athens,azure,0
+Atlanta,azure,0
+Auburn,azure,0
+Auburn Hills,azure,0
+Auckland,azure,0
+Augsburg,azure,0
+August,azure,0
+Austin,azure,0
+Australia,azure,0
+Austria,azure,0
+Aveiro,azure,4
+Avignon,azure,0
+B_li,azure,0
+Baltimore,azure,0
+Bamberg,azure,0
+Bandung,azure,0
+Bangalore,azure,79
+Bangkok,azure,0
+Barcelona,azure,0
+Bayreuth,azure,0
+Beijing,azure,0
+Bekasi,azure,0
+Belgium,azure,0
+Belgrade,azure,0
+Belo Horizonte,azure,0
+Bengaluru,azure,0
+Bentonville,azure,0
+Berlin,azure,9
+Bern,azure,0
+Bethlehem,azure,0
+Bh_vnagar,azure,0
+Bielefeld,azure,0
+Bitterfeld,azure,0
+Bochum,azure,0
+Bogot,azure,0
+Bologna,azure,0
+Bonn,azure,0
+Bordeaux,azure,0
+Boston,azure,0
+Bourges,azure,0
+Braga,azure,0
+Brandenburg,azure,0
+Braselton,azure,0
+Braslia,azure,0
+Bratislava,azure,0
+Braunschweig,azure,0
+Brazil,azure,3
+Brits,azure,0
+Brno,azure,0
+Bron,azure,0
+Brussels,azure,0
+Bucharest,azure,2
+Budapest,azure,9
+Buford,azure,0
+Bulgaria,azure,0
+Burlington,azure,0
+Burnsville,azure,1
+Bursa,azure,1
+Busan,azure,0
+C_l_ra_i,azure,0
+Caen,azure,0
+Calais,azure,0
+Calama,azure,0
+Cali,azure,0
+California,azure,0
+Campinas,azure,8
+Campo Grande,azure,0
+Canada,azure,0
+Cartago,azure,0
+Castelo Branco,azure,0
+Celaya,azure,0
+Cergy,azure,0
+Chad,azure,2
+Chandler,azure,0
+Changchun,azure,0
+Changsha,azure,0
+Changzhou,azure,0
+Charleston,azure,2
+Charlotte,azure,0
+Chengdu,azure,0
+Chennai,azure,29
+Chicago,azure,0
+Chihuahua,azure,0
+Chile,azure,0
+China,azure,0
+Chongqing,azure,0
+Chtillon,azure,0
+Clermont,azure,0
+Coimbatore,azure,3
+Colombia,azure,0
+Colorado,azure,0
+Connecticut,azure,1
+Conshohocken,azure,0
+Corpus Christi,azure,0
+Costa Rica,azure,0
+Courcouronnes,azure,0
+Craiova,azure,0
+Crteil,azure,0
+Cz_stochowa,azure,1
+Czech,azure,0
+Czech Republic,azure,0
+Czechia,azure,1
+Dallas,azure,0
+Dayton,azure,0
+Debrecen,azure,0
+Decatur,azure,0
+Delaware,azure,0
+Denmark,azure,1
+Denver,azure,0
+Detroit,azure,0
+Dieppe,azure,0
+Dornbirn,azure,0
+Dortmund,azure,0
+Dresden,azure,0
+Dsseldorf,azure,0
+Dubai,azure,0
+Dublin,azure,0
+Duncan,azure,0
+Edmonton,azure,0
+Eger,azure,0
+Egypt,azure,0
+Eindhoven,azure,0
+Eisenach,azure,0
+El Paso,azure,0
+Europe,azure,2
+Fairport,azure,2
+Farmington Hills,azure,0
+Faro,azure,0
+Fenton,azure,0
+Finland,azure,0
+Florence,azure,0
+Flores,azure,0
+Florida,azure,0
+Flowery Branch,azure,0
+Fort Lauderdale,azure,0
+Fountain Inn,azure,0
+France,azure,0
+Frankfurt,azure,0
+Fridley,azure,0
+Friedrichshafen,azure,1
+Gainesville,azure,0
+Gaithersburg,azure,0
+Garrett,azure,0
+Gelsenkirchen,azure,0
+Gennevilliers,azure,0
+Georgia,azure,0
+Germany,azure,5
+Ghana,azure,0
+Gieen,azure,0
+Gliwice,azure,0
+Gmez Palacio,azure,0
+Gothenburg,azure,0
+Grand Rapids,azure,0
+Graz,azure,0
+Greece,azure,0
+Greenville,azure,0
+Greer,azure,0
+Grove City,azure,0
+Guadalajara,azure,0
+Guadalupe,azure,0
+Guangzhou,azure,1
+Hagen,azure,0
+Hamamatsu,azure,0
+Hanau,azure,2
+Hangzhou,azure,0
+Hannover,azure,1
+Hanoi,azure,0
+Hartland,azure,0
+Hawaii,azure,0
+Hebron,azure,0
+Heilbronn,azure,0
+High Point,azure,0
+Ho Chi Minh City,azure,0
+Hoffman Estates,azure,0
+Hong Kong,azure,0
+Houston,azure,1
+Hungary,azure,0
+Hyder_b_d,azure,8
+Idaho,azure,0
+Illinois,azure,0
+Immenstadt,azure,0
+Incheon,azure,0
+Independence,azure,0
+India,azure,30
+Indiana,azure,10
+Indonesia,azure,0
+Indore,azure,0
+Ingolstadt,azure,0
+Innsbruck,azure,0
+Ireland,azure,0
+Istanbul,azure,0
+Italy,azure,1
+Jablonec nad Nisou,azure,0
+Jacksonville,azure,0
+Jaipur,azure,0
+Jakarta,azure,0
+Jamaica,azure,0
+Jamshedpur,azure,0
+Japan,azure,5
+Jersey City,azure,0
+Jiaxing,azure,0
+Jinan,azure,0
+Johannesburg,azure,0
+Jurez,azure,0
+Kalamazoo,azure,2
+Kaunas,azure,0
+Kecskemt,azure,0
+Klagenfurt,azure,0
+Koblenz,azure,0
+Kocaeli,azure,0
+Kranj,azure,0
+Kuala Lumpur,azure,0
+LA,azure,0
+Lafayette,azure,0
+Lancaster,azure,0
+Langenhagen,azure,0
+Laredo,azure,0
+Le Havre,azure,0
+Leipzig,azure,0
+Leverkusen,azure,0
+Lille,azure,0
+Lincoln,azure,1
+Lincolnshire,azure,0
+Lincolnton,azure,0
+Linz,azure,2
+Lisbon,azure,0
+Livonia,azure,0
+London,azure,0
+Londonderry,azure,0
+Lorient,azure,0
+Los Angeles,azure,0
+Louisiana,azure,3
+Lucknow,azure,0
+Lyon,azure,0
+Madrid,azure,0
+Mafra,azure,0
+Magdeburg,azure,0
+Maine,azure,0
+Malaysia,azure,0
+Manila,azure,0
+Manisa,azure,0
+Mankato,azure,0
+Marshall,azure,0
+Marysville,azure,0
+Massachusetts,azure,1
+Mechanicsville,azure,0
+Mechelen,azure,0
+Melun,azure,0
+Memphis,azure,0
+Mesa,azure,0
+Metz,azure,0
+Mexico,azure,1
+Mexico City,azure,0
+Miami,azure,0
+Michigan,azure,0
+Milan,azure,0
+Minneapolis,azure,0
+Minnesota,azure,0
+Miramar,azure,0
+Mississippi,azure,2
+Montana,azure,0
+Monterrey,azure,6
+Montreuil,azure,0
+Mooresville,azure,0
+Morocco,azure,0
+Morrisville,azure,0
+Mount Prospect,azure,2
+Mrignac,azure,0
+Mulhouse,azure,0
+Mumbai,azure,0
+Munich,azure,0
+Munster,azure,0
+Mut,azure,0
+Nancy,azure,0
+Nantes,azure,0
+Nasushiobara,azure,0
+Nebraska,azure,1
+Nederland,azure,0
+Netherlands,azure,0
+Neuwied,azure,0
+Nevada,azure,0
+New Hampshire,azure,0
+New Jersey,azure,0
+New York,azure,0
+New Zealand,azure,0
+Niagara,azure,1
+Nigeria,azure,0
+Nmes,azure,0
+North Carolina,azure,0
+North Charleston,azure,0
+Northern America,azure,0
+Northville,azure,0
+Norway,azure,0
+Nottingham,azure,0
+Novi Sad,azure,0
+Oak Brook,azure,0
+Oeiras,azure,0
+Ohio,azure,0
+Oregon,azure,0
+Orlando,azure,0
+Orlans,azure,0
+Osnabrck,azure,0
+Owatonna,azure,0
+Pamplona,azure,0
+Pan_evo,azure,0
+Panama,azure,0
+Pancevo,azure,0
+Paris,azure,0
+Passau,azure,0
+Pennsylvania,azure,0
+Peru,azure,0
+Petaling Jaya,azure,0
+Pforzheim,azure,0
+Philadelphia,azure,0
+Phoenix,azure,0
+Pierre,azure,0
+Pittsburgh,azure,1
+Pleasanton,azure,0
+Plymouth,azure,0
+Plze_,azure,0
+Poitiers,azure,0
+Poland,azure,3
+Ponte de Lima,azure,0
+Port Huron,azure,0
+Portland,azure,0
+Porto,azure,0
+Portugal,azure,5
+Prague,azure,0
+Pruszkw,azure,0
+Pune,azure,0
+Puteaux,azure,0
+Qingdao,azure,0
+Quertaro,azure,0
+R_jkot,azure,0
+Raleigh,azure,0
+Ramos Arizpe,azure,0
+Ravensburg,azure,0
+Rayong,azure,0
+Reutlingen,azure,0
+Reynosa,azure,0
+Rio Bravo,azure,0
+Rizhao,azure,0
+Rolla,azure,0
+Romania,azure,5
+Roseville,azure,0
+Saarbrcken,azure,1
+Sacramento,azure,0
+Saint Joseph,azure,0
+Saint Paul,azure,0
+Saitama,azure,0
+Sakarya,azure,0
+Salamanca,azure,0
+Salt Lake City,azure,0
+Salzburg,azure,0
+San,azure,0
+San Antonio,azure,0
+San Diego,azure,0
+San Francisco,azure,0
+San Luis Potos,azure,0
+Santa Barbara,azure,0
+Santa Fe,azure,0
+Santa Fe Springs,azure,0
+Santa Rosa Jauregui,azure,0
+Schweinfurt,azure,0
+Seattle,azure,0
+Seoul,azure,0
+Serbia,azure,4
+Setbal,azure,0
+Shah Alam,azure,0
+Shanghai,azure,0
+Shelby,azure,0
+Shenyang,azure,0
+Shibuya,azure,0
+Sibiu,azure,0
+Singapore,azure,0
+Slovakia,azure,0
+Slovenia,azure,0
+So Bernardo do Campo,azure,0
+So Paulo,azure,0
+Socorro,azure,0
+Sofia,azure,0
+Solihull,azure,0
+Sorocaba,azure,0
+South Africa,azure,0
+South Carolina,azure,2
+South Dakota,azure,0
+Southampton,azure,0
+Spain,azure,0
+Sri Lanka,azure,0
+Stamford,azure,0
+Strasbourg,azure,0
+Stuttgart,azure,0
+Sumar,azure,0
+Summerville,azure,0
+Sunnyvale,azure,2
+Suzhou,azure,0
+Switzerland,azure,0
+Sydney,azure,0
+Taishan,azure,0
+Taiwan,azure,0
+Tampa,azure,0
+Tennessee,azure,0
+Texas,azure,0
+Thailand,azure,0
+Tianjin,azure,0
+Timi_oara,azure,1
+Tlaquepaque,azure,0
+Tochigi,azure,0
+Tokyo,azure,0
+Toluca,azure,0
+Toulouse,azure,0
+Toyota,azure,0
+Trnava,azure,1
+Trujillo,azure,0
+Tsuchiura,azure,0
+Tulsa,azure,0
+Turin,azure,0
+Turkey,azure,0
+Tuscaloosa,azure,0
+Ukraine,azure,0
+United Kingdom,azure,1
+United States,azure,1
+Unity,azure,0
+Utrecht,azure,0
+Vermont,azure,0
+Vernier,azure,0
+Vernon,azure,0
+Vernon Hills,azure,0
+Vienna,azure,0
+Vietnam,azure,0
+Vigo,azure,0
+Vila Real,azure,0
+Villa Park,azure,0
+Vilnius,azure,0
+Virginia,azure,3
+Viseu,azure,0
+Walnut Ridge,azure,0
+Warsaw,azure,0
+Wartburg,azure,0
+Washington,azure,1
+Watertown,azure,0
+Weihai,azure,0
+Welcome,azure,0
+Wetzlar,azure,0
+Wilde,azure,0
+Wilmington,azure,0
+Windsor,azure,0
+Wisconsin,azure,0
+Wroc_aw,azure,0
+Wuhan,azure,0
+Wuxi,azure,0
+Yokohama,azure,0
+Zamora,azure,0
+Zaria,azure,0
+Zrich,azure,0
+Zwolle,azure,0
+_esk Bud_jovice,azure,0
+_zmir,azure,0
+,azure,12
+Aachen,git,0
+Aguascalientes,git,0
+Albion,git,0
+Alexandria,git,0
+Alicante,git,0
+Allen Park,git,0
+Allentown,git,0
+Almaty,git,0
+Ambato,git,0
+Amiens,git,0
+Amsterdam,git,0
+Anderlecht,git,0
+Anderson,git,0
+Angoulme,git,0
+Ankara,git,0
+Anna,git,0
+Ansbach,git,0
+Antofagasta,git,0
+Antwerp,git,1
+Arizona,git,0
+Arkansas,git,0
+Armenia,git,0
+Arras,git,0
+Aschaffenburg,git,0
+Asia,git,0
+Athens,git,0
+Atlanta,git,0
+Auburn,git,0
+Auburn Hills,git,0
+Auckland,git,0
+Augsburg,git,0
+August,git,0
+Austin,git,0
+Australia,git,0
+Austria,git,0
+Aveiro,git,5
+Avignon,git,0
+B_li,git,0
+Baltimore,git,0
+Bamberg,git,2
+Bandung,git,0
+Bangalore,git,48
+Bangkok,git,0
+Barcelona,git,1
+Bayreuth,git,0
+Beijing,git,0
+Bekasi,git,0
+Belgium,git,0
+Belgrade,git,0
+Belo Horizonte,git,0
+Bengaluru,git,1
+Bentonville,git,0
+Berlin,git,10
+Bern,git,0
+Bethlehem,git,0
+Bh_vnagar,git,0
+Bielefeld,git,0
+Bitterfeld,git,0
+Bochum,git,0
+Bogot,git,0
+Bologna,git,0
+Bonn,git,0
+Bordeaux,git,0
+Boston,git,0
+Bourges,git,0
+Braga,git,0
+Brandenburg,git,0
+Braselton,git,0
+Braslia,git,0
+Bratislava,git,0
+Braunschweig,git,0
+Brazil,git,1
+Brits,git,0
+Brno,git,0
+Bron,git,0
+Brussels,git,0
+Bucharest,git,6
+Budapest,git,4
+Buford,git,0
+Bulgaria,git,0
+Burlington,git,0
+Burnsville,git,1
+Bursa,git,0
+Busan,git,0
+C_l_ra_i,git,0
+Caen,git,0
+Calais,git,0
+Calama,git,0
+Cali,git,0
+California,git,0
+Campinas,git,9
+Campo Grande,git,0
+Canada,git,0
+Cartago,git,0
+Castelo Branco,git,0
+Celaya,git,0
+Cergy,git,0
+Chad,git,0
+Chandler,git,0
+Changchun,git,0
+Changsha,git,0
+Changzhou,git,0
+Charleston,git,0
+Charlotte,git,0
+Chengdu,git,0
+Chennai,git,13
+Chicago,git,0
+Chihuahua,git,0
+Chile,git,0
+China,git,0
+Chongqing,git,0
+Chtillon,git,0
+Clermont,git,0
+Coimbatore,git,2
+Colombia,git,0
+Colorado,git,0
+Connecticut,git,2
+Conshohocken,git,0
+Corpus Christi,git,0
+Costa Rica,git,0
+Courcouronnes,git,0
+Craiova,git,0
+Crteil,git,0
+Cz_stochowa,git,0
+Czech,git,0
+Czech Republic,git,0
+Czechia,git,0
+Dallas,git,0
+Dayton,git,0
+Debrecen,git,0
+Decatur,git,0
+Delaware,git,0
+Denmark,git,6
+Denver,git,1
+Detroit,git,0
+Dieppe,git,0
+Dornbirn,git,0
+Dortmund,git,0
+Dresden,git,0
+Dsseldorf,git,0
+Dubai,git,0
+Dublin,git,0
+Duncan,git,0
+Edmonton,git,0
+Eger,git,0
+Egypt,git,3
+Eindhoven,git,0
+Eisenach,git,0
+El Paso,git,0
+Europe,git,0
+Fairport,git,4
+Farmington Hills,git,0
+Faro,git,0
+Fenton,git,0
+Finland,git,0
+Florence,git,0
+Flores,git,0
+Florida,git,0
+Flowery Branch,git,0
+Fort Lauderdale,git,0
+Fountain Inn,git,0
+France,git,0
+Frankfurt,git,0
+Fridley,git,0
+Friedrichshafen,git,0
+Gainesville,git,0
+Gaithersburg,git,0
+Garrett,git,0
+Gelsenkirchen,git,0
+Gennevilliers,git,0
+Georgia,git,0
+Germany,git,3
+Ghana,git,0
+Gieen,git,0
+Gliwice,git,0
+Gmez Palacio,git,0
+Gothenburg,git,0
+Grand Rapids,git,0
+Graz,git,0
+Greece,git,0
+Greenville,git,0
+Greer,git,0
+Grove City,git,0
+Guadalajara,git,0
+Guadalupe,git,0
+Guangzhou,git,2
+Hagen,git,0
+Hamamatsu,git,0
+Hanau,git,0
+Hangzhou,git,0
+Hannover,git,1
+Hanoi,git,1
+Hartland,git,0
+Hawaii,git,0
+Hebron,git,0
+Heilbronn,git,0
+High Point,git,0
+Ho Chi Minh City,git,0
+Hoffman Estates,git,0
+Hong Kong,git,0
+Houston,git,0
+Hungary,git,0
+Hyder_b_d,git,5
+Idaho,git,0
+Illinois,git,0
+Immenstadt,git,0
+Incheon,git,0
+Independence,git,0
+India,git,3
+Indiana,git,2
+Indonesia,git,0
+Indore,git,0
+Ingolstadt,git,0
+Innsbruck,git,0
+Ireland,git,2
+Istanbul,git,0
+Italy,git,0
+Jablonec nad Nisou,git,0
+Jacksonville,git,0
+Jaipur,git,0
+Jakarta,git,0
+Jamaica,git,0
+Jamshedpur,git,0
+Japan,git,1
+Jersey City,git,0
+Jiaxing,git,0
+Jinan,git,0
+Johannesburg,git,0
+Jurez,git,0
+Kalamazoo,git,1
+Kaunas,git,0
+Kecskemt,git,0
+Klagenfurt,git,0
+Koblenz,git,0
+Kocaeli,git,0
+Kranj,git,0
+Kuala Lumpur,git,0
+LA,git,0
+Lafayette,git,0
+Lancaster,git,0
+Langenhagen,git,0
+Laredo,git,0
+Le Havre,git,0
+Leipzig,git,0
+Leverkusen,git,0
+Lille,git,0
+Lincoln,git,0
+Lincolnshire,git,0
+Lincolnton,git,0
+Linz,git,1
+Lisbon,git,0
+Livonia,git,0
+London,git,1
+Londonderry,git,0
+Lorient,git,0
+Los Angeles,git,0
+Louisiana,git,3
+Lucknow,git,0
+Lyon,git,0
+Madrid,git,0
+Mafra,git,0
+Magdeburg,git,0
+Maine,git,1
+Malaysia,git,0
+Manila,git,0
+Manisa,git,1
+Mankato,git,0
+Marshall,git,0
+Marysville,git,0
+Massachusetts,git,2
+Mechanicsville,git,1
+Mechelen,git,0
+Melun,git,0
+Memphis,git,0
+Mesa,git,0
+Metz,git,0
+Mexico,git,0
+Mexico City,git,0
+Miami,git,0
+Michigan,git,0
+Milan,git,0
+Minneapolis,git,0
+Minnesota,git,0
+Miramar,git,0
+Mississippi,git,1
+Montana,git,0
+Monterrey,git,2
+Montreuil,git,0
+Mooresville,git,0
+Morocco,git,0
+Morrisville,git,0
+Mount Prospect,git,1
+Mrignac,git,0
+Mulhouse,git,0
+Mumbai,git,0
+Munich,git,0
+Munster,git,0
+Mut,git,0
+Nancy,git,0
+Nantes,git,0
+Nasushiobara,git,0
+Nebraska,git,0
+Nederland,git,0
+Netherlands,git,0
+Neuwied,git,0
+Nevada,git,0
+New Hampshire,git,0
+New Jersey,git,0
+New York,git,0
+New Zealand,git,0
+Niagara,git,0
+Nigeria,git,0
+Nmes,git,0
+North Carolina,git,0
+North Charleston,git,0
+Northern America,git,1
+Northville,git,0
+Norway,git,0
+Nottingham,git,0
+Novi Sad,git,0
+Oak Brook,git,0
+Oeiras,git,0
+Ohio,git,0
+Oregon,git,0
+Orlando,git,0
+Orlans,git,0
+Osnabrck,git,0
+Owatonna,git,2
+Pamplona,git,0
+Pan_evo,git,0
+Panama,git,0
+Pancevo,git,0
+Paris,git,0
+Passau,git,0
+Pennsylvania,git,0
+Peru,git,0
+Petaling Jaya,git,0
+Pforzheim,git,0
+Philadelphia,git,0
+Phoenix,git,0
+Pierre,git,0
+Pittsburgh,git,0
+Pleasanton,git,0
+Plymouth,git,3
+Plze_,git,0
+Poitiers,git,0
+Poland,git,1
+Ponte de Lima,git,0
+Port Huron,git,0
+Portland,git,0
+Porto,git,0
+Portugal,git,2
+Prague,git,0
+Pruszkw,git,0
+Pune,git,2
+Puteaux,git,0
+Qingdao,git,0
+Quertaro,git,0
+R_jkot,git,0
+Raleigh,git,0
+Ramos Arizpe,git,0
+Ravensburg,git,0
+Rayong,git,0
+Reutlingen,git,0
+Reynosa,git,0
+Rio Bravo,git,0
+Rizhao,git,0
+Rolla,git,0
+Romania,git,0
+Roseville,git,0
+Saarbrcken,git,1
+Sacramento,git,0
+Saint Joseph,git,0
+Saint Paul,git,0
+Saitama,git,0
+Sakarya,git,0
+Salamanca,git,0
+Salt Lake City,git,0
+Salzburg,git,0
+San,git,0
+San Antonio,git,0
+San Diego,git,0
+San Francisco,git,0
+San Luis Potos,git,0
+Santa Barbara,git,0
+Santa Fe,git,0
+Santa Fe Springs,git,0
+Santa Rosa Jauregui,git,0
+Schweinfurt,git,0
+Seattle,git,0
+Seoul,git,0
+Serbia,git,1
+Setbal,git,0
+Shah Alam,git,0
+Shanghai,git,1
+Shelby,git,0
+Shenyang,git,0
+Shibuya,git,0
+Sibiu,git,2
+Singapore,git,0
+Slovakia,git,0
+Slovenia,git,0
+So Bernardo do Campo,git,0
+So Paulo,git,0
+Socorro,git,0
+Sofia,git,0
+Solihull,git,0
+Sorocaba,git,0
+South Africa,git,0
+South Carolina,git,0
+South Dakota,git,0
+Southampton,git,0
+Spain,git,0
+Sri Lanka,git,0
+Stamford,git,0
+Strasbourg,git,0
+Stuttgart,git,0
+Sumar,git,0
+Summerville,git,0
+Sunnyvale,git,1
+Suzhou,git,0
+Switzerland,git,0
+Sydney,git,0
+Taishan,git,0
+Taiwan,git,0
+Tampa,git,0
+Tennessee,git,0
+Texas,git,0
+Thailand,git,1
+Tianjin,git,0
+Timi_oara,git,1
+Tlaquepaque,git,0
+Tochigi,git,0
+Tokyo,git,0
+Toluca,git,0
+Toulouse,git,0
+Toyota,git,0
+Trnava,git,0
+Trujillo,git,0
+Tsuchiura,git,0
+Tulsa,git,0
+Turin,git,0
+Turkey,git,0
+Tuscaloosa,git,0
+Ukraine,git,0
+United Kingdom,git,1
+United States,git,1
+Unity,git,0
+Utrecht,git,0
+Vermont,git,0
+Vernier,git,0
+Vernon,git,0
+Vernon Hills,git,0
+Vienna,git,0
+Vietnam,git,2
+Vigo,git,0
+Vila Real,git,0
+Villa Park,git,0
+Vilnius,git,0
+Virginia,git,2
+Viseu,git,0
+Walnut Ridge,git,0
+Warsaw,git,0
+Wartburg,git,0
+Washington,git,0
+Watertown,git,0
+Weihai,git,0
+Welcome,git,0
+Wetzlar,git,0
+Wilde,git,0
+Wilmington,git,0
+Windsor,git,0
+Wisconsin,git,0
+Wroc_aw,git,0
+Wuhan,git,0
+Wuxi,git,0
+Yokohama,git,1
+Zamora,git,0
+Zaria,git,0
+Zrich,git,0
+Zwolle,git,0
+_esk Bud_jovice,git,0
+_zmir,git,0
+,git,6

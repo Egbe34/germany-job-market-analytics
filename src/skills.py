@@ -1,42 +1,46 @@
 """
-Extract skills/keywords from job titles & descriptions.
-This uses simple keyword matching as a starter; you can later upgrade to spaCy or embeddings.
+Tag jobs with presence of key skills.
+Reads data/processed/jobs_clean.csv
+Outputs data/processed/jobs_skills.csv
 """
+
 import pandas as pd
 import re
-from .utils import PROC_DIR, export_csv
+from .utils import export_csv, PROC_DIR
 
-SKILL_DICT = {
-    "python": ["python"],
-    "sql": ["sql"],
-    "power_bi": ["power bi", "powerbi"],
-    "tableau": ["tableau"],
-    "excel": ["excel"],
-    "jira": ["jira"],
-    "confluence": ["confluence"],
-    "sap_isu": ["sap is-u", "sap isu", "is-u"],
-    "sap_s4hana": ["s/4hana", "s4hana", "sap s/4hana", "sap s4hana"],
-    "aws": ["aws", "amazon web services"],
-    "azure": ["azure"],
-    "gcp": ["gcp", "google cloud"],
+
+# Define skill 
+SKILLS = {
+    "python": r"\bpython\b",
+    "sql": r"\bsql\b",
+    "r_lang": r"\br[\s\+]*\b",   # rough match for R
+    "excel": r"\bexcel\b",
+    "tableau": r"\btableau\b",
+    "powerbi": r"\bpower\s*bi\b",
+    "sap": r"\bsap\b",
+    "jira": r"\bjira\b",
+    "confluence": r"\bconfluence\b",
+    "aws": r"\baws\b",
+    "azure": r"\bazure\b",
+    "git": r"\bgit\b",
 }
 
-def has_kw(text: str, kws) -> bool:
-    t = str(text).lower()
-    return any(k in t for k in kws)
+def tag_skills(text: str) -> dict:
+    """Return dict of skill->1/0 flags based on regex matches in text."""
+    text = str(text).lower()
+    return {skill: int(bool(re.search(pattern, text))) for skill, pattern in SKILLS.items()}
 
 def main():
-    df = pd.read_csv(PROC_DIR / "jobs_clean.csv")
-    for skill, kws in SKILL_DICT.items():
-        df[f"skill_{skill}"] = df[["job_title","description"]].astype(str).agg(" ".join, axis=1).map(lambda s: int(has_kw(s, kws)))
-    # simple role family
-    df["role_family"] = "other"
-    if "job_title" in df.columns:
-        jt = df["job_title"].str.lower()
-        df.loc[jt.str.contains("data|analyst|analytics"), "role_family"] = "data_analytics"
-        df.loc[jt.str.contains("bi|business intelligence|power bi|tableau"), "role_family"] = "bi_reporting"
-        df.loc[jt.str.contains("sap|s/4hana|is-u"), "role_family"] = "sap"
-    export_csv(df, "jobs_skills.csv")
+    fp = PROC_DIR / "jobs_clean.csv"
+    df = pd.read_csv(fp)
+
+    # Apply skill tagging on job_title + description
+    tags = df["job_title"].fillna("").str.lower() + " " + df["description"].fillna("").str.lower()
+    skill_flags = tags.map(tag_skills).apply(pd.Series)
+
+    out = pd.concat([df, skill_flags], axis=1)
+
+    export_csv(out, "jobs_skills.csv")
 
 if __name__ == "__main__":
     main()

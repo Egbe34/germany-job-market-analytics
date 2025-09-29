@@ -1,0 +1,709 @@
+country,skill,job_count
+Argentina,python,1
+Australia,python,1
+Austria,python,1
+Belgium,python,3
+Brazil,python,20
+Bulgaria,python,0
+Canada,python,0
+Chile,python,0
+China,python,7
+Colombia,python,2
+Costa Rica,python,0
+Czech Republic,python,0
+Czechia,python,3
+Ecuador,python,0
+Egypt,python,0
+France,python,0
+Germany,python,21
+Greece,python,0
+Guatemala,python,0
+Hungary,python,10
+India,python,141
+Indonesia,python,0
+Ireland,python,2
+Italy,python,0
+Japan,python,3
+Kazakhstan,python,0
+Lithuania,python,0
+Malaysia,python,0
+Mali,python,0
+Mexico,python,7
+Mexico City,python,0
+Netherlands,python,1
+New Zealand,python,0
+Nigeria,python,0
+North America,python,0
+Northern America,python,0
+Peru,python,0
+Philippines,python,0
+Poland,python,11
+Portugal,python,12
+Romania,python,13
+Serbia,python,2
+Singapore,python,0
+Slovakia,python,1
+Slovenia,python,0
+South Africa,python,0
+South America,python,0
+South Korea,python,0
+Southern Africa,python,0
+Spain,python,6
+Sweden,python,0
+Switzerland,python,0
+Thailand,python,0
+Turkey,python,9
+United Arab Emirates,python,0
+United Kingdom,python,4
+United States,python,79
+Vietnam,python,0
+,python,139
+Argentina,sql,1
+Australia,sql,0
+Austria,sql,0
+Belgium,sql,0
+Brazil,sql,16
+Bulgaria,sql,0
+Canada,sql,0
+Chile,sql,0
+China,sql,4
+Colombia,sql,1
+Costa Rica,sql,0
+Czech Republic,sql,0
+Czechia,sql,4
+Ecuador,sql,0
+Egypt,sql,0
+France,sql,0
+Germany,sql,19
+Greece,sql,0
+Guatemala,sql,0
+Hungary,sql,17
+India,sql,107
+Indonesia,sql,0
+Ireland,sql,1
+Italy,sql,0
+Japan,sql,1
+Kazakhstan,sql,0
+Lithuania,sql,0
+Malaysia,sql,1
+Mali,sql,0
+Mexico,sql,9
+Mexico City,sql,0
+Netherlands,sql,1
+New Zealand,sql,0
+Nigeria,sql,0
+North America,sql,0
+Northern America,sql,0
+Peru,sql,0
+Philippines,sql,0
+Poland,sql,4
+Portugal,sql,6
+Romania,sql,13
+Serbia,sql,0
+Singapore,sql,0
+Slovakia,sql,0
+Slovenia,sql,0
+South Africa,sql,0
+South America,sql,0
+South Korea,sql,0
+Southern Africa,sql,0
+Spain,sql,2
+Sweden,sql,0
+Switzerland,sql,0
+Thailand,sql,0
+Turkey,sql,6
+United Arab Emirates,sql,0
+United Kingdom,sql,2
+United States,sql,67
+Vietnam,sql,0
+,sql,99
+Argentina,r_lang,3
+Australia,r_lang,0
+Austria,r_lang,4
+Belgium,r_lang,7
+Brazil,r_lang,4
+Bulgaria,r_lang,0
+Canada,r_lang,0
+Chile,r_lang,0
+China,r_lang,123
+Colombia,r_lang,2
+Costa Rica,r_lang,0
+Czech Republic,r_lang,1
+Czechia,r_lang,38
+Ecuador,r_lang,0
+Egypt,r_lang,0
+France,r_lang,0
+Germany,r_lang,76
+Greece,r_lang,0
+Guatemala,r_lang,1
+Hungary,r_lang,10
+India,r_lang,236
+Indonesia,r_lang,0
+Ireland,r_lang,8
+Italy,r_lang,1
+Japan,r_lang,4
+Kazakhstan,r_lang,0
+Lithuania,r_lang,0
+Malaysia,r_lang,4
+Mali,r_lang,0
+Mexico,r_lang,199
+Mexico City,r_lang,0
+Netherlands,r_lang,2
+New Zealand,r_lang,0
+Nigeria,r_lang,0
+North America,r_lang,0
+Northern America,r_lang,0
+Peru,r_lang,0
+Philippines,r_lang,0
+Poland,r_lang,47
+Portugal,r_lang,26
+Romania,r_lang,56
+Serbia,r_lang,27
+Singapore,r_lang,2
+Slovakia,r_lang,7
+Slovenia,r_lang,0
+South Africa,r_lang,0
+South America,r_lang,0
+South Korea,r_lang,2
+Southern Africa,r_lang,0
+Spain,r_lang,9
+Sweden,r_lang,1
+Switzerland,r_lang,1
+Thailand,r_lang,0
+Turkey,r_lang,24
+United Arab Emirates,r_lang,0
+United Kingdom,r_lang,4
+United States,r_lang,136
+Vietnam,r_lang,5
+,r_lang,393
+Argentina,excel,3
+Australia,excel,0
+Austria,excel,14
+Belgium,excel,3
+Brazil,excel,57
+Bulgaria,excel,0
+Canada,excel,3
+Chile,excel,2
+China,excel,53
+Colombia,excel,11
+Costa Rica,excel,2
+Czech Republic,excel,0
+Czechia,excel,6
+Ecuador,excel,0
+Egypt,excel,0
+France,excel,2
+Germany,excel,83
+Greece,excel,0
+Guatemala,excel,0
+Hungary,excel,43
+India,excel,70
+Indonesia,excel,1
+Ireland,excel,0
+Italy,excel,1
+Japan,excel,11
+Kazakhstan,excel,1
+Lithuania,excel,5
+Malaysia,excel,3
+Mali,excel,0
+Mexico,excel,102
+Mexico City,excel,0
+Netherlands,excel,3
+New Zealand,excel,1
+Nigeria,excel,0
+North America,excel,0
+Northern America,excel,0
+Peru,excel,0
+Philippines,excel,0
+Poland,excel,66
+Portugal,excel,25
+Romania,excel,5
+Serbia,excel,2
+Singapore,excel,3
+Slovakia,excel,12
+Slovenia,excel,0
+South Africa,excel,0
+South America,excel,0
+South Korea,excel,0
+Southern Africa,excel,1
+Spain,excel,37
+Sweden,excel,1
+Switzerland,excel,3
+Thailand,excel,3
+Turkey,excel,28
+United Arab Emirates,excel,1
+United Kingdom,excel,3
+United States,excel,433
+Vietnam,excel,4
+,excel,416
+Argentina,tableau,0
+Australia,tableau,0
+Austria,tableau,0
+Belgium,tableau,0
+Brazil,tableau,4
+Bulgaria,tableau,0
+Canada,tableau,0
+Chile,tableau,0
+China,tableau,1
+Colombia,tableau,0
+Costa Rica,tableau,0
+Czech Republic,tableau,0
+Czechia,tableau,2
+Ecuador,tableau,0
+Egypt,tableau,0
+France,tableau,0
+Germany,tableau,13
+Greece,tableau,0
+Guatemala,tableau,0
+Hungary,tableau,4
+India,tableau,9
+Indonesia,tableau,0
+Ireland,tableau,0
+Italy,tableau,0
+Japan,tableau,0
+Kazakhstan,tableau,0
+Lithuania,tableau,0
+Malaysia,tableau,2
+Mali,tableau,0
+Mexico,tableau,1
+Mexico City,tableau,0
+Netherlands,tableau,0
+New Zealand,tableau,0
+Nigeria,tableau,0
+North America,tableau,0
+Northern America,tableau,0
+Peru,tableau,0
+Philippines,tableau,0
+Poland,tableau,1
+Portugal,tableau,3
+Romania,tableau,0
+Serbia,tableau,0
+Singapore,tableau,0
+Slovakia,tableau,0
+Slovenia,tableau,0
+South Africa,tableau,0
+South America,tableau,0
+South Korea,tableau,0
+Southern Africa,tableau,0
+Spain,tableau,7
+Sweden,tableau,0
+Switzerland,tableau,0
+Thailand,tableau,0
+Turkey,tableau,7
+United Arab Emirates,tableau,0
+United Kingdom,tableau,1
+United States,tableau,37
+Vietnam,tableau,0
+,tableau,17
+Argentina,powerbi,2
+Australia,powerbi,0
+Austria,powerbi,2
+Belgium,powerbi,1
+Brazil,powerbi,75
+Bulgaria,powerbi,0
+Canada,powerbi,0
+Chile,powerbi,1
+China,powerbi,15
+Colombia,powerbi,10
+Costa Rica,powerbi,0
+Czech Republic,powerbi,0
+Czechia,powerbi,2
+Ecuador,powerbi,0
+Egypt,powerbi,0
+France,powerbi,0
+Germany,powerbi,26
+Greece,powerbi,0
+Guatemala,powerbi,0
+Hungary,powerbi,23
+India,powerbi,70
+Indonesia,powerbi,1
+Ireland,powerbi,0
+Italy,powerbi,0
+Japan,powerbi,5
+Kazakhstan,powerbi,0
+Lithuania,powerbi,0
+Malaysia,powerbi,2
+Mali,powerbi,0
+Mexico,powerbi,19
+Mexico City,powerbi,0
+Netherlands,powerbi,1
+New Zealand,powerbi,0
+Nigeria,powerbi,0
+North America,powerbi,0
+Northern America,powerbi,0
+Peru,powerbi,0
+Philippines,powerbi,0
+Poland,powerbi,23
+Portugal,powerbi,8
+Romania,powerbi,6
+Serbia,powerbi,1
+Singapore,powerbi,0
+Slovakia,powerbi,2
+Slovenia,powerbi,0
+South Africa,powerbi,0
+South America,powerbi,0
+South Korea,powerbi,0
+Southern Africa,powerbi,2
+Spain,powerbi,8
+Sweden,powerbi,0
+Switzerland,powerbi,2
+Thailand,powerbi,0
+Turkey,powerbi,17
+United Arab Emirates,powerbi,0
+United Kingdom,powerbi,0
+United States,powerbi,119
+Vietnam,powerbi,0
+,powerbi,179
+Argentina,sap,2
+Australia,sap,0
+Austria,sap,20
+Belgium,sap,12
+Brazil,sap,85
+Bulgaria,sap,1
+Canada,sap,3
+Chile,sap,1
+China,sap,191
+Colombia,sap,5
+Costa Rica,sap,2
+Czech Republic,sap,0
+Czechia,sap,10
+Ecuador,sap,0
+Egypt,sap,0
+France,sap,1
+Germany,sap,150
+Greece,sap,0
+Guatemala,sap,1
+Hungary,sap,100
+India,sap,450
+Indonesia,sap,1
+Ireland,sap,6
+Italy,sap,3
+Japan,sap,14
+Kazakhstan,sap,0
+Lithuania,sap,1
+Malaysia,sap,13
+Mali,sap,0
+Mexico,sap,301
+Mexico City,sap,0
+Netherlands,sap,9
+New Zealand,sap,0
+Nigeria,sap,0
+North America,sap,0
+Northern America,sap,0
+Peru,sap,0
+Philippines,sap,0
+Poland,sap,180
+Portugal,sap,26
+Romania,sap,46
+Serbia,sap,6
+Singapore,sap,5
+Slovakia,sap,31
+Slovenia,sap,0
+South Africa,sap,4
+South America,sap,1
+South Korea,sap,3
+Southern Africa,sap,3
+Spain,sap,17
+Sweden,sap,4
+Switzerland,sap,1
+Thailand,sap,5
+Turkey,sap,66
+United Arab Emirates,sap,4
+United Kingdom,sap,11
+United States,sap,666
+Vietnam,sap,5
+,sap,798
+Argentina,jira,0
+Australia,jira,0
+Austria,jira,1
+Belgium,jira,0
+Brazil,jira,7
+Bulgaria,jira,0
+Canada,jira,0
+Chile,jira,0
+China,jira,0
+Colombia,jira,0
+Costa Rica,jira,0
+Czech Republic,jira,0
+Czechia,jira,2
+Ecuador,jira,0
+Egypt,jira,0
+France,jira,0
+Germany,jira,6
+Greece,jira,0
+Guatemala,jira,0
+Hungary,jira,3
+India,jira,36
+Indonesia,jira,0
+Ireland,jira,1
+Italy,jira,0
+Japan,jira,1
+Kazakhstan,jira,0
+Lithuania,jira,0
+Malaysia,jira,0
+Mali,jira,0
+Mexico,jira,2
+Mexico City,jira,0
+Netherlands,jira,0
+New Zealand,jira,0
+Nigeria,jira,0
+North America,jira,0
+Northern America,jira,0
+Peru,jira,0
+Philippines,jira,0
+Poland,jira,4
+Portugal,jira,8
+Romania,jira,1
+Serbia,jira,0
+Singapore,jira,0
+Slovakia,jira,0
+Slovenia,jira,0
+South Africa,jira,0
+South America,jira,0
+South Korea,jira,0
+Southern Africa,jira,0
+Spain,jira,0
+Sweden,jira,0
+Switzerland,jira,0
+Thailand,jira,0
+Turkey,jira,1
+United Arab Emirates,jira,0
+United Kingdom,jira,1
+United States,jira,26
+Vietnam,jira,1
+,jira,24
+Argentina,confluence,0
+Australia,confluence,0
+Austria,confluence,2
+Belgium,confluence,0
+Brazil,confluence,1
+Bulgaria,confluence,0
+Canada,confluence,0
+Chile,confluence,0
+China,confluence,0
+Colombia,confluence,0
+Costa Rica,confluence,0
+Czech Republic,confluence,0
+Czechia,confluence,0
+Ecuador,confluence,0
+Egypt,confluence,0
+France,confluence,0
+Germany,confluence,3
+Greece,confluence,0
+Guatemala,confluence,0
+Hungary,confluence,2
+India,confluence,5
+Indonesia,confluence,0
+Ireland,confluence,0
+Italy,confluence,0
+Japan,confluence,1
+Kazakhstan,confluence,0
+Lithuania,confluence,0
+Malaysia,confluence,0
+Mali,confluence,0
+Mexico,confluence,0
+Mexico City,confluence,0
+Netherlands,confluence,0
+New Zealand,confluence,0
+Nigeria,confluence,0
+North America,confluence,0
+Northern America,confluence,0
+Peru,confluence,0
+Philippines,confluence,0
+Poland,confluence,0
+Portugal,confluence,2
+Romania,confluence,1
+Serbia,confluence,0
+Singapore,confluence,0
+Slovakia,confluence,0
+Slovenia,confluence,0
+South Africa,confluence,0
+South America,confluence,0
+South Korea,confluence,0
+Southern Africa,confluence,0
+Spain,confluence,0
+Sweden,confluence,0
+Switzerland,confluence,0
+Thailand,confluence,0
+Turkey,confluence,1
+United Arab Emirates,confluence,0
+United Kingdom,confluence,0
+United States,confluence,3
+Vietnam,confluence,0
+,confluence,10
+Argentina,aws,0
+Australia,aws,0
+Austria,aws,0
+Belgium,aws,0
+Brazil,aws,7
+Bulgaria,aws,0
+Canada,aws,0
+Chile,aws,0
+China,aws,0
+Colombia,aws,0
+Costa Rica,aws,0
+Czech Republic,aws,0
+Czechia,aws,0
+Ecuador,aws,0
+Egypt,aws,0
+France,aws,0
+Germany,aws,8
+Greece,aws,0
+Guatemala,aws,0
+Hungary,aws,1
+India,aws,64
+Indonesia,aws,0
+Ireland,aws,4
+Italy,aws,0
+Japan,aws,0
+Kazakhstan,aws,0
+Lithuania,aws,0
+Malaysia,aws,0
+Mali,aws,0
+Mexico,aws,3
+Mexico City,aws,0
+Netherlands,aws,0
+New Zealand,aws,0
+Nigeria,aws,0
+North America,aws,0
+Northern America,aws,0
+Peru,aws,0
+Philippines,aws,0
+Poland,aws,0
+Portugal,aws,1
+Romania,aws,5
+Serbia,aws,0
+Singapore,aws,0
+Slovakia,aws,0
+Slovenia,aws,0
+South Africa,aws,0
+South America,aws,0
+South Korea,aws,0
+Southern Africa,aws,0
+Spain,aws,5
+Sweden,aws,0
+Switzerland,aws,0
+Thailand,aws,0
+Turkey,aws,1
+United Arab Emirates,aws,0
+United Kingdom,aws,2
+United States,aws,21
+Vietnam,aws,0
+,aws,44
+Argentina,azure,0
+Australia,azure,0
+Austria,azure,2
+Belgium,azure,0
+Brazil,azure,8
+Bulgaria,azure,0
+Canada,azure,0
+Chile,azure,0
+China,azure,1
+Colombia,azure,0
+Costa Rica,azure,0
+Czech Republic,azure,0
+Czechia,azure,0
+Ecuador,azure,0
+Egypt,azure,0
+France,azure,0
+Germany,azure,15
+Greece,azure,0
+Guatemala,azure,0
+Hungary,azure,9
+India,azure,119
+Indonesia,azure,0
+Ireland,azure,0
+Italy,azure,0
+Japan,azure,0
+Kazakhstan,azure,0
+Lithuania,azure,0
+Malaysia,azure,0
+Mali,azure,0
+Mexico,azure,6
+Mexico City,azure,0
+Netherlands,azure,1
+New Zealand,azure,0
+Nigeria,azure,0
+North America,azure,0
+Northern America,azure,0
+Peru,azure,0
+Philippines,azure,0
+Poland,azure,1
+Portugal,azure,4
+Romania,azure,3
+Serbia,azure,0
+Singapore,azure,0
+Slovakia,azure,1
+Slovenia,azure,0
+South Africa,azure,0
+South America,azure,0
+South Korea,azure,0
+Southern Africa,azure,0
+Spain,azure,0
+Sweden,azure,0
+Switzerland,azure,0
+Thailand,azure,0
+Turkey,azure,1
+United Arab Emirates,azure,0
+United Kingdom,azure,0
+United States,azure,44
+Vietnam,azure,0
+,azure,82
+Argentina,git,0
+Australia,git,0
+Austria,git,1
+Belgium,git,1
+Brazil,git,9
+Bulgaria,git,0
+Canada,git,0
+Chile,git,0
+China,git,3
+Colombia,git,0
+Costa Rica,git,0
+Czech Republic,git,0
+Czechia,git,0
+Ecuador,git,0
+Egypt,git,0
+France,git,0
+Germany,git,14
+Greece,git,0
+Guatemala,git,0
+Hungary,git,4
+India,git,71
+Indonesia,git,0
+Ireland,git,0
+Italy,git,0
+Japan,git,1
+Kazakhstan,git,0
+Lithuania,git,0
+Malaysia,git,0
+Mali,git,0
+Mexico,git,2
+Mexico City,git,0
+Netherlands,git,0
+New Zealand,git,0
+Nigeria,git,0
+North America,git,0
+Northern America,git,0
+Peru,git,0
+Philippines,git,0
+Poland,git,0
+Portugal,git,5
+Romania,git,9
+Serbia,git,0
+Singapore,git,0
+Slovakia,git,0
+Slovenia,git,0
+South Africa,git,0
+South America,git,0
+South Korea,git,0
+Southern Africa,git,0
+Spain,git,1
+Sweden,git,0
+Switzerland,git,0
+Thailand,git,0
+Turkey,git,1
+United Arab Emirates,git,0
+United Kingdom,git,1
+United States,git,28
+Vietnam,git,1
+,git,35

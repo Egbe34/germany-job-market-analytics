@@ -1,0 +1,729 @@
+Website Domain,Ticker,Job Opening Title,Job Opening URL,First Seen At,Last Seen At,Location,Location Data,Category,Seniority,Keywords,Description,Salary,Salary Data,Contract Types,Job Status,Job Language,Job Last Processed At,O*NET Code,O*NET Family,O*NET Occupation Name,source_file
+bosch.com,,Data Scientist for Corporate Research AI projects,https://jobs.smartrecruiters.com/BoschGroup/743999980422133-data-scientist-for-corporate-research-ai-projects,2024-04-17T11:44:30Z,2024-05-01T13:46:15Z,"Budapest, Hungary","[{""city"":""Budapest"",""state"":null,""zip_code"":null,""country"":""Hungary"",""region"":null,""continent"":null,""fuzzy_match"":false}]","data_analysis, information_technology, research",non_manager,"Microsoft, Growth, C++, Linux, Python, Jupyter, Microsoft Azure","**Data Scientist for Corporate Research AI projects**
+
+
+* Full-time
+* Legal Entity: Robert Bosch Kft.
+
+
+**Company Description**
+
+At Bosch, we shape the future by inventing high-quality technologies and services that spark enthusiasm and enrich peoples lives. Our promise to our associates is rock-solid: We grow together, we enjoy our work, and we inspire each other. Welcome to Bosch.
+
+
+**Job Description**
+
+**Your tasks:**
+
+_ Design and implement big data solutions for processing, storage, analysis, indexing and retrieval
+
+_ Analysis and engineering of data and business requirements
+
+_ Build comprehensive semantic data models (ontologies and knowledge graphs)
+
+_ Develop, document and review high performance algorithms and modules for data pipelines
+
+_ Assemble large, complex data sets that meet functional / non-functional business requirements
+
+_ Evaluate and integrate big data tools to create efficient and reliable data pipelines
+
+_ Work with stakeholders to ensure optimal operation and user experience
+
+_ Testing and optimization of data pipeline ensuring required quality and scalability
+
+_ Analysis and development of goal-specific applicability of machine learning, deep learning and data science methods
+
+
+**Qualifications**
+
+_ Minimum 1-2 years experience in an developer role related to machine learning, data analysis and/or big data. We also accept newly graduated applicants if thesis work was connected to these technical areas
+
+_ Coding experience in Python, SQL
+
+_ Good cooperation skills
+
+_ Openness to learning new technologies
+
+_ Language: Fluent English required, Hungarian and German are plus
+
+_ Advantage: any knowledge and experience with the following technologies, frameworks and programming languages: Microsoft Azure, C++, Linux, Anzo, Jupyter notebook
+
+_ Practical knowledge of agile development, and experience with agile ceremonies, JIRA/Confluence are also plus
+
+
+**Additional Information**
+
+**Benefits & our offer:**
+
+_ Stable, reliable corporate background
+
+_ Competitive compensation package incl: salary, annual & performance bonus, cafeteria, life event support, glasses support, travel cost reimbursement
+
+_ Flexibility in location & timing - HO package (electronic devices)
+
+_ Modern and inspiring office environment - corporate canteens, caf, gym, game room, yoga
+
+_ Continuous learning & growth opportunity - personal career development and challenging role
+
+_ Well-being programs including medical & mental support - on-site blood donation
+
+_ Sport, cultural & educational events, self-organized activities supported by the company
+
+_ Childcare opportunity - kindergarten & nursery
+
+_ Employee referral program
+
+_ On-site parking place and bike racks
+
+
+**Please apply with your English CV!**
+
+If you require any further information, please feel free to contact us on the following number: +36 80 18 08 01. Our colleagues can help you with answers during the weekdays between 08:00 a.m. till 16:00 p.m.
+
+
+**Job Location**
+
+Data Scientist for Corporate Research AI projects
+
+* Budapest, Gymr_i t, Hungary 
+* Full-time",,"{""salary_low"":null,""salary_high"":null,""salary_currency"":null,""salary_low_usd"":null,""salary_high_usd"":null,""salary_time_unit"":null}",full time,closed,en,2024-05-03T14:04:30Z,15-2051.00,Computer and Mathematical,Data Scientists,Job Posting.csv
+zf.com,,Data Scientist (m/f/d),https://jobs.zf.com/job/Barcelona-Data-Scientist-%28mfd%29-08018/1035006401,2024-04-17T11:41:43Z,2024-05-05T13:55:32Z,"Barcelona, Spain","[{""city"":""Barcelona"",""state"":null,""zip_code"":null,""country"":""Spain"",""region"":null,""continent"":null,""fuzzy_match"":false}]","data_analysis, information_technology, research",non_manager,"Oracle, Growth, Python, Cloudera, Databricks, QlikView","ZF is a global technology company supplying systems for passenger cars, commercial vehicles and industrial technology, enabling the next generation of mobility.
+
+ZF allows vehicles to see, think and act. In the four technology domains of Vehicle Motion Control, Integrated Safety, Automated Driving, and Electric Mobility, ZF offers comprehensive product and software solutions for established vehicle manufacturers and newly emerging transport and mobility service providers. ZF electrifies a wide range of vehicle types. With its products, the company contributes to reducing emissions, protecting the climate and enhancing safe mobility.
+
+
+** Data Scientist (m/f/d)**
+
+Country/Region:   ES               Location:     Barcelona, ES, 08018   
+
+Req ID 65171 Barcelona, Spain  
+
+
+**About the Team:**
+
+We are looking for a new colleague in the Global Commercial Excellence department of ZF Aftermarket.
+
+
+ZF is continue growing its advanced analytics competencies near 22@Barcelona Districte de la innovaci to rocket thrust data innovation forward in an environment ideal for technological breakthroughs, passion for the sciences, entrepreneurial mindsets, and excellent work-life balance. The aftermarket environment is undergoing a massive shift in electrified, connected, intelligent and shared mobility, and 
+
+
+**What you can look forward to as Data Scientist (m/f/d):**
+
+* Prototypes advanced analytics data products (models for business recommendations, segmentations, optimizations & statistical forecasts) across marketing, sales, pricing & logistics
+* In order to create the relevant algorithms which can improve how the business operates  the data scientists follow a series of steps. This cycle represents the data scientist responsibilities
+* Business Understanding - acquire understanding of the business problem with the help of business analyst, by asking the right questions
+* Data Understanding  Lead the exploration of the data. In order to acquire knowledge which will contribute to the success of the models
+* Modelling  Create hypothesis of which models could fit the data, test the different hypothesis, find optimal parameters
+* Results  Data scientist will share prototype results and get feedback to have its model improved
+* Cycle will be repeated until the maturity is enough to be accepted for business use
+
+
+**Your profile as Data Scientist (m/f/d):**
+
+* Strong Background in both Computing and Statistics (academical and/or by experience)
+* Unsupervised and Supervised models including tree-based models and linear models in Python, R & Pyspark. Experience with (Deep) Neural Networks and Bayesian modelling is Desirable
+* Databases (ex. Oracle, AWS S3)
+* Big Data platforms (ex. Databricks, GCP, Cloudera)
+* Knowledge of Visualization tools is highly desirable (ex. such as Tableau, PowerBi, Qlikview)
+* Soft skills include working well in teams, dealing with uncertainty and ambiguity, business acumen, communication (mostly data storytelling)
+
+* Work-Life Balance and Modern Office in Barcelona: Enjoy flexible working hours and a modern office environment in the vibrant city of Barcelona, combining professional excellence with a fulfilling lifestyle.
+* Career Development Opportunities: Benefit from ZF's commitment to employee development through continuous learning programs, mentoring, and career advancement opportunities.
+* Collaborative Environment: At ZF, you'll be part of a dynamic team where collaboration and knowledge-sharing are encouraged, fostering personal and professional growth.
+
+
+Be part of our ZF team as Data Scientist (m/f/d) and apply now!
+
+Contact
+
+Dasa Komnenic
+
+At ZF, we continuously strive to build and maintain a culture where inclusiveness is lived and diversity is valued. We actively seek ways to remove barriers so that all our employees can rise to their full potential. We aim to embed this vision in our legacy through how we operate and build our products as we shape the future of mobility.
+
+Find out how we work at ZF:
+
+
+**Job Segment:**  Database, Scientific, Business Analyst, Oracle, Scientist, Technology, Engineering, Science",,"{""salary_low"":null,""salary_high"":null,""salary_currency"":null,""salary_low_usd"":null,""salary_high_usd"":null,""salary_time_unit"":null}",m/f,closed,en,2024-05-07T14:01:13Z,15-2051.00,Computer and Mathematical,Data Scientists,Job Posting.csv
+bosch.com,,Data Scientist  Qualification Coordinator w/m/div,https://jobs.smartrecruiters.com/BoschGroup/743999988224283-data-scientist-qualification-coordinator-w-m-div,2024-05-17T16:28:29Z,2024-06-26T04:13:47Z,Austria,"[{""city"":null,""state"":null,""zip_code"":null,""country"":""Austria"",""region"":null,""continent"":null,""fuzzy_match"":false}]","data_analysis, information_technology, management, research",non_manager,,"**Data Scientist  Qualification Coordinator w/m/div**
+
+
+* Vollzeit
+* Legal Entity: Robert Bosch AG
+
+
+**Unternehmensbeschreibung**
+
+Bei Bosch gestalten wir Zukunft mit hochwertigen Technologien und Dienstleistungen, die Begeisterung wecken und das Leben der Menschen verbessern. Unser Versprechen an unsere Mitarbeitenden steht dabei felsenfest: Wir wachsen gemeinsam, haben Freude an unserer Arbeit und inspirieren uns gegenseitig. **Willkommen bei Bosch.** 
+
+Der Geschftsbereich Power Solutions entwickelt und fertigt innovative Technologien fr den gesamten Antriebsstrang in den Marktsegmenten Elektrifizierung, PKWs, Nutzfahrzeuge und Off-Highway Fahrzeuge. Mit unseren zukunftsweisenden Technologien gestalten wir den Wandel der Mobilitt weltweit proaktiv mit
+
+Das **Bosch Engineering Center Linz** entwickeln wir fr unsere internationalen Kunden Soft- und Hardware rund um den Antriebsstrang sowie Komponenten fr die nachhaltige und klimaneutrale Energiewirtschaft. Darber hinaus untersttzen wir die Organisation in der Softwareentwicklung durch Qualifizierungsmanahmen, Beratung und direkte Einbindung unserer Experten in strategisch wichtige Digitalisierungsprojekte.
+
+**We are hiring!** Zur Verstrkung unseres Teams suchen wir eine*n **Data Scientist  Qualification Coordinator** (Vollzeit  38,5h /Woche).
+
+
+**Stellenbeschreibung**
+
+* **Zukunft mitgestalten**: in einem interdisziplinren und internationalen Team spielst du eine zentrale Rolle bei der Frderung digitaler Fhigkeiten und Kompetenzen der Mitarbeiter Geschftsbereich. 
+
+* **Begeisterung vermitteln:** du entwickelst und betreust innovative Schulungsprogramme mit Schwerpunkt auf Data Science, um den sich wandelnden Anforderungen unseres Unternehmens gerecht zu werden. 
+
+* **Verantwortung bernehmen:** gemeinsam mit Kollegen aus dem Qualifizierungsteam erstellst und kuratierst du Schulungsmaterialien (z.B. Online-Kurse, Webinare & Kooperationen mit Hochschulen) sowohl aus externen als auch internen Quellen und gestaltest damit aktiv die kontinuierliche Verbesserung der Schulungsprogramme mit. 
+
+* **Up-to-date bleiben:** zusammen mit funktionsbergreifenden Teams evaluierst du regelmig spezifische digitale Qualifikationsmglichkeiten, reagierst auf interne & externe Vernderungen und sorgst dafr, dass unsere Programme an der Spitze der Branchenstandards bleiben. 
+
+
+**Qualifikationen**
+
+* **Persnlichkeit:** du bist ein Teamplayer, zeichnest dich durch einen strukturierten, selbststndigen sowie analytischen Arbeitsstil aus und brennst fr stetige Weiterbildung und lebenslanges Lernen. 
+
+* **Know-how und Erfahrungen:** du bringst fundiertes Know-how und Praxiserfahrung im Bereich Data Science mit und kannst mit Einblicken in aktuelle Branchentrends punkten. Du bist gebt in Projektmanagement und kannst mit guten Kommunikations- und Prsentationsfhigkeiten aufwarten. 
+
+* **Ausbildung und Sprachen:** du hast eine abgeschlossene universitre Ausbildung (Data Science, Statistik, Informatik oder vergleichbar) sowie sehr gute Deutsch- & Englischkenntnisse. Erfahrungen in der Gestaltung & Betreuung von Schulungsprogrammen (z.B. Ttigkeiten als Tutor) sind ein klarer Vorteil. 
+
+
+**Zustzliche Informationen**
+
+* **Work-Life-Balance:** flexible Arbeitszeiten durch attraktives Gleitzeitmodell, Home-Office Mglichkeit sowie automatisch freie Fenstertage
+* **Sport & Vorsorge:** zahlreiche Gesundheits- und Sportaktivitten, individuelle medizinische Beratung, betriebliche Altersvorsorge sowie diverse Versicherungsangebote
+* **Service & Zusatzleistungen:** Essenszuschuss, Mitarbeiter*innen-Rabatte und eine moderne Arbeitsausstattung
+* **Fortbildungsmglichkeiten:** fachliche und persnliche Weiterentwicklungsmglichkeiten, Seminare und individuelle Coachings, Bildungsteilzeit/Bildungskarenz sowie ein strukturiertes und untersttzendes Einarbeitungsprogramm zum Einstieg
+* **Attraktives Framework:** vergnstigte Freizeitangebote, interne Mitarbeiter*innen-Events und diverse Kulturfrderungen
+
+Neben all den bereits genannten Benefits ist es uns wichtig, ein attraktives Vergtungspaket anzubieten. Das Bruttogehalt betrgt mindestens **52.430 p.a** (inkl. 13. & 14. Gehalt, 38,5 h/Woche, Kollektivvertrag Metallgewerbe). Abhngig von deiner Qualifikation und Berufserfahrung besteht die Bereitschaft zur deutlichen berzahlung.
+
+Um einen raschen Bewerbungsprozess zu ermglichen, bitte lade deinen **Lebenslauf** hoch. Wir freuen uns auerdem auf ein **Motivationsschreiben sowie relevante Zeugnisse**, um ein besseres Bild von dir zu bekommen.
+
+
+**Wir feiern, arbeiten und gewinnen - #LikeABosch!**
+
+In diesem Team sind wir per Du. Werde ein Teil davon und erlebe mit uns einzigartige Bosch-Momente.
+
+Vielfalt und Inklusion sind fr uns keine Trends, sondern fest verankert in unserer Unternehmenskultur. Daher freuen wir uns ber alle Bewerbungen: unabhngig von Geschlecht, Alter, Beeintrchtigungen, Religion, ethnischer Herkunft oder sexueller Identitt.
+
+
+**Bewirb Dich jetzt online in nur 3 Minuten!**
+
+Sabine Gutjahr  
+Deine.Bewerbung@at.bosch.com
+
+**Achtung!** Aufgrund der Datenschutzgrundverordnung (DSGVO) drfen wir Bewerbungen via Mail nicht bercksichtigen.
+
+Alle offenen Positionen findest du immer aktuell auf unserer 
+
+
+Data Scientist  Qualification Coordinator w/m/div
+
+* Robert-Bosch-Strae 1, 4020, Obersterreich, at 
+* Vollzeit",52.430p,"{""salary_low"":52430.0,""salary_high"":52430.0,""salary_currency"":""EUR"",""salary_low_usd"":56792.18,""salary_high_usd"":56792.18,""salary_time_unit"":""year""}",full time,closed,de,2024-06-27T10:34:23Z,15-2051.00,Computer and Mathematical,Data Scientists,Job Posting.csv
+zf.com,,Corporate Audit Data Scientist (m/f/d),https://jobs.zf.com/job/Amsterdam-Corporate-Audit-Data-Scientist-%28mfd%29-1043-GR/1068863801,2024-05-07T13:32:18Z,2024-08-18T21:51:44Z,"Amsterdam, Netherlands","[{""city"":""Amsterdam"",""state"":null,""zip_code"":null,""country"":""Netherlands"",""region"":null,""continent"":null,""fuzzy_match"":false}]","data_analysis, finance, information_technology, research",non_manager,"Python, SAP, Microsoft Azure, Power BI","**Become our next FutureStarter**
+
+
+** Corporate Audit Data Scientist (m/f/d)**
+
+Country/Region:   NL               Location:     Amsterdam, NL, 1043 GR   
+
+
+Req ID 68937 | Amsterdam, Netherlands, TRW International Holdings B.V.
+
+
+**About the team:**
+
+We are looking for a highly motivated Data Scientist to join our multicultural Corporate Audit Data Analytics team. As a Data Scientist, you will be guiding our data analytics development and promoting best practices. You will mentor and support the Audit teams, oversee integrations with internal and external systems and applications, and provide technical/methodology guidance. In this role you will be making recommendations and providing input regarding integrating additional data analytics services, and designing and building solutions for Audit department needs.
+
+
+**What you can look forward to as Corporate Audit Data Scientist (m/f/d):**
+
+* Automation of data collection, data consolidation and data transformation processes, gather and analyze Corporate Audit department needs, obtain necessary accesses to acquire data and work with internal partners to design process enhancements through reports, dashboards, workflows/alerts (i.e., continuous auditing).
+* Preparation and performance of data analysis to identify risks and related audit fields, gather, transform, and provide high-quality data e.g., for dashboards and periodic reports.
+* Data preparation, modelling, visualization, and service to support risk-oriented audit planning and execution, communication with, and comprehensive support of, the global Audit teams data analytics requests (i.e., interpret and refine the results of the analytics provided).
+* Continuous improvement of existing data analytics processes, tools e.g., Azure, Power BI, Excel, etc. and the portfolio of data analytics test procedures, and development of reports, dashboards, and key audit indicators.
+* Coordination with data and process owners and IT for performance of individual and ad-hoc requested analysis, work in cross functional internal/external teams on data analytics to improve our Standards & Processes.
+* The position also offers the opportunity to participate in an international audit.
+
+
+**Your profile as Corporate Audit Data Scientist (m/f/d):**
+
+* University degree in computer science, data science, finance, economy or similar.
+* Experience in data management or data analytics/data visualization, ability to analyze and document complex data metrics, open to explore novel approaches for problem-solving through the use of Machine Learning, AI, and automation.
+* Firm understanding of data sources/bases/structure and ERP systems.
+* Outstanding knowledge in Excel (including pivot tables, pivot charts), Experience with Power BI, Azure tools, Knowledge of SQL, VBA, or any other programming language (e.g., Python).
+* Experience in internal auditing would be an advantage.
+* Effective written and verbal communication skills, including the ability to explain data and observations to a non-technical audience in English language.
+
+* Home Office option
+* Vacation pay included in the annual base salary
+* Pension plan
+* Commuting allowance 
+* Collective health insurance
+* 25 vacation days + 3 additional office closure days
+
+
+Be part of our ZF team as Corporate Audit Data Scientist (m/f/d) and apply now!
+
+Contact
+
+Janin Oppermann
+
++49 211 584 2166
+
+At ZF, we continuously strive to build and maintain a culture where inclusiveness is lived and diversity is valued. We actively seek ways to remove barriers so that all our employees can rise to their full potential. We aim to embed this vision in our legacy through how we operate and build our products as we shape the future of mobility.
+
+Find out how we work at ZF:
+
+
+**Job Segment:**  Audit, Scientific, Database, ERP, Network, Finance, Engineering, Technology     
+
+Provider Description Enabled      SAP as service provider    
+
+* ""route"" is used for session stickiness
+* ""careerSiteCompanyId"" is used to send the request to the correct data center
+* ""JSESSIONID"" is placed on the visitor's device during the session so the server can identify the visitor
+* ""Load balancer cookie"" (actual cookie name may vary) prevents a visitor from bouncing from one instance to another",,"{""salary_low"":null,""salary_high"":null,""salary_currency"":null,""salary_low_usd"":null,""salary_high_usd"":null,""salary_time_unit"":null}",m/f,closed,en,2024-08-20T09:29:52Z,15-2051.00,Computer and Mathematical,Data Scientists,Job Posting.csv
+bosch.com,,Data Scientist  Qualification Coordinator w/m/div,https://jobs.smartrecruiters.com/BoschGroup/743999988224283-data-scientist-qualification-coordinator-w-m-div?trid=b2727f81-d16d-470d-8d79-4809badbe1ff,2024-05-19T16:25:37Z,2024-06-27T09:32:03Z,,[],"data_analysis, information_technology, management, research",non_manager,,"**Data Scientist  Qualification Coordinator w/m/div**
+
+
+* Vollzeit
+* Legal Entity: Robert Bosch AG
+
+
+**Unternehmensbeschreibung**
+
+Bei Bosch gestalten wir Zukunft mit hochwertigen Technologien und Dienstleistungen, die Begeisterung wecken und das Leben der Menschen verbessern. Unser Versprechen an unsere Mitarbeitenden steht dabei felsenfest: Wir wachsen gemeinsam, haben Freude an unserer Arbeit und inspirieren uns gegenseitig. **Willkommen bei Bosch.** 
+
+Der Geschftsbereich Power Solutions entwickelt und fertigt innovative Technologien fr den gesamten Antriebsstrang in den Marktsegmenten Elektrifizierung, PKWs, Nutzfahrzeuge und Off-Highway Fahrzeuge. Mit unseren zukunftsweisenden Technologien gestalten wir den Wandel der Mobilitt weltweit proaktiv mit
+
+Das **Bosch Engineering Center Linz** entwickeln wir fr unsere internationalen Kunden Soft- und Hardware rund um den Antriebsstrang sowie Komponenten fr die nachhaltige und klimaneutrale Energiewirtschaft. Darber hinaus untersttzen wir die Organisation in der Softwareentwicklung durch Qualifizierungsmanahmen, Beratung und direkte Einbindung unserer Experten in strategisch wichtige Digitalisierungsprojekte.
+
+**We are hiring!** Zur Verstrkung unseres Teams suchen wir eine*n **Data Scientist  Qualification Coordinator** (Vollzeit  38,5h /Woche).
+
+
+**Stellenbeschreibung**
+
+* **Zukunft mitgestalten**: in einem interdisziplinren und internationalen Team spielst du eine zentrale Rolle bei der Frderung digitaler Fhigkeiten und Kompetenzen der Mitarbeiter Geschftsbereich. 
+
+* **Begeisterung vermitteln:** du entwickelst und betreust innovative Schulungsprogramme mit Schwerpunkt auf Data Science, um den sich wandelnden Anforderungen unseres Unternehmens gerecht zu werden. 
+
+* **Verantwortung bernehmen:** gemeinsam mit Kollegen aus dem Qualifizierungsteam erstellst und kuratierst du Schulungsmaterialien (z.B. Online-Kurse, Webinare & Kooperationen mit Hochschulen) sowohl aus externen als auch internen Quellen und gestaltest damit aktiv die kontinuierliche Verbesserung der Schulungsprogramme mit. 
+
+* **Up-to-date bleiben:** zusammen mit funktionsbergreifenden Teams evaluierst du regelmig spezifische digitale Qualifikationsmglichkeiten, reagierst auf interne & externe Vernderungen und sorgst dafr, dass unsere Programme an der Spitze der Branchenstandards bleiben. 
+
+
+**Qualifikationen**
+
+* **Persnlichkeit:** du bist ein Teamplayer, zeichnest dich durch einen strukturierten, selbststndigen sowie analytischen Arbeitsstil aus und brennst fr stetige Weiterbildung und lebenslanges Lernen. 
+
+* **Know-how und Erfahrungen:** du bringst fundiertes Know-how und Praxiserfahrung im Bereich Data Science mit und kannst mit Einblicken in aktuelle Branchentrends punkten. Du bist gebt in Projektmanagement und kannst mit guten Kommunikations- und Prsentationsfhigkeiten aufwarten. 
+
+* **Ausbildung und Sprachen:** du hast eine abgeschlossene universitre Ausbildung (Data Science, Statistik, Informatik oder vergleichbar) sowie sehr gute Deutsch- & Englischkenntnisse. Erfahrungen in der Gestaltung & Betreuung von Schulungsprogrammen (z.B. Ttigkeiten als Tutor) sind ein klarer Vorteil. 
+
+
+**Zustzliche Informationen**
+
+* **Work-Life-Balance:** flexible Arbeitszeiten durch attraktives Gleitzeitmodell, Home-Office Mglichkeit sowie automatisch freie Fenstertage
+* **Sport & Vorsorge:** zahlreiche Gesundheits- und Sportaktivitten, individuelle medizinische Beratung, betriebliche Altersvorsorge sowie diverse Versicherungsangebote
+* **Service & Zusatzleistungen:** Essenszuschuss, Mitarbeiter*innen-Rabatte und eine moderne Arbeitsausstattung
+* **Fortbildungsmglichkeiten:** fachliche und persnliche Weiterentwicklungsmglichkeiten, Seminare und individuelle Coachings, Bildungsteilzeit/Bildungskarenz sowie ein strukturiertes und untersttzendes Einarbeitungsprogramm zum Einstieg
+* **Attraktives Framework:** vergnstigte Freizeitangebote, interne Mitarbeiter*innen-Events und diverse Kulturfrderungen
+
+Neben all den bereits genannten Benefits ist es uns wichtig, ein attraktives Vergtungspaket anzubieten. Das Bruttogehalt betrgt mindestens **52.430 p.a** (inkl. 13. & 14. Gehalt, 38,5 h/Woche, Kollektivvertrag Metallgewerbe). Abhngig von deiner Qualifikation und Berufserfahrung besteht die Bereitschaft zur deutlichen berzahlung.
+
+Um einen raschen Bewerbungsprozess zu ermglichen, bitte lade deinen **Lebenslauf** hoch. Wir freuen uns auerdem auf ein **Motivationsschreiben sowie relevante Zeugnisse**, um ein besseres Bild von dir zu bekommen.
+
+
+**Wir feiern, arbeiten und gewinnen - #LikeABosch!**
+
+In diesem Team sind wir per Du. Werde ein Teil davon und erlebe mit uns einzigartige Bosch-Momente.
+
+Vielfalt und Inklusion sind fr uns keine Trends, sondern fest verankert in unserer Unternehmenskultur. Daher freuen wir uns ber alle Bewerbungen: unabhngig von Geschlecht, Alter, Beeintrchtigungen, Religion, ethnischer Herkunft oder sexueller Identitt.
+
+
+**Bewirb Dich jetzt online in nur 3 Minuten!**
+
+Sabine Gutjahr  
+Deine.Bewerbung@at.bosch.com
+
+**Achtung!** Aufgrund der Datenschutzgrundverordnung (DSGVO) drfen wir Bewerbungen via Mail nicht bercksichtigen.
+
+Alle offenen Positionen findest du immer aktuell auf unserer 
+
+
+Data Scientist  Qualification Coordinator w/m/div
+
+* Robert-Bosch-Strae 1, 4020, Obersterreich, at 
+* Vollzeit",52.430p,"{""salary_low"":52430.0,""salary_high"":52430.0,""salary_currency"":""EUR"",""salary_low_usd"":56792.18,""salary_high_usd"":56792.18,""salary_time_unit"":""year""}",vollzeit,closed,de,2024-06-29T09:40:39Z,15-2051.00,Computer and Mathematical,Data Scientists,Job Posting.csv
+bosch.com,,Data Scientist  Qualification Coordinator w/m/div,https://jobs.smartrecruiters.com/BoschGroup/743999999380725-data-scientist-qualification-coordinator-w-m-div,2024-07-09T19:21:47Z,2024-08-08T20:57:25Z,"Linz, Austria","[{""city"":""Linz"",""state"":null,""zip_code"":null,""country"":""Austria"",""region"":null,""continent"":null,""fuzzy_match"":false}]","data_analysis, information_technology, management, research",non_manager,,"**Data Scientist  Qualification Coordinator (w/m/div.)**
+
+
+* Vollzeit
+* Legal Entity: Robert Bosch AG
+
+
+**Unternehmensbeschreibung**
+
+Bei Bosch gestalten wir Zukunft mit hochwertigen Technologien und Dienstleistungen, die Begeisterung wecken und das Leben der Menschen verbessern. Unser Versprechen an unsere Mitarbeitenden steht dabei felsenfest: Wir wachsen gemeinsam, haben Freude an unserer Arbeit und inspirieren uns gegenseitig. **Willkommen bei Bosch.** 
+
+Der Geschftsbereich Power Solutions entwickelt und fertigt innovative Technologien fr den gesamten Antriebsstrang in den Marktsegmenten Elektrifizierung, PKWs, Nutzfahrzeuge und Off-Highway Fahrzeuge. Mit unseren zukunftsweisenden Technologien gestalten wir den Wandel der Mobilitt weltweit proaktiv mit
+
+Das **Bosch Engineering Center Linz** entwickeln wir fr unsere internationalen Kunden Soft- und Hardware rund um den Antriebsstrang sowie Komponenten fr die nachhaltige und klimaneutrale Energiewirtschaft. Darber hinaus untersttzen wir die Organisation in der Softwareentwicklung durch Qualifizierungsmanahmen, Beratung und direkte Einbindung unserer Experten in strategisch wichtige Digitalisierungsprojekte.
+
+**We are hiring!** Zur Verstrkung unseres Teams suchen wir eine*n erfahrene*n **Data Scientist  Qualification Coordinator** (Vollzeit  38,5h /Woche).
+
+
+**Stellenbeschreibung**
+
+* **Zukunft mitgestalten**: in einem interdisziplinren und internationalen Team spielst du eine zentrale Rolle bei der Frderung digitaler Fhigkeiten und Kompetenzen der Mitarbeiter Geschftsbereich. 
+
+* **Begeisterung vermitteln:** du entwickelst und betreust innovative Schulungsprogramme mit Schwerpunkt auf Data Science, um den sich wandelnden Anforderungen unseres Unternehmens gerecht zu werden. 
+
+* **Verantwortung bernehmen:** gemeinsam mit Kollegen aus dem Qualifizierungsteam erstellst und kuratierst du Schulungsmaterialien (z.B. Online-Kurse, Webinare & Kooperationen mit Hochschulen) sowohl aus externen als auch internen Quellen und gestaltest damit aktiv die kontinuierliche Verbesserung der Schulungsprogramme mit. 
+
+* **Up-to-date bleiben:** zusammen mit funktionsbergreifenden Teams evaluierst du regelmig spezifische digitale Qualifikationsmglichkeiten, reagierst auf interne & externe Vernderungen und sorgst dafr, dass unsere Programme an der Spitze der Branchenstandards bleiben. 
+
+
+**Qualifikationen**
+
+* **Persnlichkeit:** du bist ein Teamplayer, zeichnest dich durch einen strukturierten, selbststndigen sowie analytischen Arbeitsstil aus und brennst fr stetige Weiterbildung und lebenslanges Lernen. 
+
+* **Know-how und Erfahrungen:** du bringst fundiertes Know-how und Erfahrung im Bereich Data Science mit und kannst mit Einblicken in aktuelle Branchentrends punkten. Du bist gebt in Projektmanagement und kannst mit guten Kommunikations- und Prsentationsfhigkeiten aufwarten. 
+
+* **Ausbildung und Sprachen:** du hast eine abgeschlossene universitre Ausbildung (Data Science, Statistik, Informatik oder vergleichbar) sowie sehr gute Deutsch- & Englischkenntnisse. Erfahrungen in der Gestaltung & Betreuung von Schulungsprogrammen (z.B. Ttigkeiten als Tutor) sind ein klarer Vorteil. 
+
+
+**Zustzliche Informationen**
+
+* **Work-Life-Balance:** flexible Arbeitszeiten durch attraktives Gleitzeitmodell, Home-Office Mglichkeit sowie automatisch freie Fenstertage
+* **Sport & Vorsorge:** zahlreiche Gesundheits- und Sportaktivitten, individuelle medizinische Beratung, betriebliche Altersvorsorge sowie diverse Versicherungsangebote
+* **Service & Zusatzleistungen:** Essenszuschuss, Mitarbeiter*innen-Rabatte und eine moderne Arbeitsausstattung
+* **Fortbildungsmglichkeiten:** fachliche und persnliche Weiterentwicklungsmglichkeiten, Seminare und individuelle Coachings, Bildungsteilzeit/Bildungskarenz sowie ein strukturiertes und untersttzendes Einarbeitungsprogramm zum Einstieg
+* **Attraktives Framework:** vergnstigte Freizeitangebote, interne Mitarbeiter*innen-Events und diverse Kulturfrderungen
+
+Neben all den bereits genannten Benefits ist es uns wichtig, ein attraktives Vergtungspaket anzubieten. Das Bruttogehalt betrgt mindestens **52.430 p.a** (inkl. 13. & 14. Gehalt, 38,5 h/Woche, Kollektivvertrag Metallgewerbe). Abhngig von deiner Qualifikation und Berufserfahrung besteht die Bereitschaft zur deutlichen berzahlung.
+
+Um einen raschen Bewerbungsprozess zu ermglichen, bitte lade deinen **Lebenslauf** hoch. Wir freuen uns auerdem auf ein **Motivationsschreiben sowie relevante Zeugnisse**, um ein besseres Bild von dir zu bekommen.
+
+
+**Wir feiern, arbeiten und gewinnen - #LikeABosch!**
+
+In diesem Team sind wir per Du. Werde ein Teil davon und erlebe mit uns einzigartige Bosch-Momente.
+
+Vielfalt und Inklusion sind fr uns keine Trends, sondern fest verankert in unserer Unternehmenskultur. Daher freuen wir uns ber alle Bewerbungen: unabhngig von Geschlecht, Alter, Beeintrchtigungen, Religion, ethnischer Herkunft oder sexueller Identitt.
+
+
+**Bewirb Dich jetzt online in nur 3 Minuten!**
+
+Sabine Gutjahr  
+Deine.Bewerbung@at.bosch.com
+
+**Achtung!** Aufgrund der Datenschutzgrundverordnung (DSGVO) drfen wir Bewerbungen via Mail nicht bercksichtigen.
+
+Alle offenen Positionen findest du immer aktuell auf unserer 
+
+
+Data Scientist  Qualification Coordinator (w/m/div.)
+
+* Robert-Bosch-Strae 1, Linz, Obersterreich, Austria 
+* Vollzeit",52.430p,"{""salary_low"":52430.0,""salary_high"":52430.0,""salary_currency"":""EUR"",""salary_low_usd"":56750.23,""salary_high_usd"":56750.23,""salary_time_unit"":""year""}",vollzeit,closed,de,2024-08-10T21:02:11Z,15-2051.00,Computer and Mathematical,Data Scientists,Job Posting.csv
+zf.com,,Data Scientist,https://jobs.zf.com/job/Chennai-Data-Scientist-TN-631604/1027235901,2024-04-17T00:30:22Z,2024-06-27T03:31:34Z,"Chennai, India","[{""city"":""Chennai"",""state"":null,""zip_code"":null,""country"":""India"",""region"":null,""continent"":null,""fuzzy_match"":false}]","data_analysis, information_technology, research",non_manager,"Python, TensorFlow, PyTorch","ZF is a global technology company supplying systems for passenger cars, commercial vehicles and industrial technology, enabling the next generation of mobility.
+
+ZF allows vehicles to see, think and act. In the four technology domains of Vehicle Motion Control, Integrated Safety, Automated Driving, and Electric Mobility, ZF offers comprehensive product and software solutions for established vehicle manufacturers and newly emerging transport and mobility service providers. ZF electrifies a wide range of vehicle types. With its products, the company contributes to reducing emissions, protecting the climate and enhancing safe mobility.
+
+
+** Data Scientist**
+
+Country/Region:   IN               Location:     Chennai, TN, IN, 631604   
+
+Req ID 64246 Chennai, India
+
+
+ZF Passive Safety Systems is the ZF Group division specializing in passive vehicle safety systems. The ZF Group is in the process of establishing this division as an independent company. ZF Passive Safety Systems employs more than 35,000 people at 45 locations in 20 countries in Europe, North and South America, and Asia. They are dedicated to the development and production of intelligent seat belt systems, steering wheel systems, airbag modules, and gas generators for all forms of mobility, all of which meet the highest quality and safety standards. With sales of more than 4.5 billion euros in 2022, ZF Passive Safety Systems is the world's second-largest manufacturer of safety systems. The company looks back on more than 60 years of history as a trusted supplier to renowned automotive manufacturers.
+
+
+**Specialties**
+
+Integrated Safety, Airbags, Seat Belts, Passive Safety Systems, Steering Wheels, and Advanced Occupant Safety
+
+
+**Your Tasks**
+
+* Design and implement models using Generative AI and Large Language Models to solve complex business problems and enhance user engagement.
+* Develop and optimize computer vision algorithms to improve image and video analysis capabilities.Design and develop models using classic Machine learning and Deep Learning
+* Collaborate with cross-functional teams to understand business needs and develop scalable AI solutions.Conduct advanced data analysis and provide insights to guide strategic decisions.
+* Continuously evaluate and incorporate the latest advancements in AI, machine learning, and computer vision technology.
+* Document and present model strategies and insights to both technical and non-technical stakeholders.Ensure compliance with data privacy and protection guidelines.
+
+
+**Your Profile**
+
+* Bachelors or Masters degree in Computer Science, Data Science, Artificial Intelligence, or a related field.
+* 3-7 years of experience in a data science role with a proven track record in Generative AI, LLMs, Machine learning, Deep learning and computer vision projects.
+* Strong programming skills in Python, including experience with AI and machine learning libraries (e.g., TensorFlow, PyTorch, OpenCV).Demonstrated experience with NLP and generative model frameworks such as GPT, BERT, or similar.
+* Solid understanding of image and video processing techniques.Ability to handle multiple datasets and large-scale computing frameworks.
+* Strong problem-solving skills and ability to work under minimal supervision.Excellent communication and teamwork skills.
+
+
+Be part of our ZF team as Data Scientist and apply now!
+
+Contact
+
+Priyanka Simhala
+
+At ZF, we continuously strive to build and maintain a culture where inclusiveness is lived and diversity is valued. We actively seek ways to remove barriers so that all our employees can rise to their full potential. We aim to embed this vision in our legacy through how we operate and build our products as we shape the future of mobility.
+
+Find out how we work at ZF:
+
+
+**Job Segment:**  Computer Science, Database, Scientific, Scientist, Technology, Engineering, Automotive, Science",,"{""salary_low"":null,""salary_high"":null,""salary_currency"":null,""salary_low_usd"":null,""salary_high_usd"":null,""salary_time_unit"":null}",,closed,en,2024-06-27T17:22:55Z,15-2051.00,Computer and Mathematical,Data Scientists,Job Posting.csv
+bosch.com,,Project management (IT) and Data Scientist,https://jobs.smartrecruiters.com/BoschGroup/743999991065555-project-management-it-and-data-scientist,2024-05-31T08:13:49Z,2024-08-10T00:05:22Z,Thailand,"[{""city"":null,""state"":null,""zip_code"":null,""country"":""Thailand"",""region"":null,""continent"":null,""fuzzy_match"":true}]","data_analysis, information_technology, research",manager,"Python, SAP","**Project management (IT) and Data Scientist**
+
+
+* Full-time
+* Legal Entity: Robert Bosch Automotive Technologies (Thailand) Co., Ltd.
+
+
+**Company Description**
+
+The Bosch group is a global player in the technology and service sector: we achieve annual sales of around 78 billion euros  with a total of over 402,000 associates worldwide. Where we are active: in the four business sectors Mobility Solutions, Industrial Technology, Consumer Goods and Energy and Building Technology. How we operate: with around 440 subsidiaries and regional companies in approximately 60 countries. What drives us: developing solutions for connected living to improve the quality of life for people all over the world  with innovative and exciting products and services. What you can expect from Bosch: the opportunity to be part of something big, and together with us to actively shape the future. As part of a team that sets new trends with meaningful products.
+
+ROBERT BOSCH AUTOMOTIVE TECHNOLOGIES (THAILAND) CO., LTD.
+
+BOSCH AUTOMOTIVE (THAILAND) CO., LTD.
+
+A BOI promoted Thai-Japan-German JV in major manufacture of automotive part with Worldwide export. Our located in Amata City, Rayong Province (40 min from Pattaya, 90 mins from Bangkok), is a growing plant with about 1,000 employees. Currently products for the divisions Chassis Control, Powertrain Solutions, Diesel Systems and Electrical Drives are produced there. Also pass-through business is handled for several divisions.
+
+
+**Job Description**
+
+* Manage Manufacturing and non manufacturing IT projects.
+* Works and Coorperates with IT partner (IT service department, SAP team or External supplier) and End user.
+* Create implementation plan and follow up multiple IT projects with all related department.
+* Perform advanced data analysis by using scientific methods, statistic tools and machine learning.
+* Develops innovative data applications and take care proper verification, validation, testing, monitoring and documentation.
+* Coordinate with Data scientist community in Bosch in case of use case transferring or customization.
+* Support i4.0 plant coordinator to achieve Digital transformation target.
+
+
+**Qualifications**
+
+* Bachelor degree in Computer science / Engineer or IT related background.
+* Special Skills: Python, SQL, Git, advance statistic, Advance in data access and transformation
+* English Proficiency Level: Good (Technical and business)
+
+
+**Additional Information**
+
+5 working days, health & life insurance, uniform, provident fund and home loan with Government Housing Bank.
+
+Project management (IT) and Data Scientist
+
+* 7/102 Moo 4, T. Mabyangporn, Pluak Daeng, Amata City Rayong Industrial Estate, Rayonng, th 
+* Full-time",,"{""salary_low"":null,""salary_high"":null,""salary_currency"":null,""salary_low_usd"":null,""salary_high_usd"":null,""salary_time_unit"":null}",full time,closed,en,2024-08-12T00:11:50Z,15-2051.00,Computer and Mathematical,Data Scientists,Job Posting.csv
+bosch.com,,Product Owner / Data Scientist Data Driven Forecasting (MOFA),https://jobs.smartrecruiters.com/BoschGroup/744000003800868-product-owner-data-scientist-data-driven-forecasting-mofa-,2024-07-31T17:08:55Z,2024-09-02T13:43:02Z,Serbia,"[{""city"":null,""state"":null,""zip_code"":null,""country"":""Serbia"",""region"":null,""continent"":null,""fuzzy_match"":false}]","data_analysis, information_technology, research",non_manager,"Oracle, SAP ERP, Growth, Python, Scrum, SAP, Microsoft Azure, Azure DevOps","**Product Owner / Data Scientist Data Driven Forecasting (MOFA)**
+
+
+* Full-time
+* Legal Entity: Robert Bosch d.o.o.
+
+
+**Company Description**
+
+**About Bosch:** At Bosch, we develop, examine and enhance new systems, components and technologies. Our aim is simple  improving lives. Bosch has been present in Serbia since 1991. In 2006, it was set up as a fully foreign-owned subsidiary, Robert Bosch d.o.o. In 2015 Bosch employed almost 800 associates. Today, Bosch in Serbia is active in three of the companys business sectors: Mobility Solutions, Consumer Goods, and Energy and Building Technology. In 2015, two new departments in the field of information and communication technologies were opened. The central areas at our Belgrade location develop and support the company's medium and long-term strategy, thus promoting a sustainable growth.
+
+
+**About the team:**Global Business Services are an integrated and process-oriented service unit of Bosch, where we provide best-in-class services to the divisions in order to support their business.  
+Over 10,000 associates all over the world deliver services across seven process lines, serving over 300 Bosch legal entities. Our motivation is the daily satisfaction of our customers at Bosch by professionalizing business services and supporting our internal partners to focus on their core business. Invented for life is empowered by us.  
+
+
+**#LikeABosch!**
+
+**Job Description**
+
+_ Derive required data models from current demand planning processes and specify analytical tasks which could be solved using statistical and machine/deep learning methods  
+_ Improve existing data driven forecasting models by adding and exploring additional data, testing model enhancements and fine tuning model parameters following the CRISP DM approach  
+_ Transfer planning specific expert knowledge into analytical recommendations for development team  
+_ Adjust and maintain forecasting and data models according to process and IT landscape changes  
+_ Screen and analyze forecasting models from scientific research  
+_ Provide data driven answers to demand specific business questions.
+
+
+**Qualifications**
+
+_ Completed studies in Computer science / Mathematics / Physics / Engineering or comparable analytical course of studies  
+_ Work experience: 3 - 8 years as data scientist preferably in demand forecasting  
+_ Knowledge: machine learning and time series forecasting algorithms, experience in sales/logistics planning, Python, statistics, data modelling, SQL and relational data, agile methods (scrum),  
+_ Tools: Python IDE, Oracle SQL Developer/Toad, MS Azure, Azure DevOps, Confluence, SAP ERP SD  
+_ Working style: Hands on, strong analytical, independent / autonomous, target oriented & creative, good team player, reliable, ability to steer group of data scientists  
+_ English (fluent in spoken and written)
+
+
+**Additional Information**
+
+**#LikeABosch *Benefits:***
+
+Your **work-life** balance is valuable to us, so we offer you:
+
+* **22 - 27 days of annual leave**, because work-life balance is essential to us
+* **Flexible working hours**
+* If you want to work from somewhere else, feel free, our **Hybrid** program helps you do that
+* Up to 3 days off for private purposes
+
+Your **health** and **well-being** is important to us, so we have you covered:
+
+* Medical subscription for annual health check ups
+* Paid private health insurance
+* Mental health and well-being initiatives
+
+We believe in a **Life-Long Learning** approach, so you can take advantage of:
+
+* Technical and soft skills training
+* Mentorship program and development plan
+* English and German language courses
+* Local and Global career development programs
+* Opportunity to attend conferences
+
+You will be part of a **product company**. You will contribute to developing end-to-end products that are delivered to Global OEMs.
+
+
+**On top of these, we are offering:**
+
+* Canteen (when working in office) with lunch discounts
+* Annual bonus
+* Referral bonus
+
+Ready to work **#LikeABosch**
+
+If you are ready to work **#LikeABosch**, please fill in the contact form and submit your CV (**PDF** format) in **English** language. If you have any questions, you can contact us us electronically.  
+
+
+**Included in the referral program.**
+
+Product Owner / Data Scientist Data Driven Forecasting (MOFA)
+
+* Omladinskih brigada 90E, Beograd, Serbia 
+* Full-time",,"{""salary_low"":null,""salary_high"":null,""salary_currency"":null,""salary_low_usd"":null,""salary_high_usd"":null,""salary_time_unit"":null}","full time, hybrid",,en,2024-09-02T13:43:02Z,15-2051.00,Computer and Mathematical,Data Scientists,Job Posting.csv
+bosch.com,,Data Scientist gyakornok #Data science #Trainee,https://jobs.smartrecruiters.com/BoschGroup/743999975376203-data-scientist-gyakornok-data-science-trainee,2024-03-22T04:26:12Z,2024-04-21T11:57:30Z,"Budapest, Hungary","[{""city"":""Budapest"",""state"":null,""zip_code"":null,""country"":""Hungary"",""region"":null,""continent"":null,""fuzzy_match"":false}]","data_analysis, information_technology, internship, research",non_manager,"Hadoop, Python, Scala, git, MATLAB, Microsoft Azure, scikit-learn, TensorFlow","**Data Scientist gyakornok #Data science #Trainee**
+
+
+* Gyakornok
+* Legal Entity: Robert Bosch Kft.
+
+
+**Cg lersa**
+
+**Kszntnk a Bosch vilgban.**
+
+A Bosch Budapesti Fejlesztsi Kzpontja 2001-ben nyitotta meg kapuit. Mra egy jelent_s kutat-fejleszt_ kzpontt n_tte ki magt a Bosch vilgn bell, ahol a fejlesztsi projektek a f_bb mobilitsi trendekre fkuszlnak: legyen sz nvezet_, elektromos vagy hlzatba kapcsolt jrm_vekr_l. Tbb, mint 3000 mrnk dolgozik komplex autipari termkeken szmos mrnki szakterletet kpviselve a szoftverfejlesztst_l egszen a mechanikai s elektronikai tervezsig. tleteid, olyan termkek rszei lesznek vilgszerte, amelyek hozzjrulnak az let jobb s biztonsgosabb ttelhez.
+
+
+**lls lersa**
+
+_ az autipari rzkel_k fejlesztse s gyrtsa sorn keletkez_ nagy adathalmazok (big data) elemzse, a megfelel_ gpi tanulsi modellek kivlasztsa ahhoz, hogy intelligens megoldsok szlethessenek, s hogy javtsuk a dntshozatalt, figyelembe vve a vev_i specifikcikat, megbzhatsg elmletet, autipari szabvnyokat s jogi el_rsokat
+
+_ az adatgy_jtsi folyamat s az adatelemzsi munkafolyamatok tervezse s optimalizlsa
+
+_ megbeszlsek kezdemnyezse, szervezse, adatokkal kapcsolatos rthet_ kommunikci, az eredmnyek a projekt temterve s a min_sgi elvrsok szerinti elksztse, jelentsek angolul trtn_ el_adsa, dokumentlsa
+
+_ az analitikus munkafolyamatok folyamatos fejlesztse a felhasznli visszajelzsek alapjn
+
+_ a mdszerek aktv megosztsa, egyttm_kds a bels_ s kls_ partnerekkel a gyrts s az rzkel_k fejlesztse tern (pl. validlsi s megbzhatsgi mrnkk, adatmrnkk/elemz_k). Nemzetkzi csapatokban val egyttm_kds.
+
+_ gykrok elemzs s a korrekcis intzkedsek tmogatsa 8D, problmamegolds mdszerek s LL hasznlatval
+
+
+**Kpzettsg**
+
+**Elvrsok:** 
+
+_ BSC / MSC tanulmnyok a szmtstechnika, mechatronika, villamosmrnki, fizika vagy hasonl terleten
+
+_ er_s programozsi kszsgek Python (pandas, numpy, scikit-learn, tensorflow, keras) s SQL
+
+_ er_s httr s tapasztalat az adatbnyszat munkafolyamatban s gpi tanulsi algoritmusok fejlesztsben s optimalizlsban
+
+_ j kommunikcis s prezentcis kszsgek
+
+_ kivl statisztikai, elemzsi s problmamegold kszsgek
+
+_ verzikontroll ismerete (git)
+
+_ pontos munkastlus, j tervezs, id_gazdlkods s szervezsi kszsgek, a feladatok aktv nyomon kvetse
+
+_ egyni s nemzetkzi csapatban trtn_ munkavgzs, tletek megosztsa
+
+_ kezdemnyez_-kszsg, nyitottsg, innovatv gondolkodsmd
+
+_ megfelel_ angol nyelvtuds
+
+
+**Preferencia/el_nyben rszestett tuds/kszsgek:**
+
+_ relevns tapasztalat a mrnki terleten
+
+_ tapasztalat a Hadoop koszisztmban s osztott rendszerekben
+
+_ MATLAB, Scala, Pyspark programozsi ismeretek
+
+_ tapasztalat az zleti intelligencia eszkzk (pl. Tableau, Spotfire, PowerBI)
+
+_ tapasztalat a felh_alap szmtstechnikban (Azure)
+
+_ nmet tuds
+
+
+**Tovbbi informcik**
+
+**Application process: Please apply with your English CV!**
+
+
+**Your future job location offers you:**
+
+**flexible worktime options *|* benefits and services | various sports opportunities | catering facilities | good access to local public transport | room for creativity | urban infrastructure** 
+
+
+**lls helye**
+
+Data Scientist gyakornok #Data science #Trainee
+
+* Budapest, Gymr_i t 104, 1103 Magyarorszg 
+* Gyakornok",,"{""salary_low"":null,""salary_high"":null,""salary_currency"":null,""salary_low_usd"":null,""salary_high_usd"":null,""salary_time_unit"":null}",trainee,closed,hu,2024-04-23T12:08:48Z,15-2051.00,Computer and Mathematical,Data Scientists,Job Posting.csv
+bosch.com,,Asst Manager / Sr. Engineer - Data Scientist Prognostics,https://jobs.smartrecruiters.com/BoschGroup/743999989827723-asst-manager-sr-engineer-data-scientist-prognostics,2024-05-24T06:26:23Z,2024-09-02T23:02:21Z,India,"[{""city"":null,""state"":null,""zip_code"":null,""country"":""India"",""region"":null,""continent"":null,""fuzzy_match"":false}]",management,manager,"Python, Scrum, Kanban, scikit-learn, TensorFlow","**Asst Manager / Sr. Engineer - Data Scientist Prognostics**
+
+
+* Full-time
+* Legal Entity: Bosch Ltd.
+
+
+**Company Description**
+
+In India, Bosch is a leading supplier of technology and services in the areas of Mobility Solutions, Industrial Technology, Consumer Goods, and Energy and Building Technology. Additionally, Bosch has in India the largest development center outside Germany, for end-to-end engineering and technology solutions. The Bosch Group operates in India through twelve companies: Bosch Limited  the flagship company of the Bosch Group in India  Bosch Chassis Systems India Private Limited, Bosch Rexroth (India) Private Limited, Bosch Global Software Technologies, Bosch Automotive Electronics India Private Limited, Bosch Electrical Drives India Private Limited, BSH Home Appliances Private Limited, ETAS Automotive India Private Limited, Robert Bosch Automotive Steering Private Limited, Automobility Services and Solutions Private Limited, Newtech Filter India Private Limited and Mivin Engg.Technologies Private Limited. In India, Bosch set-up its manufacturing operation in 1951, which has grown over the years to include 16 manufacturing sites, and seven development and application centers. The Bosch Group in India employs over 30,500 associates and generated consolidated sales of about Rs. 26,827 crores (3.1 billion euros) in fiscal year 2021-22 of which Rs. 24,406 crores (2.8 billion euros) are from consolidated sales to third parties. Bosch Limited is the flagship company of the Bosch Group. It earned revenue of over Rs. 11,782 crores (1.39 billion euros) in fiscal year 2021-22.  
+Additional information can be accessed at 
+
+
+**Job Description**
+
+To design and implement predictive models to enhance vehicle safety, performance, and reliability while reducing operational costs and downtime for automotive manufacturers and fleet operators.
+
+
+**Qualifications**
+
+* Bachelors degree in engineering (Automobile Engineering/Mechanical/E&E/E&C) or Masters degree in engineering (Data Science, Computer Science, Statistics, or a related field)
+* 3-5 years of experience in developing predictive models using statistical and machine learning techniques
+
+
+**Additional Information**
+
+* Advanced knowledge in machine learning & data analytics: algorithms, techniques, and libraries such as scikit-learn, TensorFlow, Keras, and PyTorch
+* Competent knowledge in programming languages such as Python
+* Advanced of the automotive industry, vehicle subsystems and experience in collecting and processing data from different sources, sensors and telemetry systems.
+* Competent knowledge in data visualization tools such as Tableau, PowerBI, and Matplotlib
+* Advanced knowledge in Agile methodologies (Scrum and Kanban)
+* Advanced data management skills
+* Advanced communication and collaboration skills
+
+
+**Job Location**
+
+Asst Manager / Sr. Engineer - Data Scientist Prognostics
+
+* Adugodi Main Rd, AK Colony, Adugodi, Bengaluru, Karnataka, India 
+* Full-time",,"{""salary_low"":null,""salary_high"":null,""salary_currency"":null,""salary_low_usd"":null,""salary_high_usd"":null,""salary_time_unit"":null}",full time,,en,2024-09-02T23:02:21Z,15-2051.00,Computer and Mathematical,Data Scientists,Job Posting.csv

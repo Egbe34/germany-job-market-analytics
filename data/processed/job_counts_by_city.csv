@@ -1,0 +1,437 @@
+country,city,job_count
+India,Bangalore,478
+India,Chennai,305
+Poland,Cz_stochowa,206
+Brazil,Campinas,197
+Germany,Hanau,197
+United States,Indiana,179
+Hungary,Budapest,172
+China,Shanghai,139
+Turkey,Bursa,116
+United States,Delaware,113
+Mexico,Monterrey,111
+Portugal,Aveiro,85
+India,Hyder_b_d,82
+Germany,Friedrichshafen,75
+Romania,Timi_oara,71
+United States,South Carolina,70
+Germany,Berlin,70
+United States,Plymouth,68
+Mexico,Quertaro,68
+Germany,Passau,67
+Germany,Bamberg,66
+United States,Charleston,62
+United States,Massachusetts,58
+Mexico,Chihuahua,57
+United States,Atlanta,56
+United States,Lincolnton,55
+China,Guangzhou,54
+India,Pune,54
+United States,California,50
+United Kingdom,London,49
+Slovakia,Trnava,45
+United States,Denver,45
+Spain,Barcelona,44
+United States,Maine,43
+United States,Mesa,43
+Japan,Yokohama,42
+Mexico,Toluca,41
+Spain,Madrid,41
+China,Wuhan,41
+France,Paris,39
+United States,Louisiana,38
+United States,Farmington Hills,38
+Germany,Hannover,36
+United States,Mississippi,34
+Hungary,Debrecen,33
+Colombia,Bogot,32
+Romania,Bucharest,32
+United States,Nederland,31
+China,Jiaxing,31
+India,Coimbatore,31
+Mexico,Celaya,30
+Poland,Warsaw,29
+Czechia,_esk Bud_jovice,29
+Austria,Salzburg,28
+United States,Northville,27
+United States,Burnsville,27
+Mexico,Gmez Palacio,26
+United States,Chandler,26
+United States,Arkansas,26
+Hungary,Eger,25
+United States,Mankato,25
+Mexico,Ramos Arizpe,25
+United States,Washington,25
+United States,Lafayette,24
+Poland,Wroc_aw,24
+United States,Marysville,23
+China,Qingdao,22
+Mexico,Jurez,22
+United States,Albion,22
+Belgium,Anderlecht,21
+Serbia,Novi Sad,20
+Mexico,Reynosa,20
+United States,Chicago,20
+United States,Garrett,20
+Germany,Bitterfeld,19
+United States,New York,19
+United States,Fort Lauderdale,19
+United States,South Dakota,18
+Germany,Brandenburg,18
+United States,Vernon Hills,18
+United States,Charlotte,18
+United States,Virginia,18
+United States,Sunnyvale,18
+Turkey,_zmir,18
+Portugal,Braga,18
+Mexico,Guadalajara,17
+United States,Gainesville,17
+United States,Lincolnshire,17
+France,Lille,16
+Germany,Osnabrck,16
+Germany,Stuttgart,16
+Malaysia,Petaling Jaya,16
+United States,Owatonna,16
+Portugal,Ponte de Lima,15
+United States,Mount Prospect,15
+Turkey,Istanbul,15
+Germany,Neuwied,14
+Netherlands,Amsterdam,14
+United States,Anderson,14
+United States,Bethlehem,14
+India,Jamshedpur,13
+United States,Detroit,13
+China,Hangzhou,13
+United States,Munster,12
+United States,Wartburg,12
+Ireland,Dublin,12
+Czechia,Plze_,12
+United States,Fairport,12
+Germany,Leverkusen,11
+China,Chengdu,11
+Germany,Saarbrcken,11
+Germany,Ansbach,11
+United States,Georgia,11
+United States,Florence,11
+United States,Auburn Hills,11
+United States,Colorado,11
+United States,Livonia,11
+United States,Nevada,10
+China,Beijing,10
+Turkey,Sakarya,10
+United States,Villa Park,10
+Portugal,Oeiras,10
+United States,Roseville,9
+United States,Rolla,9
+United States,Tennessee,9
+Poland,Gliwice,9
+China,Changzhou,9
+United Kingdom,Solihull,9
+Portugal,Faro,9
+Germany,Braunschweig,9
+United States,North Charleston,8
+Brazil,So Paulo,8
+United States,Michigan,8
+China,Shenyang,8
+Costa Rica,Cartago,8
+United States,August,8
+Singapore,Singapore,8
+Spain,Pamplona,8
+United States,Arizona,8
+Germany,Dresden,8
+Germany,Koblenz,8
+Lithuania,Vilnius,8
+United States,Tuscaloosa,8
+Austria,Linz,8
+Brazil,Sumar,7
+Argentina,Santa Fe,7
+United States,Minnesota,7
+United States,North Carolina,7
+Serbia,Pan_evo,7
+Belgium,Antwerp,7
+United States,Florida,7
+United States,Buford,7
+United States,Boston,7
+Mexico,San Luis Potos,7
+United States,Santa Fe Springs,7
+Germany,Schweinfurt,6
+Argentina,San Francisco,6
+Vietnam,Hanoi,6
+United States,Nebraska,6
+United States,New Hampshire,6
+India,Lucknow,6
+United States,Raleigh,6
+United States,Hartland,6
+Mexico,Mexico City,6
+United States,Illinois,6
+Southern Africa,Brits,6
+United States,San Francisco,6
+United States,Austin,6
+United States,Fridley,6
+United States,Decatur,6
+United States,Fountain Inn,6
+Japan,Saitama,6
+China,Jinan,6
+South Africa,Johannesburg,6
+India,Mumbai,5
+United States,Saint Joseph,5
+China,Chongqing,5
+Japan,Tokyo,5
+China,Hong Kong,5
+France,Orlans,5
+France,Lyon,5
+United States,Dayton,5
+United States,Summerville,5
+Portugal,Setbal,5
+Sweden,Gothenburg,5
+Portugal,Lisbon,5
+United States,Hebron,5
+Germany,Heilbronn,5
+China,Suzhou,5
+United States,Laredo,4
+United States,Memphis,4
+Germany,Pforzheim,4
+Hungary,Kecskemt,4
+Brazil,So Bernardo do Campo,4
+Belgium,Brussels,4
+Brazil,Belo Horizonte,4
+United States,Tampa,4
+United States,Walnut Ridge,4
+United States,Socorro,4
+Turkey,Kocaeli,4
+Serbia,Belgrade,4
+United Arab Emirates,Dubai,4
+Germany,Aachen,4
+United States,Rio Bravo,4
+United States,Lancaster,4
+South Korea,Seoul,4
+Mexico,Aguascalientes,4
+Mexico,Tlaquepaque,4
+United States,Grand Rapids,4
+United States,Gaithersburg,4
+Switzerland,Zrich,4
+United States,Jacksonville,3
+Indonesia,Bekasi,3
+United States,Pleasanton,3
+United States,Pittsburgh,3
+United States,Pierre,3
+United States,Phoenix,3
+United States,Pennsylvania,3
+Canada,Windsor,3
+United States,Kalamazoo,3
+France,Cergy,3
+Kazakhstan,Almaty,3
+Mexico,Santa Rosa Jauregui,3
+Czechia,Jablonec nad Nisou,3
+United States,Grove City,3
+United States,Connecticut,3
+France,Poitiers,3
+France,Strasbourg,3
+United Kingdom,Nottingham,3
+United States,Baltimore,3
+United States,Bentonville,3
+France,Bordeaux,3
+France,Avignon,3
+France,Montreuil,3
+Southern Africa,South Africa,3
+Thailand,Rayong,3
+Germany,Bayreuth,3
+Germany,Dortmund,3
+United States,Seattle,3
+United States,Wisconsin,3
+United States,Texas,3
+Australia,Sydney,3
+Austria,Vienna,2
+Austria,Innsbruck,2
+Germany,Bochum,2
+Portugal,Mafra,2
+Belgium,Mechelen,2
+United States,Saint Paul,2
+United States,Shelby,2
+Romania,Sibiu,2
+Portugal,Viseu,2
+Portugal,Porto,2
+Southern Africa,Johannesburg,2
+Thailand,Bangkok,2
+Germany,Bielefeld,2
+Germany,Aschaffenburg,2
+Turkey,Ankara,2
+Spain,Vigo,2
+Switzerland,Bern,2
+Czech Republic,Brno,2
+United States,Fenton,2
+United States,Greer,2
+United States,Greenville,2
+United States,Flowery Branch,2
+Malaysia,Shah Alam,2
+Mexico City,Manila,2
+United States,Hoffman Estates,2
+Vietnam,Ho Chi Minh City,2
+United States,Sacramento,2
+Italy,Milan,2
+Bulgaria,Sofia,2
+Brazil,Braslia,2
+United States,Philadelphia,2
+United States,Port Huron,2
+United States,Watertown,2
+United States,Oregon,2
+United States,Londonderry,2
+China,Changsha,2
+China,Changchun,2
+United States,Los Angeles,2
+United States,Mooresville,2
+United States,Miami,2
+Germany,Reutlingen,2
+Germany,Munich,2
+United States,Oak Brook,2
+United States,Montana,2
+Brazil,Campo Grande,2
+Ecuador,Ambato,2
+United States,Houston,2
+United States,Idaho,2
+Czechia,Prague,2
+United States,Auburn,2
+China,Weihai,2
+Germany,Dsseldorf,2
+Germany,Gelsenkirchen,2
+Germany,Eisenach,2
+France,Chtillon,2
+France,Amiens,2
+United States,Conshohocken,2
+Netherlands,Utrecht,2
+Austria,Graz,1
+United States,Stamford,1
+United States,Southampton,1
+United States,Santa Barbara,1
+Portugal,Vila Real,1
+Romania,C_l_ra_i,1
+Romania,Craiova,1
+Austria,Dornbirn,1
+United States,Anna,1
+United States,Allentown,1
+United States,Allen Park,1
+France,Puteaux,1
+France,Nmes,1
+France,Nantes,1
+France,Nancy,1
+France,Mulhouse,1
+France,Mrignac,1
+France,Metz,1
+France,Melun,1
+France,Lorient,1
+United Kingdom,France,1
+Turkey,Mut,1
+Germany,Bonn,1
+Germany,Augsburg,1
+Switzerland,Vernier,1
+France,Toulouse,1
+Poland,Pruszkw,1
+Portugal,Castelo Branco,1
+Philippines,Manila,1
+Turkey,Manisa,1
+Northern America,Japan,1
+Peru,Trujillo,1
+Serbia,Pancevo,1
+Slovakia,Bratislava,1
+South America,Northville,1
+Slovenia,Kranj,1
+South Korea,Busan,1
+South Korea,Incheon,1
+Spain,Alicante,1
+Spain,Salamanca,1
+United States,Tulsa,1
+United States,Unity,1
+Austria,Klagenfurt,1
+United States,Vermont,1
+United States,San Antonio,1
+United States,San Diego,1
+United States,Salt Lake City,1
+United States,Wilmington,1
+Argentina,Wilde,1
+Netherlands,Zwolle,1
+Nigeria,Zaria,1
+New Zealand,Auckland,1
+France,Gennevilliers,1
+Germany,Frankfurt,1
+North America,Northern America,1
+Northern America,Chicago,1
+Germany,Langenhagen,1
+Germany,Ingolstadt,1
+Germany,Immenstadt,1
+Germany,Hagen,1
+Germany,Gieen,1
+France,Calais,1
+France,Courcouronnes,1
+United States,Clermont,1
+Egypt,Alexandria,1
+France,Angoulme,1
+France,Bourges,1
+France,Arras,1
+France,Bron,1
+United States,Corpus Christi,1
+United States,Dallas,1
+United States,Braselton,1
+Czech Republic,Prague,1
+China,Tianjin,1
+China,Wuxi,1
+Colombia,Cali,1
+United States,High Point,1
+Netherlands,Eindhoven,1
+United States,Independence,1
+China,Taishan,1
+United States,Hawaii,1
+Germany,Leipzig,1
+Greece,Athens,1
+Guatemala,Flores,1
+Malaysia,Kuala Lumpur,1
+Lithuania,Kaunas,1
+Mali,San,1
+Mexico,Guadalupe,1
+France,Le Havre,1
+United States,El Paso,1
+France,Caen,1
+France,Crteil,1
+Japan,Shibuya,1
+Japan,Nasushiobara,1
+Japan,Toyota,1
+Japan,Tochigi,1
+Germany,Magdeburg,1
+Japan,Tsuchiura,1
+Italy,Turin,1
+Japan,Hamamatsu,1
+United States,Lincoln,1
+United States,Jersey City,1
+United States,Jamaica,1
+Chile,LA,1
+United States,Niagara,1
+United States,New Jersey,1
+United States,Morrisville,1
+United States,Minneapolis,1
+United States,Miramar,1
+China,Rizhao,1
+United States,Marshall,1
+United States,Mechanicsville,1
+Germany,Ravensburg,1
+Germany,Wetzlar,1
+United States,Welcome,1
+India,B_li,1
+United States,Peru,1
+United States,Orlando,1
+United States,Ohio,1
+United States,Portland,1
+Indonesia,Bandung,1
+India,R_jkot,1
+India,Jaipur,1
+India,Indore,1
+India,Bh_vnagar,1
+India,Bengaluru,1
+Indonesia,Jakarta,1
+Italy,Bologna,1
+Brazil,Sorocaba,1
+Canada,Burlington,1
+Canada,Duncan,1
+Canada,Dieppe,1
+Canada,Edmonton,1
+Canada,Vernon,1
+Chile,Antofagasta,1
+Chile,Calama,1
